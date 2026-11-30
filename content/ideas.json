@@ -1392,9 +1392,10 @@
       "category": "dairy-free",
       "notes": "Pureed strawberries for natural color, avoid artificial flavor",
       "priority": 127,
-      "status": "scheduled",
+      "status": "published",
       "slug": "dairy-free-strawberry-swirl-cupcakes",
-      "publishAt": "2026-11-30T17:29:00+02:00"
+      "publishAt": "2026-11-30T17:29:00+02:00",
+      "publishedAt": "2026-11-30T18:13:52.074Z"
     },
     {
       "id": "r128",
