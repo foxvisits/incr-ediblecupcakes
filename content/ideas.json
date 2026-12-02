@@ -1403,9 +1403,10 @@
       "category": "dairy-free",
       "notes": "Use agave or maple, warm cozy flavor profile",
       "priority": 128,
-      "status": "scheduled",
+      "status": "published",
       "slug": "dairy-free-honey-style-agave-vanilla-cupcakes",
-      "publishAt": "2026-12-01T12:53:00+02:00"
+      "publishAt": "2026-12-01T12:53:00+02:00",
+      "publishedAt": "2026-12-02T01:03:48.785Z"
     },
     {
       "id": "r129",
