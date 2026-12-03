@@ -702,9 +702,10 @@
       "targetKeyword": "pipeable cream cheese frosting",
       "notes": "Why cream cheese frosting goes runny: tub vs block cream cheese, overbeating, warm cream cheese, too much liquid. Fix with cold block cream cheese and softened butter, the order of mixing, sugar ratio, chilling. Distinct from general frosting fixes: stay on cream cheese.",
       "priority": 59,
-      "status": "scheduled",
+      "status": "published",
       "slug": "how-to-make-pipeable-cream-cheese-frosting",
-      "publishAt": "2026-12-02T13:59:00+02:00"
+      "publishAt": "2026-12-02T13:59:00+02:00",
+      "publishedAt": "2026-12-03T06:07:44.742Z"
     },
     {
       "id": "g060",

@@ -1414,9 +1414,10 @@
       "category": "dairy-free",
       "notes": "Combine cinnamon + maple extract, creamy vanilla swirl",
       "priority": 129,
-      "status": "scheduled",
+      "status": "published",
       "slug": "dairy-free-cinnamon-maple-cupcakes",
-      "publishAt": "2026-12-02T14:24:00+02:00"
+      "publishAt": "2026-12-02T14:24:00+02:00",
+      "publishedAt": "2026-12-03T06:07:44.742Z"
     },
     {
       "id": "r130",
