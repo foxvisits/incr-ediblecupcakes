@@ -1425,9 +1425,10 @@
       "category": "dairy-free",
       "notes": "Make caramel using coconut cream + sugar, silky caramel swirl frosting",
       "priority": 130,
-      "status": "scheduled",
+      "status": "published",
       "slug": "dairy-free-caramel-cupcakes",
-      "publishAt": "2026-12-03T16:10:00+02:00"
+      "publishAt": "2026-12-03T16:10:00+02:00",
+      "publishedAt": "2026-12-04T14:15:36.403Z"
     },
     {
       "id": "r131",
@@ -1435,9 +1436,10 @@
       "category": "dairy-free",
       "notes": "Coconut milk batter + coconut whip frosting",
       "priority": 131,
-      "status": "scheduled",
+      "status": "published",
       "slug": "dairy-free-coconut-dream-cupcakes",
-      "publishAt": "2026-12-04T15:36:00+02:00"
+      "publishAt": "2026-12-04T15:36:00+02:00",
+      "publishedAt": "2026-12-04T14:15:36.403Z"
     },
     {
       "id": "r132",
