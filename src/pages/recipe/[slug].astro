@@ -7,6 +7,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { normalizeRecipeStrings, normalizeRecipeText } from '../../utils/schema';
 import { buildRecipeKeywords } from '../../utils/recipeSchema';
 import { SITE_IMAGES, absoluteUrl } from '../../data/siteAssets';
+import { guidesForRecipe } from '../../utils/recipeGuides';
 
 export async function getStaticPaths() {
   return validatedRecipes.map((recipe) => ({
@@ -76,6 +77,8 @@ for (const r of ringPick(validatedRecipes, validatedRecipes.length - 1)) {
     relatedRecipes.push(r);
   }
 }
+
+const recipeGuides = guidesForRecipe(recipe);
 
 const getCategoryColor = (category: string) => {
   const colors = {
@@ -644,6 +647,40 @@ const schemaData = {
                 <h3 class="font-semibold text-gray-900 mb-3 text-lg">{faq.question}</h3>
                 <p class="text-gray-600 leading-relaxed">{faq.answer}</p>
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    )}
+
+    {/* Guides for this recipe: recipe pages are where most visits land */}
+    {recipeGuides.length > 0 && (
+      <section class="py-16 bg-rose-50/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 class="text-3xl font-bold text-gray-900 text-center mb-3">
+            Guides for <span class="text-rose-500">This Recipe</span>
+          </h2>
+          <p class="text-center text-gray-600 mb-10">Techniques and answers that help with these cupcakes.</p>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {recipeGuides.map((g) => (
+              <a
+                href={`/guides/${g.slug}`}
+                class="group flex gap-4 md:flex-col bg-white rounded-xl overflow-hidden shadow-md hover:shadow-lg transition-shadow duration-300"
+              >
+                <img
+                  src={g.image}
+                  alt={g.title}
+                  class="w-28 h-28 md:w-full md:h-40 flex-shrink-0 object-cover"
+                  loading="lazy"
+                  width={400}
+                  height={160}
+                />
+                <div class="py-3 pr-4 md:p-4">
+                  <div class="text-xs font-semibold uppercase tracking-wide text-rose-500 mb-1">Guide</div>
+                  <h3 class="font-semibold text-gray-900 group-hover:text-rose-600 transition-colors duration-300 leading-snug">{g.title}</h3>
+                  <p class="text-sm text-gray-600 mt-2 line-clamp-2">{g.desc}</p>
+                </div>
+              </a>
             ))}
           </div>
         </div>
