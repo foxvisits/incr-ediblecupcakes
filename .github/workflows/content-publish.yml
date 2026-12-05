@@ -2,11 +2,17 @@ name: Content publish (scheduled recipes)
 
 on:
   # The publish queue lives in content/scheduled/. `publish-due` only acts on
-  # items whose publish date has arrived, so one run a day is enough — the
-  # previous hourly cron fired ~720 times a month, almost always finding
+  # items whose publish date has arrived, so a couple of runs a day is enough;
+  # the old hourly cron fired ~720 times a month, almost always finding
   # nothing to do.
+  #
+  # GitHub starts scheduled runs late and sometimes not at all: in late
+  # November 2026 the 06:00 run started anywhere from 01:00 to 18:00 UTC and
+  # skipped 1 December entirely. The second, off-the-hour run catches a day
+  # the first one missed; when both run, the second finds nothing due.
   schedule:
     - cron: '0 6 * * *'
+    - cron: '17 15 * * *'
   workflow_dispatch:
 
 permissions:
