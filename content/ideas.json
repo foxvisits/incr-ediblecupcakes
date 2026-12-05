@@ -2027,7 +2027,8 @@
       "category": "spiced",
       "notes": "target keyword: gulab jamun cupcakes. Indian sweet: cardamom milk cupcake brushed with rose cardamom syrup, cardamom whipped cream, a small store-bought gulab jamun and pistachio on top.",
       "priority": 30,
-      "status": "idea"
+      "status": "draft",
+      "slug": "gulab-jamun-cupcakes"
     },
     {
       "id": "r193",
