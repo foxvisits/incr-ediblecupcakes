@@ -1937,7 +1937,8 @@
       "category": "classic",
       "notes": "target keyword: cookie dough cupcakes. Brown sugar cupcake with a scoop of egg-free edible cookie dough inside and cookie dough frosting made with heat-treated flour (explain how to heat-treat flour), mini chocolate chips.",
       "priority": 20,
-      "status": "idea"
+      "status": "draft",
+      "slug": "cookie-dough-cupcakes"
     },
     {
       "id": "r183",
