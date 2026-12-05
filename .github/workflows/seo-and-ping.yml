@@ -59,7 +59,7 @@ jobs:
         run: npm run update-seo -- --ping
         env:
           # Public by design: served from /{key}.txt so IndexNow can verify it.
-          INDEXNOW_KEY: a48df6c167094534b369300a89f8f530
+          INDEXNOW_KEY: d29e493defd0ac51b2e935a5de7bb501
           # A real credential, unlike the IndexNow key. Submission is skipped
           # with a notice when the secret is absent, so forks stay green.
           BING_API_KEY: ${{ secrets.BING_API_KEY }}

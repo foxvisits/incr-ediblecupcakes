@@ -134,7 +134,7 @@ Skrypt `update-seo.mjs`:
 3. **`public/{INDEXNOW_KEY}.txt`** — weryfikacja Bing Webmaster IndexNow
 4. **IndexNow API** — szybka indeksacja Bing / Yandex
 
-Klucz IndexNow (publiczny): `a48df6c167094534b369300a89f8f530`  
+Klucz IndexNow (publiczny): `d29e493defd0ac51b2e935a5de7bb501`  
 Override: env `INDEXNOW_KEY`
 
 `robots.txt` — Allow dla GPTBot, Google-Extended, PerplexityBot + Sitemap.

@@ -23,6 +23,19 @@ export function ensureIndexNowKeyFile() {
   return keyPath;
 }
 
+async function keyFileIsLive(tries = Number(process.env.INDEXNOW_KEY_WAIT_TRIES ?? 18), delayMs = 20000) {
+  for (let i = 0; i < tries; i++) {
+    try {
+      const res = await fetch(`${INDEXNOW_KEY_URL}?check=${Date.now()}`, { cache: 'no-store' });
+      if (res.ok && (await res.text()).trim() === INDEXNOW_KEY) return true;
+    } catch {
+      /* network hiccup: try again */
+    }
+    if (i + 1 < tries) await new Promise((r) => setTimeout(r, delayMs));
+  }
+  return false;
+}
+
 /**
  * Submit URLs to IndexNow (Bing, Yandex, etc.).
  * @param {string[]} urlList absolute https URLs
@@ -35,6 +48,16 @@ export async function submitIndexNow(urlList) {
   }
 
   ensureIndexNowKeyFile();
+
+  // The key file reaches the live site with the same push that triggers this
+  // run, and Netlify can take minutes to deploy it. Submitting before it is
+  // live fails verification, and Bing then refused the key for weeks with
+  // "UserForbiddedToAccessSite" (November 2026). Wait for the live file first,
+  // and skip this round rather than submit against a missing key.
+  if (!(await keyFileIsLive())) {
+    console.warn(`  ⚠️  IndexNow skipped: ${INDEXNOW_KEY_URL} is not live yet`);
+    return { ok: false, status: 0, count: 0 };
+  }
 
   const body = {
     host: SITE_HOST,
