@@ -2099,7 +2099,8 @@
       "category": "classic",
       "notes": "target keyword: neapolitan cupcakes. One batter split three ways (vanilla, chocolate, strawberry) layered in each liner, tri-color swirl frosting with a three-section piping bag.",
       "priority": 38,
-      "status": "idea"
+      "status": "draft",
+      "slug": "neapolitan-cupcakes"
     },
     {
       "id": "r201",
