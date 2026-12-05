@@ -297,15 +297,35 @@ const FRAGMENT_ENDINGS = new Set([
   'below', 'here', 'there', 'then', 'also', 'just', 'still', 'only', 'really',
 ]);
 
+/**
+ * A paragraph that ends in . ! or ? is a finished sentence, whatever its last
+ * word. Checking the last word first called "...whipped cream on top." and
+ * "...both options are explained below." fragments, because "top" and "below"
+ * are on the list, and the merge then dropped the full stop: "on top Two
+ * things make it work" (found on recipe drafts and one live recipe, December
+ * 2026). The word list only applies to a paragraph with no closing mark.
+ */
 function isProseFragment(text) {
   const trimmed = text.trim();
   const words = trimmed.replace(/\.+$/, '').split(/\s+/);
-  const last = words[words.length - 1].toLowerCase().replace(/[.,;:!?]+$/, '');
-  if (FRAGMENT_ENDINGS.has(last)) return true;
   if (/\bvs\.?$/i.test(trimmed)) return true;
   if (words.length <= 4) return true;
   if (/^[a-z'"]/.test(trimmed)) return true;
+  if (/[.!?]["')\]]?$/.test(trimmed)) return false;
+  const last = words[words.length - 1].toLowerCase().replace(/[.,;:!?]+$/, '');
+  if (FRAGMENT_ENDINGS.has(last)) return true;
   return false;
+}
+
+/**
+ * Join two paragraphs into one. The full stop at the join is dropped only when
+ * the second part carries on in lower case ("Soft and fluffy." + "cupcakes
+ * that..."); when it starts a new sentence the stop stays, or the two
+ * sentences run together.
+ */
+function joinBlocks(first, second) {
+  if (/[.!?]["')\]]?$/.test(first.trim()) && /^["'(]?[A-Z0-9]/.test(second.trim())) return `${first.trim()} ${second.trim()}`;
+  return `${first.trim().replace(/\.+$/, '')} ${second.trim()}`;
 }
 
 function mergeParagraphArray(paragraphs) {
@@ -315,7 +335,7 @@ function mergeParagraphArray(paragraphs) {
     if (!p) continue;
     const prev = out[out.length - 1];
     if (prev && (isProseFragment(prev) || isProseFragment(p) || /^[a-z'"]/.test(p))) {
-      out[out.length - 1] = `${prev.replace(/\.+$/, '')} ${p}`.replace(/\s{2,}/g, ' ');
+      out[out.length - 1] = joinBlocks(prev, p).replace(/\s{2,}/g, ' ');
     } else {
       out.push(p);
     }
@@ -334,7 +354,7 @@ export function repairBrokenProse(text) {
       continue;
     }
     if (isProseFragment(buf)) {
-      buf = `${buf.replace(/\.+$/, '')} ${block}`;
+      buf = joinBlocks(buf, block);
     } else {
       merged.push(buf.replace(/\s{2,}/g, ' '));
       buf = block;
