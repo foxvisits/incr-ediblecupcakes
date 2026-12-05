@@ -1901,7 +1901,8 @@
       "category": "classic",
       "notes": "target keyword: key lime pie cupcakes. Graham cracker crust baked in the liner, lime cupcake, key lime curd filling, whipped cream, lime zest. Bottled key lime juice works.",
       "priority": 16,
-      "status": "idea"
+      "status": "draft",
+      "slug": "key-lime-pie-cupcakes"
     },
     {
       "id": "r179",
