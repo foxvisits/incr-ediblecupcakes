@@ -89,9 +89,16 @@ jobs:
               if echo "$body" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{const j=JSON.parse(s);const m=j.content?j:j.data;process.exit(m&&Array.isArray(m.content)&&m.content.some(b=>b.type==="text")?0:1)}catch{process.exit(1)}})'; then
                 echo "kie.ai text ($model) works."; break
               fi
-              if [ "$try" -lt 3 ] && echo "$body" | grep -qiE 'resources are tight|try again later|overloaded|"code":5[0-9][0-9]'; then
-                echo "kie.ai is busy (try $try): $(echo "$body" | head -c 200). Waiting a minute."
-                sleep 60; continue
+              if echo "$body" | grep -qiE 'resources are tight|try again later|overloaded|internal error|"code":5[0-9][0-9]'; then
+                if [ "$try" -lt 3 ]; then
+                  echo "kie.ai is busy (try $try): $(echo "$body" | head -c 200). Waiting a minute."
+                  sleep 60; continue
+                fi
+                # Busy is not broken: the key and model were not rejected, and
+                # the generator waits out service errors per draft. Stopping
+                # here lost a whole 46-recipe run on 5 December 2026.
+                echo "::warning::kie.ai still busy after 3 tries; generating anyway, each draft waits out service errors."
+                break
               fi
               echo "::error::kie.ai text request failed for model $model: $(echo "$body" | head -c 400)"; fail=1; break
             done
