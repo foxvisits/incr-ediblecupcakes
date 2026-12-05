@@ -2172,7 +2172,8 @@
       "category": "seasonal",
       "notes": "target keyword: king cake cupcakes. Mardi Gras (February 9, 2027): cinnamon brioche-style cupcake, cream cheese filling, glaze, purple, green and gold sanding sugar. Never bake a plastic baby inside; place it on top or skip it.",
       "priority": 42,
-      "status": "idea"
+      "status": "draft",
+      "slug": "king-cake-cupcakes"
     },
     {
       "id": "r205",
@@ -2180,7 +2181,8 @@
       "category": "seasonal",
       "notes": "target keyword: semla cupcakes. Swedish semla for Fat Tuesday: cardamom cupcake with the top cut off, almond paste filling, whipped cream, the lid on top, powdered sugar. Contains almonds.",
       "priority": 43,
-      "status": "idea"
+      "status": "draft",
+      "slug": "semla-cupcakes"
     },
     {
       "id": "r206",
@@ -2188,7 +2190,8 @@
       "category": "seasonal",
       "notes": "target keyword: raspberry white chocolate cupcakes. Valentine's Day: white chocolate cupcake, raspberry filling, freeze-dried raspberry white chocolate buttercream with natural pink color.",
       "priority": 44,
-      "status": "idea"
+      "status": "draft",
+      "slug": "raspberry-white-chocolate-cupcakes"
     },
     {
       "id": "r207",
@@ -2196,7 +2199,8 @@
       "category": "gourmet",
       "notes": "target keyword: lava cupcakes. Valentine's Day dessert for two or twelve: chocolate cupcakes with a frozen ganache center that melts, served warm with a dollop of whipped cream. Explain timing so the center stays molten.",
       "priority": 45,
-      "status": "idea"
+      "status": "draft",
+      "slug": "molten-chocolate-lava-cupcakes"
     },
     {
       "id": "r208",
@@ -2204,7 +2208,8 @@
       "category": "seasonal",
       "notes": "target keyword: guinness cupcakes. St. Patrick's Day (March 17): dark chocolate cupcake made with Guinness stout, Irish cream or vanilla cream cheese frosting that looks like the foam on a pint.",
       "priority": 46,
-      "status": "idea"
+      "status": "draft",
+      "slug": "guinness-chocolate-cupcakes"
     }
   ]
 }
