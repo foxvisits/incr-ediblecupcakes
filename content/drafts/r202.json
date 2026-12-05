@@ -2,7 +2,7 @@
   "title": "Olive Oil Lemon Cupcakes",
   "slug": "olive-oil-lemon-cupcakes",
   "shortDescription": "Olive oil lemon cupcakes take 25 minutes to prep and 18 minutes to bake, then get a light lemon mascarpone swirl.",
-  "description": "Olive oil cake is a classic Mediterranean dessert, popular in Italy, Spain, and Greece. Bakers use olive oil instead of butter, so the crumb stays soft and moist for days. These cupcakes shrink that idea into single servings. The flavor mix is simple: fruity olive oil, fresh lemon zest, and a little lemon juice. Whipping the eggs with sugar first gives the cupcakes a light, airy lift without any butter creaming. Pick a mild, fruity extra virgin olive oil for these. Look for tasting notes like grassy, buttery, or fruity. Skip any oil that tastes peppery or bitter in a spoonful, since baking can make those notes stronger. The frosting is lightly sweet lemon mascarpone, whipped soft and swirled high. It tastes like a fresh cream topping with a little tang. Keep these in the fridge because of the mascarpone.",
+  "description": "Olive oil cake is a classic Mediterranean dessert, popular in Italy, Spain, and Greece. Bakers use olive oil instead of butter, so the crumb stays soft and moist for days. These cupcakes shrink that idea into single servings. The flavor mix is simple: fruity olive oil, fresh lemon zest, and a little lemon juice. Whipping the eggs with sugar first gives the cupcakes a light, airy lift without any butter creaming. Pick a mild, fruity extra virgin olive oil for these. Look for tasting notes like grassy, buttery, or fruity. Skip any oil that tastes peppery or bitter in a spoonful, since those notes can carry through into the cake. The frosting is lightly sweet lemon mascarpone, whipped soft and swirled high. It tastes like a fresh cream topping with a little tang. Keep these in the fridge because of the mascarpone.",
   "category": "gourmet",
   "difficulty": "Easy",
   "prepTime": "25 mins",
@@ -44,7 +44,7 @@
   ],
   "tips": [
     "Choose the olive oil carefully: pick a mild, fruity extra virgin oil, often labeled delicate or buttery. Taste a spoonful first. If it feels sharply peppery or bitter, save it for salads.",
-    "Do not use a pungent or very solid oil, and avoid plain light olive oil if you want real flavor. Light olive oil is mild but tastes flat.",
+    "Do not use a pungent or very robust oil, and avoid plain light olive oil if you want real flavor. Light olive oil is mild but tastes flat.",
     "Beat the eggs and sugar the full 3 minutes and stop the frosting early. These are the two steps that decide whether the cupcakes are fluffy and the frosting stays smooth.",
     "Make ahead: bake the cupcakes up to 2 days early and store them airtight at room temperature. Frost the day you serve them, and keep frosted cupcakes in the fridge for up to 3 days.",
     "Food safety: mascarpone and whipped cream frosting should not sit out more than 2 hours (1 hour above 90°F).",
@@ -53,7 +53,7 @@
   "faq": [
     {
       "question": "Which olive oil is best for olive oil cupcakes?",
-      "answer": "Use a mild, fruity extra virgin olive oil with grassy or buttery notes. Avoid very peppery or bitter oils, since baking makes those flavors stronger."
+      "answer": "Use a mild, fruity extra virgin olive oil with grassy or buttery notes. Avoid very peppery or bitter oils, since those flavors can come through in the cake."
     },
     {
       "question": "Will olive oil cupcakes taste like olive oil?",
@@ -97,12 +97,12 @@
     "best olive oil for baking cupcakes"
   ],
   "nutritionInfo": {
-    "calories": 325,
-    "carbs": 29,
+    "calories": 400,
+    "carbs": 36,
     "protein": 4,
-    "fat": 22,
+    "fat": 29,
     "fiber": 0,
-    "sugar": 18
+    "sugar": 22
   },
   "dietaryBadges": [
     "Vegetarian"

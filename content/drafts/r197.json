@@ -1,13 +1,13 @@
 {
   "title": "Limoncello Cupcakes",
   "slug": "limoncello-cupcakes",
-  "shortDescription": "Limoncello cupcakes take 25 minutes to prep and 18 minutes to bake, then get a limoncello soak, lemon mascarpone frosting and candied lemon peel.",
-  "description": "Limoncello is an Italian lemon liqueur from the Amalfi Coast and Sorrento, made by steeping lemon peel in strong spirit. These cupcakes borrow that bright, sweet lemon taste and put it in a tender lemon crumb The trick is a simple syrup soak. You poke holes in the warm cupcakes and brush on limoncello syrup, so every bite stays moist and tastes like lemon from the inside out. The frosting is lemon mascarpone buttercream. It is softer and less sweet than a standard American buttercream, and the candied peel on top adds a chewy, citrusy bite. Want an alcohol-free version? Swap the limoncello for a lemon juice syrup. The method stays the same, and the tips below show you how.",
+  "shortDescription": "Limoncello cupcakes take 25 minutes to prep and 45 minutes to bake and cook. They get a limoncello soak, lemon mascarpone frosting and candied lemon peel, plus about 1 hour to cool and chill.",
+  "description": "Limoncello is an Italian lemon liqueur from the Amalfi Coast and Sorrento, made by steeping lemon peel in strong spirit. These cupcakes borrow that bright, sweet lemon taste and put it in a tender lemon crumb. The trick is a simple syrup soak. You poke holes in the warm cupcakes and brush on limoncello syrup, so every bite stays moist and tastes like lemon from the inside out. The frosting is lemon mascarpone buttercream. It is softer and less sweet than a standard American buttercream, and the candied peel on top adds a chewy, citrusy bite. Want an alcohol-free version? Swap the limoncello for a lemon juice syrup. The method stays the same, and the tips below show you how.",
   "category": "gourmet",
   "difficulty": "Medium",
   "prepTime": "25 mins",
-  "cookTime": "18 mins",
-  "totalTime": "43 mins",
+  "cookTime": "45 mins",
+  "totalTime": "70 mins",
   "servings": 12,
   "ingredients": [
     "For the lemon cupcakes:",
@@ -46,22 +46,22 @@
     "Beat in the eggs one at a time. Add the vanilla. Mix the lemon juice into the buttermilk, then add it to the batter in two parts, alternating with the flour mixture in three parts. Stop mixing as soon as no dry flour is left.",
     "Fill each liner about 2/3 full. Bake 16 to 18 minutes, until a toothpick comes out clean and the tops spring back. Cool in the pan for 5 minutes.",
     "Make the syrup while the cupcakes bake. Simmer 1/4 cup sugar and 1/4 cup water for 2 minutes, until the sugar dissolves. Take it off the heat, cool 2 minutes, then stir in the limoncello.",
-    "Make the candied peel in a small pot. Cover the peel strips with cold water, bring to a boil, then drain. Repeat once. Simmer the strips in 1/2 cup sugar and 1/2 cup water for 15 minutes, until see-through. Lift them out, roll them in the extra 2 tbsp sugar and dry on parchment.",
     "Poke each warm cupcake 8 to 10 times with a toothpick. Brush on the syrup 1 tablespoon at a time, letting it sink in. Cool the cupcakes completely, at least 45 minutes.",
+    "While the soaked cupcakes cool, make the candied peel in a small pot. Cover the peel strips with cold water, bring to a boil, then drain. Repeat once. Simmer the strips in 1/2 cup sugar and 1/2 cup water for 15 minutes, until see-through. Lift them out, roll them in the extra 2 tbsp sugar and dry on parchment.",
     "Beat the butter 2 minutes until creamy. Add the powdered sugar and salt and beat until smooth. Fold in the cold mascarpone, zest, lemon juice and limoncello with a spatula, then beat on low speed for no more than 20 seconds.",
     "Pipe or swirl the frosting onto the cooled cupcakes. Top each with a few curls of candied peel. Chill 20 minutes to set the frosting before serving."
   ],
   "tips": [
     "Soak while warm. Warm cupcakes drink up the syrup, and cold ones leave it pooling on top. Brush slowly in small amounts so the crumb turns tender, not soggy.",
     "Keep the mascarpone cold and mix it in last. Overbeating makes it grainy and loose. If the frosting looks runny, chill it 15 minutes and stir gently.",
-    "Alcohol-free swap: mix 3 tbsp lemon juice, 1 tbsp water and 1/4 tsp lemon extract in place of the limoncello in the syrup. For the frosting, use 1 tbsp lemon juice instead. The syrup is not boiled after the limoncello goes in, so use this version for kids or anyone avoiding alcohol.",
+    "Alcohol-free swap: mix 3 tbsp lemon juice, 1 tbsp water and 1/4 tsp alcohol-free lemon flavoring in place of the limoncello in the syrup. For the frosting, use 1 tbsp lemon juice instead. The syrup is not boiled after the limoncello goes in, so use this version for kids or anyone avoiding alcohol.",
     "Blanch the peel twice. The two boils remove the bitter white pith taste. Slice the strips thin, about 1/4 inch wide, so they turn soft and chewy.",
     "Make ahead: bake and soak the cupcakes up to 1 day ahead and keep them covered at room temperature. Frost on the day you serve. Store frosted cupcakes in the fridge for up to 3 days and let them sit 20 minutes before eating. Do not leave them out more than 2 hours, or 1 hour above 90°F."
   ],
   "faq": [
     {
       "question": "Can I make limoncello cupcakes without alcohol?",
-      "answer": "Yes. Swap the limoncello in the syrup for 3 tbsp lemon juice, 1 tbsp water and 1/4 tsp lemon extract. Use lemon juice in the frosting too. The cupcakes stay moist and bright."
+      "answer": "Yes. Swap the limoncello in the syrup for 3 tbsp lemon juice, 1 tbsp water and 1/4 tsp alcohol-free lemon flavoring. Use lemon juice in the frosting too. The cupcakes stay moist and bright."
     },
     {
       "question": "Does the alcohol bake out of limoncello cupcakes?",
@@ -106,12 +106,12 @@
     "Italian lemon cupcakes"
   ],
   "nutritionInfo": {
-    "calories": 430,
-    "carbs": 55,
+    "calories": 540,
+    "carbs": 69,
     "protein": 4,
-    "fat": 22,
+    "fat": 28,
     "fiber": 0,
-    "sugar": 41
+    "sugar": 51
   },
   "dietaryBadges": [],
   "conclusion": "Limoncello cupcakes are a lemon lover's treat: a soft crumb, a bright syrup soak, creamy mascarpone frosting and chewy candied peel. Soak them warm, keep the mascarpone cold, and you get a bakery-style result at home. Serve them chilled for a spring party, a brunch or a dinner dessert.",

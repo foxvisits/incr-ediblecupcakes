@@ -1,13 +1,13 @@
 {
   "title": "Pina Colada Cupcakes",
   "slug": "pina-colada-cupcakes",
-  "shortDescription": "Pina colada cupcakes with pineapple coconut crumb and coconut cream cheese frosting take 25 minutes to prep and 18 minutes to bake.",
+  "shortDescription": "Pina colada cupcakes with pineapple coconut crumb and coconut cream cheese frosting take 25 minutes to prep and 19 minutes to bake.",
   "description": "Pina colada cupcakes turn the classic Puerto Rican cocktail into a soft, moist cupcake. Pineapple, coconut and a little rum are the three flavors that define the drink, and they work just as well in a cake. The batter uses crushed pineapple and coconut milk, so the crumb stays tender and fruity. A light rum soak is optional and easy to skip. The frosting is cream cheese blended with butter and a splash of coconut cream. Toasted coconut and a small pineapple wedge finish each cupcake. The two steps that matter most are draining the pineapple well and brushing the soak on while the cupcakes are still warm. Both are covered below.",
   "category": "tropical",
   "difficulty": "Medium",
   "prepTime": "25 mins",
-  "cookTime": "18 mins",
-  "totalTime": "43 mins",
+  "cookTime": "19 mins",
+  "totalTime": "44 mins",
   "servings": 12,
   "ingredients": [
     "1 1/2 cups all-purpose flour",
@@ -34,7 +34,7 @@
   ],
   "instructions": [
     "Heat the oven to 350°F. Line a 12-cup muffin pan with paper liners.",
-    "Drain the crushed pineapple in a fine sieve. Press it with a spoon, then pat it with paper towels. Save 2 tbsp of the juice for the soak. Wet pineapple makes dense, gummy cupcakes.",
+    "Drain the crushed pineapple in a fine sieve. Press it with a spoon, then pat it with paper towels. Save 2 tbsp of the juice for the soak, or 4 tbsp for the alcohol-free soak. Wet pineapple makes dense, gummy cupcakes.",
     "Whisk the flour, baking powder, baking soda and salt in a medium bowl.",
     "Beat the butter and sugar for 3 minutes until pale and fluffy. Add the eggs one at a time, then the vanilla and coconut extract.",
     "Add the flour mix in three parts, alternating with the coconut milk. Start and end with flour. Mix only until no dry streaks remain.",
@@ -71,7 +71,7 @@
     },
     {
       "question": "Do these cupcakes need to be refrigerated?",
-      "answer": "Yes, once frosted. The cream cheese frosting and coconut milk batter should go in the fridge after 2 hours at room temperature."
+      "answer": "Yes, once frosted. The cream cheese frosting and fresh pineapple should go in the fridge after 2 hours, or 1 hour above 90°F."
     }
   ],
   "tags": [
@@ -100,12 +100,12 @@
     "toasted coconut cupcakes"
   ],
   "nutritionInfo": {
-    "calories": 395,
-    "carbs": 54,
+    "calories": 480,
+    "carbs": 66,
     "protein": 4,
-    "fat": 19,
+    "fat": 23,
     "fiber": 1,
-    "sugar": 42
+    "sugar": 51
   },
   "dietaryBadges": [
     "vegetarian"

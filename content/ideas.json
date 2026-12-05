@@ -2092,8 +2092,9 @@
       "category": "tropical",
       "notes": "target keyword: pina colada cupcakes. Pineapple coconut cupcake, optional rum soak, coconut cream cheese frosting, toasted coconut, pineapple wedge.",
       "priority": 34,
-      "status": "draft",
-      "slug": "pina-colada-cupcakes"
+      "status": "scheduled",
+      "slug": "pina-colada-cupcakes",
+      "publishAt": "2027-01-24T06:00:00+01:00"
     },
     {
       "id": "r197",
@@ -2101,8 +2102,9 @@
       "category": "gourmet",
       "notes": "target keyword: limoncello cupcakes. Lemon cupcake soaked with limoncello syrup, lemon mascarpone frosting, candied lemon peel. Give an alcohol-free version.",
       "priority": 35,
-      "status": "draft",
-      "slug": "limoncello-cupcakes"
+      "status": "scheduled",
+      "slug": "limoncello-cupcakes",
+      "publishAt": "2027-01-25T06:00:00+01:00"
     },
     {
       "id": "r198",
@@ -2110,8 +2112,9 @@
       "category": "classic",
       "notes": "target keyword: hummingbird cupcakes. Southern hummingbird cake: banana, crushed pineapple, cinnamon and toasted pecans, cream cheese frosting. Contains pecans.",
       "priority": 36,
-      "status": "draft",
-      "slug": "hummingbird-cupcakes"
+      "status": "scheduled",
+      "slug": "hummingbird-cupcakes",
+      "publishAt": "2027-01-26T06:00:00+01:00"
     },
     {
       "id": "r199",
@@ -2119,8 +2122,9 @@
       "category": "classic",
       "notes": "target keyword: german chocolate cupcakes. Mild chocolate cupcake, cooked coconut pecan custard topping, a ring of chocolate buttercream. Note that the name comes from Sam German, not Germany.",
       "priority": 37,
-      "status": "draft",
-      "slug": "german-chocolate-cupcakes"
+      "status": "scheduled",
+      "slug": "german-chocolate-cupcakes",
+      "publishAt": "2027-01-27T06:00:00+01:00"
     },
     {
       "id": "r200",
@@ -2128,8 +2132,9 @@
       "category": "classic",
       "notes": "target keyword: neapolitan cupcakes. One batter split three ways (vanilla, chocolate, strawberry) layered in each liner, tri-color swirl frosting with a three-section piping bag.",
       "priority": 38,
-      "status": "draft",
-      "slug": "neapolitan-cupcakes"
+      "status": "scheduled",
+      "slug": "neapolitan-cupcakes",
+      "publishAt": "2027-01-28T06:00:00+01:00"
     },
     {
       "id": "r201",
@@ -2137,8 +2142,9 @@
       "category": "classic",
       "notes": "target keyword: root beer float cupcakes. Root beer in the batter, root beer reduction, vanilla ice cream style frosting, a striped straw piece.",
       "priority": 39,
-      "status": "draft",
-      "slug": "root-beer-float-cupcakes"
+      "status": "scheduled",
+      "slug": "root-beer-float-cupcakes",
+      "publishAt": "2027-01-29T06:00:00+01:00"
     },
     {
       "id": "r202",
@@ -2146,8 +2152,9 @@
       "category": "gourmet",
       "notes": "target keyword: olive oil cupcakes. Mediterranean olive oil cake as cupcakes: fruity extra virgin olive oil, lemon zest, light lemon mascarpone frosting. Explain which olive oil to choose.",
       "priority": 40,
-      "status": "draft",
-      "slug": "olive-oil-lemon-cupcakes"
+      "status": "scheduled",
+      "slug": "olive-oil-lemon-cupcakes",
+      "publishAt": "2027-01-30T06:00:00+01:00"
     },
     {
       "id": "r203",
@@ -2155,8 +2162,9 @@
       "category": "gourmet",
       "notes": "target keyword: cherry bakewell cupcakes. British Bakewell tart: almond sponge cupcake, cherry jam center, almond icing glaze, glacé cherry on top. Contains almonds.",
       "priority": 41,
-      "status": "draft",
-      "slug": "cherry-bakewell-cupcakes"
+      "status": "scheduled",
+      "slug": "cherry-bakewell-cupcakes",
+      "publishAt": "2027-01-31T06:00:00+01:00"
     },
     {
       "id": "r204",

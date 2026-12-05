@@ -1,13 +1,13 @@
 {
   "title": "Neapolitan Cupcakes",
   "slug": "neapolitan-cupcakes",
-  "shortDescription": "Neapolitan cupcakes take 25 minutes to prep and 18 minutes to bake, with one batter split into vanilla, chocolate and strawberry layers.",
-  "description": "Neapolitan cupcakes borrow their look from Neapolitan ice cream, the three-stripe brick of vanilla, chocolate and strawberry named after Naples, Italy. Here you get all three flavors in every bite, plus a tri-color swirl on top You make one simple vanilla batter and split it into thirds. Cocoa turns one part chocolate. Freeze-dried strawberry powder turns another part pink and gives real fruit flavor without adding extra liquid. The layers go into each liner side by side, so every cupcake bakes up with three flavors. The frosting uses the same three flavors, piped from one bag with three sections. Two steps decide success here: splitting the batter evenly and loading the piping bag in thirds. Both are easy once you see how they work, and the instructions walk you through each one.",
+  "shortDescription": "Neapolitan cupcakes take 25 minutes to prep and 20 minutes to bake, with one batter split into vanilla, chocolate and strawberry layers.",
+  "description": "Neapolitan cupcakes borrow their look from Neapolitan ice cream, the three-stripe brick of vanilla, chocolate and strawberry named after Naples, Italy. Here you get all three flavors in every bite, plus a tri-color swirl on top. You make one simple vanilla batter and split it into thirds. Cocoa turns one part chocolate. Freeze-dried strawberry powder turns another part pink and gives real fruit flavor without adding extra liquid. The layers go into each liner side by side, so every cupcake bakes up with three flavors. The frosting uses the same three flavors, piped from one bag with three sections. Two steps decide success here: splitting the batter evenly and loading the piping bag in thirds. Both are easy once you see how they work, and the instructions walk you through each one.",
   "category": "classic",
   "difficulty": "Medium",
   "prepTime": "25 mins",
-  "cookTime": "18 mins",
-  "totalTime": "43 mins",
+  "cookTime": "20 mins",
+  "totalTime": "45 mins",
   "servings": 12,
   "ingredients": [
     "1 3/4 cups all-purpose flour (batter)",
@@ -46,7 +46,7 @@
     "Use freeze-dried strawberry powder, not fresh puree. Fresh fruit adds water, which makes the pink layer dense and gray when baked.",
     "For the cleanest swirl, load the bag in thirds with the plastic wrap log. Pipe a little onto a plate first to line up the colors before you frost.",
     "Make ahead: bake the cupcakes up to 2 days early and keep them airtight. Frost on the day you serve. Frosted cupcakes keep in the fridge for 4 days, so let them sit 20 minutes before eating.",
-    "Swap: for dairy-free cupcakes, use dairy-free butter sticks and oat milk in both the batter and the frosting. If you cannot find strawberry powder, use strawberry extract and a drop of pink gel color, though the flavor will be milder."
+    "Swap: for dairy-free cupcakes, use dairy-free butter sticks and oat milk in the batter. In the frosting, use dairy-free butter sticks and full-fat coconut cream instead of heavy cream. If you cannot find strawberry powder, use strawberry extract and a drop of pink gel color, though the flavor will be milder."
   ],
   "faq": [
     {
@@ -91,12 +91,12 @@
     "cupcakes with three flavors"
   ],
   "nutritionInfo": {
-    "calories": 420,
-    "carbs": 56,
+    "calories": 530,
+    "carbs": 71,
     "protein": 4,
-    "fat": 20,
+    "fat": 25,
     "fiber": 1,
-    "sugar": 41
+    "sugar": 52
   },
   "dietaryBadges": [
     "vegetarian"
