@@ -2126,7 +2126,8 @@
       "category": "gourmet",
       "notes": "target keyword: cherry bakewell cupcakes. British Bakewell tart: almond sponge cupcake, cherry jam center, almond icing glaze, glacé cherry on top. Contains almonds.",
       "priority": 41,
-      "status": "idea"
+      "status": "draft",
+      "slug": "cherry-bakewell-cupcakes"
     },
     {
       "id": "r204",
