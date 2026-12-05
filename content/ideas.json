@@ -2072,7 +2072,8 @@
       "category": "gourmet",
       "notes": "target keyword: limoncello cupcakes. Lemon cupcake soaked with limoncello syrup, lemon mascarpone frosting, candied lemon peel. Give an alcohol-free version.",
       "priority": 35,
-      "status": "idea"
+      "status": "draft",
+      "slug": "limoncello-cupcakes"
     },
     {
       "id": "r198",
