@@ -1002,6 +1002,150 @@
       "status": "scheduled",
       "slug": "cupcake-measurement-conversions-cups-to-grams",
       "publishAt": "2027-01-07T13:07:00+02:00"
+    },
+    {
+      "id": "g086",
+      "title": "Christmas Cupcake Ideas",
+      "category": "Occasions & Planning",
+      "targetKeyword": "christmas cupcake ideas",
+      "notes": "Collection page. Group the recipes by mood (cozy spice, chocolate and peppermint, fun decorated designs, allergy-friendly options for mixed guests). Sections: choosing a mix for a cookie swap or party, make-ahead and freezing plan for December, simple holiday decorations (sanding sugar, rosemary sprigs that are washed, candy canes), packing cupcakes as gifts, dairy frosting food safety.",
+      "featuredRecipes": [
+        "red-velvet-reindeer-cupcakes",
+        "snowman-top-hat-cupcakes",
+        "christmas-tree-swirl-cupcakes",
+        "spiced-gingerbread-latte-cupcakes",
+        "brown-sugar-eggnog-cupcakes",
+        "white-chocolate-snowflake-cupcakes",
+        "cranberry-orange-sparkle-cupcakes",
+        "hot-cocoa-cupcakes-with-marshmallow-swirl",
+        "mint-chocolate-swirl-cupcakes",
+        "vegan-gingerbread-cupcakes",
+        "vegan-peppermint-chocolate-cupcakes",
+        "keto-christmas-spice-cupcakes",
+        "keto-peppermint-mocha-cupcakes",
+        "gluten-free-almond-snowflake-cupcakes",
+        "gluten-free-ginger-molasses-cupcakes"
+      ],
+      "priority": 1,
+      "status": "idea"
+    },
+    {
+      "id": "g087",
+      "title": "How to Soak Cupcakes: Tres Leches, Syrups and Liqueurs",
+      "category": "Advanced Techniques",
+      "targetKeyword": "how to soak cupcakes",
+      "notes": "When to soak (warm cake, cool syrup or the reverse), how to poke, how much liquid a standard cupcake absorbs (about 1 to 2 tablespoons), simple syrup ratios, milk soaks for tres leches and their fridge storage, coffee soaks for tiramisu, alcohol soaks and alcohol-free swaps, avoiding a soggy bottom, which liners hold up.",
+      "priority": 2,
+      "status": "idea"
+    },
+    {
+      "id": "g088",
+      "title": "How to Make Meringue Topping for Cupcakes",
+      "category": "Frosting & Decoration",
+      "targetKeyword": "meringue frosting for cupcakes",
+      "notes": "Swiss, Italian and French meringue compared for cupcakes, food safety (Swiss and Italian reach 160°F), stiff peaks, piping and torching without a torch (broiler), why meringue weeps or beads and how to stop it, storage limits. Different from Swiss meringue BUTTERcream: this is the marshmallowy toasted topping.",
+      "priority": 3,
+      "status": "idea"
+    },
+    {
+      "id": "g089",
+      "title": "How to Bake with Matcha: Grades, Color and Ratios for Cupcakes",
+      "category": "Ingredients 101",
+      "targetKeyword": "baking with matcha",
+      "notes": "Culinary vs ceremonial grade, how much matcha per cup of flour, sifting, why matcha turns brown in the oven and how to keep color (lower temp, less baking soda, cover), pairing with white chocolate, citrus and berries, storage of matcha powder.",
+      "priority": 4,
+      "status": "idea"
+    },
+    {
+      "id": "g090",
+      "title": "How to Get Strong Lemon Flavor in Cupcakes",
+      "category": "Baking Basics",
+      "targetKeyword": "how to make lemon cupcakes more lemony",
+      "notes": "Why juice alone tastes weak after baking, rubbing zest into sugar, lemon extract vs oil, lemon syrup soak, curd filling, lemon in the frosting without curdling, acid and baking soda balance, which lemons (Meyer vs Eureka) and how many per batch. Works for lime, orange and blood orange too.",
+      "priority": 5,
+      "status": "idea"
+    },
+    {
+      "id": "g091",
+      "title": "Caramel and Dulce de Leche Fillings for Cupcakes",
+      "category": "Frosting & Decoration",
+      "targetKeyword": "caramel filling for cupcakes",
+      "notes": "Wet vs dry caramel, thick caramel that stays put in a cored cupcake, salted caramel sauce ratio, making dulce de leche on the stove (never boil an unopened can), store-bought shortcuts, fixing grainy or seized caramel, storage.",
+      "priority": 6,
+      "status": "idea"
+    },
+    {
+      "id": "g092",
+      "title": "How to Heat-Treat Flour for Edible Cookie Dough Frosting",
+      "category": "Baking Basics",
+      "targetKeyword": "how to heat treat flour",
+      "notes": "Why raw flour is a food safety risk (it can carry E. coli), oven and microwave methods with a thermometer (160°F), cooling and sifting, eggless cookie dough frosting ratios, storage. Keep advice in line with FDA guidance.",
+      "priority": 7,
+      "status": "idea"
+    },
+    {
+      "id": "g093",
+      "title": "Types of Cupcake Liners: Paper, Foil, Greaseproof and Tulip",
+      "category": "Equipment",
+      "targetKeyword": "types of cupcake liners",
+      "notes": "Standard paper, greaseproof, foil-lined, silicone, tulip and parchment wraps compared: color fade, grease spots, sticking, standing without a pan, sizes (mini, standard, jumbo) and how much batter each takes. Link the liners pulling away and sticking guides.",
+      "priority": 8,
+      "status": "idea"
+    },
+    {
+      "id": "g094",
+      "title": "How Far Ahead Can You Make Cupcakes? A Party Timeline",
+      "category": "Occasions & Planning",
+      "targetKeyword": "how far in advance can you make cupcakes",
+      "notes": "Day-by-day plan: bake and freeze unfrosted up to 2 months, make buttercream up to a week ahead, thaw and frost the day before, which frostings need the fridge, decorating on the day, how to keep cupcakes moist overnight. Link the storage and transport guides.",
+      "priority": 9,
+      "status": "idea"
+    },
+    {
+      "id": "g095",
+      "title": "Easy Cupcake Recipes for Beginners",
+      "category": "Baking Basics",
+      "targetKeyword": "easy cupcake recipes",
+      "notes": "Collection page of easy recipes. Sections: the five tools a beginner needs, how to read a cupcake recipe, the three mistakes beginners make most (cold ingredients, overmixing, overbaking), an easy first frosting, what to bake second.",
+      "featuredRecipes": [
+        "buttermilk-bakery-style-cupcakes",
+        "chocolate-fudge-cupcakes-milk-chocolate-swirl",
+        "chocolate-chip-milk-cupcakes",
+        "birthday-confetti-cupcakes",
+        "maple-vanilla-cupcakes",
+        "honey-vanilla-bean-cupcakes",
+        "creamsicle-orange-vanilla-cupcakes",
+        "peaches-and-cream-cupcakes",
+        "blueberry-muffin-cupcakes-vanilla-swirl",
+        "honey-apple-cupcakes",
+        "horchata-cupcakes",
+        "mint-chocolate-swirl-cupcakes"
+      ],
+      "priority": 10,
+      "status": "idea"
+    },
+    {
+      "id": "g096",
+      "title": "Cupcakes for Kids Birthday Parties",
+      "category": "Occasions & Planning",
+      "targetKeyword": "birthday cupcake ideas for kids",
+      "notes": "Collection page. Sections: how many to bake per child, frostings that survive little hands and a warm room, simple decorating stations, nut-free and allergy-friendly planning for classmates (link the school allergen guide), transport to school or a park, candle and topper safety.",
+      "featuredRecipes": [
+        "birthday-confetti-cupcakes",
+        "nut-free-funfetti-cupcakes",
+        "nut-free-chocolate-birthday-cupcakes",
+        "nut-free-vanilla-celebration-cupcakes",
+        "nut-free-cookies-and-cream-cupcakes",
+        "vegan-rainbow-surprise-cupcakes",
+        "chocolate-chip-milk-cupcakes",
+        "nut-free-toasted-marshmallow-cupcakes",
+        "banana-pudding-cupcakes",
+        "nut-free-sugar-cookie-cupcakes",
+        "vegan-cookies-and-cream-cupcakes",
+        "hot-cocoa-cupcakes-with-marshmallow-swirl"
+      ],
+      "priority": 11,
+      "status": "idea"
     }
   ]
 }
