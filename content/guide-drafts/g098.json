@@ -22,7 +22,7 @@
       "list": [
         "Batter: liquor replaces part of the milk or water. The cake stays fluffy, but the flavor is faint.",
         "Brushed soak: liquor goes into a simple syrup and is brushed on warm cupcakes. This gives the clearest cocktail taste.",
-        "Frosting: liquor is beaten into buttercream or mascarpone. This gives the strongest, rawest hit."
+        "Frosting: liquor is beaten into buttercream or mascarpone. This gives a sharp, raw hit, second only to the soak."
       ]
     },
     {
@@ -75,7 +75,7 @@
         "Use different liners and label it clearly too. Cross-contact with a spoon or brush can carry alcohol over."
       ],
       "list": [
-        "Espresso Martini, Irish Coffee, Tiramisu: strong cold coffee plus a splash of vanilla.",
+        "Espresso Martini, Irish Coffee, Tiramisu: strong cold coffee plus a few drops of alcohol-free vanilla flavoring.",
         "Negroni Orange: orange juice with a little grapefruit juice and strong cooled tea.",
         "Aperol Spritz: orange and grapefruit juice.",
         "Mojito: lime juice and mint syrup.",
@@ -91,7 +91,7 @@
       "heading": "Storing Boozy Cupcakes",
       "paragraphs": [
         "Keep soaked and frosted boozy cupcakes in an airtight container in the fridge for up to 3 days. Let them sit at room temperature for 30 minutes before serving so the buttercream softens and the flavor opens up.",
-        "You can freeze unfrosted, unsoaked cupcakes for up to 2 months. Brush on the soak and add the frosting after thawing, which keeps the texture fresh."
+        "You can freeze unfrosted, unsoaked cupcakes for up to 3 months. Brush on the soak and add the frosting after thawing, which keeps the texture fresh."
       ],
       "list": []
     }
@@ -107,7 +107,7 @@
   "faq": [
     {
       "question": "Does the alcohol bake out of boozy cupcakes?",
-      "answer": "No, only part of it does. USDA retention figures show about 40% remains when alcohol is stirred into batter and baked for 15 minutes. Soaks and frostings are never heated, so they keep most of their alcohol."
+      "answer": "No, only part of it does. USDA retention figures show about 40% remains when alcohol is stirred into batter and baked for 15 minutes. Soaks and frostings skip the oven, so they keep most of their alcohol."
     },
     {
       "question": "How much liquor can I put in buttercream?",
@@ -123,7 +123,7 @@
     },
     {
       "question": "How long do boozy cupcakes keep?",
-      "answer": "Soaked and frosted cupcakes keep for about 3 days in an airtight container in the fridge. Unfrosted, unsoaked cupcakes can be frozen for up to 2 months."
+      "answer": "Soaked and frosted cupcakes keep for about 3 days in an airtight container in the fridge. Unfrosted, unsoaked cupcakes can be frozen for up to 3 months."
     }
   ],
   "table": {
@@ -143,7 +143,7 @@
       [
         "Brushed soak",
         "Strongest cocktail taste",
-        "Most of it, since there is no heat",
+        "Most of it, even if the syrup is warmed",
         "Coffee, citrus and rum flavors"
       ],
       [
@@ -183,19 +183,19 @@
     },
     {
       "slug": "tiramisu-cupcakes",
-      "note": "Espresso-brushed sponge with egg-free mascarpone frosting. A great pick when you want a classic Italian dessert in single servings."
+      "note": "An espresso-brushed sponge sits under egg-free mascarpone frosting. Pick it when you want a classic Italian dessert in single servings."
     },
     {
       "slug": "guinness-chocolate-cupcakes",
-      "note": "Deep chocolate cake topped with Irish cream frosting that looks like pint foam. Perfect for St. Patrick's Day parties."
+      "note": "Deep chocolate stout cake wears Irish cream frosting that looks like pint foam. Bake it for St. Patrick's Day parties."
     },
     {
       "slug": "black-forest-cupcakes",
-      "note": "Chocolate cake, cherry filling and stabilized whipped cream. Choose this when you want a dressy dessert for a smaller crowd."
+      "note": "Chocolate cake, cherry filling with optional kirsch and stabilized whipped cream make a classic trio. Choose this when you want a dressy dessert for a smaller crowd."
     },
     {
       "slug": "negroni-orange-cupcakes",
-      "note": "A Campari-soaked sponge with bitter-sweet gin buttercream. Best for guests who like drinks that are not too sweet."
+      "note": "A Campari-soaked sponge sits under bitter-sweet gin buttercream. It suits guests who like drinks that are not too sweet."
     },
     {
       "slug": "aperol-spritz-cupcakes",
@@ -203,7 +203,7 @@
     },
     {
       "slug": "limoncello-cupcakes",
-      "note": "Lemon mascarpone frosting and candied peel sit on a limoncello soaked cake. A good choice for spring and summer tables."
+      "note": "Lemon mascarpone frosting and candied peel sit on a limoncello soaked cake. It is a good choice for spring and summer tables."
     },
     {
       "slug": "margarita-cupcakes",
@@ -211,7 +211,7 @@
     },
     {
       "slug": "mojito-lime-mint-cupcakes",
-      "note": "White rum syrup, lime zest batter and mint buttercream make a fresh, cooling bite. Ideal for hot-weather gatherings."
+      "note": "White rum syrup, lime zest batter and mint buttercream make a fresh, cooling bite. Serve it at hot-weather gatherings."
     },
     {
       "slug": "pina-colada-cupcakes",

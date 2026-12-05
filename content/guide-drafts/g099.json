@@ -32,7 +32,7 @@
       "heading": "Turning It into a Class Project",
       "paragraphs": [
         "A class project works best when each student owns one country and one cupcake. Give each student a short card with the dessert, the country and one fact about it.",
-        "Bake at home and assemble at school, so nobody needs an oven in the classroom. Ask about allergies first, since many of these cupcakes use nuts, dairy or eggs."
+        "Bake at home and assemble at school, so nobody needs an oven in the classroom. Ask about allergies first, since many of these cupcakes use nuts, dairy or eggs. Leave out the optional kirsch and coffee liqueur."
       ],
       "list": [
         "Assign one cupcake per student or pair.",
@@ -133,7 +133,7 @@
       [
         "Gulab Jamun",
         "Indian gulab jamun",
-        "Use a lidded box for the syrup soak"
+        "Lidded box in a cooler, since the frosting is cream"
       ],
       [
         "Malva Pudding",
@@ -148,7 +148,7 @@
       [
         "Butter Mochi",
         "Hawaiian butter mochi",
-        "Keep covered so it stays chewy"
+        "Add the whipped cream at the party, then keep cold"
       ],
       [
         "Tres Leches",
@@ -196,7 +196,7 @@
     },
     {
       "slug": "horchata-cupcakes",
-      "note": "Mexico's cinnamon rice drink, horchata, gives these a gentle spice. A mild pick for kids and guests who avoid strong flavors."
+      "note": "Mexico's cinnamon rice drink, horchata, gives these a gentle spice. It is a mild pick for kids and guests who avoid strong flavors."
     },
     {
       "slug": "black-forest-cupcakes",
@@ -208,11 +208,11 @@
     },
     {
       "slug": "cannoli-cupcakes",
-      "note": "Sicily's fried pastry, cannoli, supplies the sweet ricotta filling. Plan ahead, because the ricotta needs at least 4 hours to drain."
+      "note": "Sicily's fried pastry, cannoli, inspires the sweet ricotta and mascarpone frosting. Plan ahead, because the ricotta needs at least 4 hours to drain."
     },
     {
       "slug": "sticky-toffee-pudding-cupcakes",
-      "note": "Britain's sticky toffee pudding supplies the date cake and warm toffee sauce. A cozy choice for a winter table."
+      "note": "Britain's sticky toffee pudding supplies the date cake and warm toffee sauce. It makes a cozy choice for a winter table."
     },
     {
       "slug": "semla-cupcakes",
@@ -224,7 +224,7 @@
     },
     {
       "slug": "malva-pudding-cupcakes",
-      "note": "South Africa's malva pudding, a spongy apricot jam dessert, is the model here. Soak in the warm sauce just before serving."
+      "note": "South Africa's malva pudding, a spongy apricot jam dessert, is the model here. Spoon the warm sauce over them straight from the oven, then serve warm."
     },
     {
       "slug": "gulab-jamun-cupcakes",
@@ -232,7 +232,7 @@
     },
     {
       "slug": "vietnamese-coffee-cupcakes",
-      "note": "Vietnamese iced coffee with condensed milk is the idea behind the buttercream. A strong pick for coffee fans."
+      "note": "Vietnamese iced coffee with condensed milk is the idea behind the buttercream. It is a strong pick for coffee fans."
     },
     {
       "slug": "thai-tea-cupcakes",
@@ -252,7 +252,7 @@
     },
     {
       "slug": "lamington-cupcakes",
-      "note": "Australia's lamington, a jam-filled sponge in chocolate and coconut, is the model. A friendly pick for a kids' class event."
+      "note": "Australia's lamington, a sponge dipped in chocolate and coconut, is the model, plus a jam center. It is a friendly pick for a kids' class event."
     },
     {
       "slug": "butter-mochi-cupcakes",

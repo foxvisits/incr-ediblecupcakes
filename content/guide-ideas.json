@@ -1071,8 +1071,9 @@
       "targetKeyword": "how to make lemon cupcakes more lemony",
       "notes": "Why juice alone tastes weak after baking, rubbing zest into sugar, lemon extract vs oil, lemon syrup soak, curd filling, lemon in the frosting without curdling, acid and baking soda balance, which lemons (Meyer vs Eureka) and how many per batch. Works for lime, orange and blood orange too.",
       "priority": 5,
-      "status": "draft",
-      "slug": "how-to-make-lemon-cupcakes-more-lemony"
+      "status": "scheduled",
+      "slug": "how-to-make-lemon-cupcakes-more-lemony",
+      "publishAt": "2027-01-15T07:00:00+01:00"
     },
     {
       "id": "g091",
@@ -1193,8 +1194,9 @@
         "butter-mochi-cupcakes"
       ],
       "priority": 4,
-      "status": "draft",
-      "slug": "unique-cupcake-flavors-to-try"
+      "status": "scheduled",
+      "slug": "unique-cupcake-flavors-to-try",
+      "publishAt": "2027-02-04T07:00:00+01:00"
     },
     {
       "id": "g098",
@@ -1217,8 +1219,9 @@
         "black-forest-cupcakes"
       ],
       "priority": 4,
-      "status": "draft",
-      "slug": "boozy-cupcakes-cocktail-liqueur-flavors"
+      "status": "scheduled",
+      "slug": "boozy-cupcakes-cocktail-liqueur-flavors",
+      "publishAt": "2027-02-06T07:00:00+01:00"
     },
     {
       "id": "g099",
@@ -1247,8 +1250,9 @@
         "butter-mochi-cupcakes"
       ],
       "priority": 4,
-      "status": "draft",
-      "slug": "cupcakes-from-around-the-world"
+      "status": "scheduled",
+      "slug": "cupcakes-from-around-the-world",
+      "publishAt": "2027-02-02T07:00:00+01:00"
     },
     {
       "id": "g100",
@@ -1273,8 +1277,9 @@
         "nut-free-raspberry-cream-cupcakes"
       ],
       "priority": 4,
-      "status": "draft",
-      "slug": "valentines-day-cupcake-ideas"
+      "status": "scheduled",
+      "slug": "valentines-day-cupcake-ideas",
+      "publishAt": "2027-01-22T07:00:00+01:00"
     }
   ]
 }

@@ -85,7 +85,7 @@
     {
       "heading": "Allergen Notes for Nuts and Sesame",
       "paragraphs": [
-        "Black sesame and halva tahini cupcakes contain sesame, and Dubai chocolate cupcakes contain nuts. Say so on the label, even for a small party.",
+        "Black sesame, halva tahini and Dubai chocolate cupcakes contain sesame. Dubai chocolate cupcakes also contain pistachios. Say so on the label, even for a small party.",
         "Use separate plates for these cupcakes and wash bowls, spatulas and piping tips between flavors. Cross contact happens easily when seeds and nut crumbs share a counter."
       ],
       "list": []
@@ -118,7 +118,7 @@
     },
     {
       "question": "Are any of these cupcakes safe for nut or sesame allergies?",
-      "answer": "No. Black sesame and halva tahini contain sesame, and Dubai chocolate contains nuts, so label them and keep them separate."
+      "answer": "No. Black sesame, halva tahini and Dubai chocolate contain sesame, and Dubai chocolate also has pistachios. Label them and keep them separate."
     }
   ],
   "table": {
@@ -135,7 +135,7 @@
       ],
       [
         "Hojicha, Thai tea, London fog",
-        "Brew and cool tea a day early",
+        "Bake cakes one day ahead, frost on the day",
         "Buttercream swirl"
       ],
       [
@@ -181,7 +181,7 @@
   "collection": [
     {
       "slug": "black-sesame-cupcakes",
-      "note": "Gray crumb and deep roasted nuttiness make this the most dramatic cake here. Contains sesame, so label it clearly."
+      "note": "Gray crumb and deep roasted nuttiness make this the most dramatic cake here. It contains sesame, so label it clearly."
     },
     {
       "slug": "miso-caramel-cupcakes",
@@ -189,15 +189,15 @@
     },
     {
       "slug": "halva-tahini-cupcakes",
-      "note": "Swirled tahini batter, sesame frosting and a halva crunch on top. Contains sesame, so keep it away from guests who avoid it."
+      "note": "It has a swirled tahini batter, sesame frosting and a halva crunch on top. It contains sesame, so keep it away from guests who avoid it."
     },
     {
       "slug": "speculoos-brown-butter-cupcakes",
-      "note": "Brown butter and Biscoff crumb make a cozy, spiced crowd pleaser. A gentle first step for guests new to unusual flavors."
+      "note": "Brown butter and Biscoff crumb make a cozy, spiced crowd pleaser. It is a gentle first step for guests new to unusual flavors."
     },
     {
       "slug": "hojicha-cupcakes",
-      "note": "Roasted green tea goes into both the batter and the buttercream for a mellow, toasty bite. Good for guests who like tea more than sweets."
+      "note": "Roasted green tea goes into both the batter and the buttercream for a mellow, toasty bite. It suits guests who like tea more than sweets."
     },
     {
       "slug": "thai-tea-cupcakes",
@@ -225,7 +225,7 @@
     },
     {
       "slug": "horchata-cupcakes",
-      "note": "Cinnamon rice milk in the batter and cinnamon buttercream on top feel warm and familiar. A safe pick for cautious eaters."
+      "note": "Cinnamon rice milk in the batter and cinnamon buttercream on top feel warm and familiar. It is a safe pick for cautious eaters."
     },
     {
       "slug": "olive-oil-lemon-cupcakes",
@@ -241,7 +241,7 @@
     },
     {
       "slug": "dubai-chocolate-cupcakes",
-      "note": "Pistachio and crisp kataifi meet chocolate ganache in this showstopper. Contains nuts, and the ganache needs about 3 hours to chill."
+      "note": "Pistachio and crisp kataifi meet chocolate ganache in this showstopper. It contains pistachios and sesame from tahini, and the ganache needs about 3 hours to chill."
     }
   ],
   "images": [
