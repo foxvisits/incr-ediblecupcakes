@@ -2162,7 +2162,8 @@
       "category": "gourmet",
       "notes": "target keyword: lava cupcakes. Valentine's Day dessert for two or twelve: chocolate cupcakes with a frozen ganache center that melts, served warm with a dollop of whipped cream. Explain timing so the center stays molten.",
       "priority": 45,
-      "status": "idea"
+      "status": "draft",
+      "slug": "molten-chocolate-lava-cupcakes"
     },
     {
       "id": "r208",
