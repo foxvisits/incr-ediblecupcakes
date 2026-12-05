@@ -2172,8 +2172,9 @@
       "category": "seasonal",
       "notes": "target keyword: king cake cupcakes. Mardi Gras (February 9, 2027): cinnamon brioche-style cupcake, cream cheese filling, glaze, purple, green and gold sanding sugar. Never bake a plastic baby inside; place it on top or skip it.",
       "priority": 42,
-      "status": "draft",
-      "slug": "king-cake-cupcakes"
+      "status": "scheduled",
+      "slug": "king-cake-cupcakes",
+      "publishAt": "2027-01-15T06:00:00+01:00"
     },
     {
       "id": "r205",
@@ -2181,8 +2182,9 @@
       "category": "seasonal",
       "notes": "target keyword: semla cupcakes. Swedish semla for Fat Tuesday: cardamom cupcake with the top cut off, almond paste filling, whipped cream, the lid on top, powdered sugar. Contains almonds.",
       "priority": 43,
-      "status": "draft",
-      "slug": "semla-cupcakes"
+      "status": "scheduled",
+      "slug": "semla-cupcakes",
+      "publishAt": "2027-01-19T06:00:00+01:00"
     },
     {
       "id": "r206",
@@ -2190,8 +2192,9 @@
       "category": "seasonal",
       "notes": "target keyword: raspberry white chocolate cupcakes. Valentine's Day: white chocolate cupcake, raspberry filling, freeze-dried raspberry white chocolate buttercream with natural pink color.",
       "priority": 44,
-      "status": "draft",
-      "slug": "raspberry-white-chocolate-cupcakes"
+      "status": "scheduled",
+      "slug": "raspberry-white-chocolate-cupcakes",
+      "publishAt": "2027-01-12T06:00:00+01:00"
     },
     {
       "id": "r207",
@@ -2199,8 +2202,9 @@
       "category": "gourmet",
       "notes": "target keyword: lava cupcakes. Valentine's Day dessert for two or twelve: chocolate cupcakes with a frozen ganache center that melts, served warm with a dollop of whipped cream. Explain timing so the center stays molten.",
       "priority": 45,
-      "status": "draft",
-      "slug": "molten-chocolate-lava-cupcakes"
+      "status": "scheduled",
+      "slug": "molten-chocolate-lava-cupcakes",
+      "publishAt": "2027-01-17T06:00:00+01:00"
     },
     {
       "id": "r208",
@@ -2208,8 +2212,9 @@
       "category": "seasonal",
       "notes": "target keyword: guinness cupcakes. St. Patrick's Day (March 17): dark chocolate cupcake made with Guinness stout, Irish cream or vanilla cream cheese frosting that looks like the foam on a pint.",
       "priority": 46,
-      "status": "draft",
-      "slug": "guinness-chocolate-cupcakes"
+      "status": "scheduled",
+      "slug": "guinness-chocolate-cupcakes",
+      "publishAt": "2027-02-01T06:00:00+01:00"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "title": "Semla Cupcakes",
   "slug": "semla-cupcakes",
-  "shortDescription": "Semla cupcakes take 25 minutes to prep and 18 minutes to bake, with a cardamom cake, almond paste filling and whipped cream.",
+  "shortDescription": "Semla cupcakes take 25 minutes to prep and 20 minutes to bake, plus 30 minutes to cool, with a cardamom cake, almond paste filling and whipped cream.",
   "description": "Semla cupcakes turn the Swedish Fat Tuesday bun into a handheld cupcake. A semla is a soft cardamom bun with its top cut off, filled with almond paste and whipped cream, then topped with its own lid and a snowy dusting of powdered sugar. In Sweden it is eaten on Fettisdagen, the day before Lent begins. This version uses a tender cardamom cupcake instead of a yeast bun. You get the same warm spice and sweet almond flavor, with no rising time. Two things decide how these turn out. Cool the cupcakes fully before cutting, so the lids come off clean. Whip the cream to stiff peaks, so the filling holds the lid up. These contain almonds, dairy, eggs and wheat. Keep them chilled once the cream is added.",
   "category": "seasonal",
   "difficulty": "Medium",
   "prepTime": "25 mins",
-  "cookTime": "18 mins",
-  "totalTime": "43 mins",
+  "cookTime": "20 mins",
+  "totalTime": "45 mins",
   "servings": 12,
   "ingredients": [
     "Cardamom cupcakes:",
@@ -48,10 +48,10 @@
   ],
   "tips": [
     "Grind cardamom seeds fresh if you can. Pre-ground cardamom fades fast, and the spice is the main flavor of a semla.",
-    "Use almond paste, not marzipan. Marzipan has more sugar and less almond, so the filling tastes flat and sweet.",
-    "Make ahead: bake the cupcakes and mix the almond filling a day early. Store them separately, covered, then whip the cream and assemble on the day you serve them.",
+    "Almond paste works best. Marzipan has more sugar and less almond, so the filling tastes sweeter and flatter.",
+    "Make ahead: bake the cupcakes and mix the almond filling a day early. Keep the cupcakes airtight at room temperature and the filling covered in the fridge. Whip the cream and assemble on serving day.",
     "Whipped cream goes back in the fridge after about 2 hours at room temperature, or 1 hour above 90°F. Fill and top the cupcakes close to serving time.",
-    "Swap: use chilled coconut whipping cream for a dairy-free topping, and plant milk in the cake and filling. Skip these cupcakes entirely for nut allergies, since almond is in the filling and the extract."
+    "Swap: for dairy-free, use vegan butter and plant milk in the cake. Use plant milk in the filling and chilled coconut whipping cream on top. Skip these cupcakes entirely for nut allergies, since almond is in the filling and the extract."
   ],
   "faq": [
     {
@@ -108,7 +108,7 @@
     "sugar": 29
   },
   "dietaryBadges": [],
-  "conclusion": "Semla cupcakes bring a Swedish Fat Tuesday classic into your own kitchen with a simple one-bowl cake and a quick filling. Chill them, dust them at the last minute, and serve them with strong coffee.",
+  "conclusion": "Semla cupcakes bring a Swedish Fat Tuesday classic into your own kitchen with a simple cardamom cake and a quick filling. Chill them, dust them at the last minute, and serve them with strong coffee.",
   "metaTitle": "Semla Cupcakes Recipe | Incr-EdibleCupCakes",
   "metaDescription": "Make semla cupcakes with cardamom cake, almond paste filling and whipped cream. Bake this Fat Tuesday treat and get the full recipe.",
   "imageAlt": "Semla cupcake with tall whipped cream swirl and a sugar dusted lid on a cream backdrop",

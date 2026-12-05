@@ -1,17 +1,17 @@
 {
   "title": "King Cake Cupcakes",
   "slug": "king-cake-cupcakes",
-  "shortDescription": "King cake cupcakes take 25 minutes to prep and 18 minutes to bake, with a cinnamon brioche-style crumb, cream cheese filling and Mardi Gras sugar.",
-  "description": "King cake is the Mardi Gras classic from New Orleans, a ring of sweet cinnamon dough topped with icing and purple, green and gold sugar. These cupcakes turn that cake into single servings with a soft, rich crumb that tastes like brioche. The tender texture comes from an extra egg yolk, sour cream and a little brown sugar. A pinch of nutmeg and lemon zest gives the warm, bakery-style flavor king cake is known for Each cupcake gets a spoonful of cream cheese filling in the center, then a tall swirl of the same cream cheese frosting. A light glaze and bands of colored sugar finish them for Mardi Gras on February 9, 2027. For the traditional baby, set a small plastic one on top just before serving, or skip it. Never bake it inside a cupcake.",
+  "shortDescription": "King cake cupcakes take 25 minutes to prep and 20 minutes to bake, with a cinnamon brioche-style crumb, cream cheese filling and Mardi Gras sugar.",
+  "description": "King cake is the Mardi Gras classic from New Orleans, a ring of sweet cinnamon dough topped with icing and purple, green and gold sugar. These cupcakes turn that cake into single servings with a soft, rich crumb that tastes like brioche. The tender texture comes from an extra egg yolk, sour cream and a little brown sugar. A pinch of nutmeg and lemon zest gives the warm, bakery-style flavor king cake is known for. Each cupcake gets a spoonful of cream cheese filling in the center, then a tall swirl of the same cream cheese frosting. A light glaze and bands of colored sugar finish them for Mardi Gras on February 9, 2027. For the traditional baby, set a small plastic one on top just before serving, or skip it. Never bake it inside a cupcake.",
   "category": "seasonal",
   "difficulty": "Medium",
   "prepTime": "25 mins",
-  "cookTime": "18 mins",
-  "totalTime": "43 mins",
+  "cookTime": "20 mins",
+  "totalTime": "45 mins",
   "servings": 12,
   "ingredients": [
-    "2 cups all-purpose flour",
-    "1 1/2 tsp baking powder",
+    "1 3/4 cups all-purpose flour",
+    "1 3/4 tsp baking powder",
     "1/2 tsp salt",
     "1 1/2 tsp ground cinnamon",
     "1/4 tsp ground nutmeg",
@@ -23,10 +23,10 @@
     "2 tsp vanilla extract",
     "1 tsp lemon zest",
     "1/2 cup sour cream, room temperature",
-    "1/2 cup whole milk, room temperature",
-    "FROSTING AND FILLING: 8 oz cream cheese, softened",
-    "FROSTING AND FILLING: 1/4 cup unsalted butter, softened",
-    "FROSTING AND FILLING: 2 1/2 cups powdered sugar",
+    "1/4 cup whole milk, room temperature",
+    "FROSTING AND FILLING: 12 oz cream cheese, softened",
+    "FROSTING AND FILLING: 6 tbsp unsalted butter, softened",
+    "FROSTING AND FILLING: 3 3/4 cups powdered sugar",
     "FROSTING AND FILLING: 1 tsp vanilla extract",
     "FROSTING AND FILLING: 1/8 tsp salt",
     "GLAZE: 1/2 cup powdered sugar",
@@ -46,7 +46,7 @@
     "Use a small knife or an apple corer to cut a cone from the center of each cupcake. Spoon about 1 tablespoon of frosting into each hole and press the cone back on top.",
     "Pipe the remaining frosting in a tall swirl on each cupcake with a large star tip. Chill the cupcakes for 15 minutes so the swirl firms up.",
     "Whisk the glaze ingredients until smooth and pourable. Drizzle a thin ribbon over each swirl.",
-    "Sprinkle bands of purple, green and gold sugar over the wet glaze right away, before it sets. Add a plastic baby on top just before serving, if you like."
+    "Sprinkle bands of purple, green and gold sugar over the wet glaze right away, before it sets. Add a plastic baby on top just before serving, if you like. It is a choking hazard, so keep it away from young children."
   ],
   "tips": [
     "Critical step 1: the cream cheese must be soft but not warm. Cold cream cheese leaves lumps, and warm cream cheese makes a runny swirl that will not hold its shape.",
@@ -74,7 +74,7 @@
     },
     {
       "question": "When should I make these for Mardi Gras?",
-      "answer": "Mardi Gras falls on February 9, 2027. Bake the cupcakes up to 2 days ahead, then frost and decorate them the day before or the morning of."
+      "answer": "Mardi Gras falls on February 9, 2027. Bake the cupcakes up to 2 days ahead, then fill, frost and decorate them on the day you serve them."
     }
   ],
   "tags": [
@@ -103,12 +103,12 @@
     "fat tuesday dessert"
   ],
   "nutritionInfo": {
-    "calories": 405,
-    "carbs": 55,
+    "calories": 565,
+    "carbs": 79,
     "protein": 5,
-    "fat": 19,
+    "fat": 26,
     "fiber": 1,
-    "sugar": 39
+    "sugar": 63
   },
   "dietaryBadges": [],
   "conclusion": "King cake cupcakes give you the Mardi Gras favorite in a party-ready size. Bake the cupcakes early, then fill and decorate on the day. Share them at your Fat Tuesday party on February 9, 2027.",
