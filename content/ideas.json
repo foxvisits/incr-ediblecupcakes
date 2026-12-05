@@ -2045,7 +2045,8 @@
       "category": "gourmet",
       "notes": "target keyword: lamington cupcakes. Australian lamington: vanilla sponge cupcake dipped in thin chocolate icing and rolled in desiccated coconut, raspberry jam center, small swirl of vanilla cream.",
       "priority": 32,
-      "status": "idea"
+      "status": "draft",
+      "slug": "lamington-cupcakes"
     },
     {
       "id": "r195",
