@@ -1946,7 +1946,8 @@
       "category": "gourmet",
       "notes": "target keyword: flan cupcakes. Filipino-style custard cake: caramel and leche flan layer baked under a soft chiffon cupcake in a water bath, inverted to serve. Use a muffin tin or ramekins without paper liners.",
       "priority": 21,
-      "status": "idea"
+      "status": "draft",
+      "slug": "leche-flan-cupcakes"
     },
     {
       "id": "r184",
