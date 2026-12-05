@@ -18,7 +18,7 @@
       "paragraphs": [
         "Swiss meringue is the best choice for most home bakers. It is simple to make, safe once heated, and holds a swirl well.",
         "Italian meringue is the most stable, but it needs a hot sugar syrup and a candy thermometer. French meringue is the lightest, but it uses raw whites, so it suits baked toppings more than piped ones.",
-        "The table above lines up all three. Pick Swiss for everyday cupcakes and Italian when the frosting must sit out for a few hours."
+        "The table above lines up all three. Pick Swiss for everyday cupcakes and Italian for warm rooms, but refrigerate either one after 2 hours."
       ],
       "list": []
     },
@@ -57,12 +57,12 @@
     {
       "heading": "Why Does Meringue Weep or Bead?",
       "paragraphs": [
-        "Tiny golden beads on the surface mean the sugar did not fully dissolve. A puddle of liquid at the base usually means humidity, a warm cake, or an overwhipped meringue.",
+        "Tiny golden beads on the surface mean the meringue was toasted or baked too long. A puddle of liquid at the base usually means undissolved sugar, humidity, a warm cake or overwhipping.",
         "In my kitchen, the quickest fix is prevention. Rub the heated mixture between your fingers to confirm it feels smooth before you whip.",
         "Cool the cupcakes completely, and skip rainy, humid days if you can. Stop whipping as soon as the peaks are stiff and glossy, because overbeaten meringue turns grainy and leaks."
       ],
       "list": [
-        "Beads: heat longer until the sugar disappears.",
+        "Beads: toast for less time and watch closely.",
         "Weeping at the base: cool the cakes fully first.",
         "Grainy look: stop whipping sooner.",
         "Sticky surface: avoid humid rooms and fridge condensation."
@@ -71,7 +71,7 @@
     {
       "heading": "How Long Does Meringue Topping Last?",
       "paragraphs": [
-        "Meringue topping tastes best the day you make it. Plan to serve within a few hours at room temperature.",
+        "Meringue topping tastes best the day you make it. Serve within 2 hours at room temperature, or 1 hour above 90°F, then refrigerate.",
         "If you must store them, keep topped cupcakes in the fridge for up to 24 hours in a loosely covered box. The topping may soften and weep a little as it sits.",
         "Do not freeze meringue-topped cupcakes, because the texture turns wet when they thaw. You can freeze the plain cakes ahead and top them fresh."
       ],
@@ -94,7 +94,7 @@
     },
     {
       "question": "Why are there sticky beads on my meringue?",
-      "answer": "The sugar did not fully dissolve before whipping. Heat the whites and sugar longer and rub the mixture between your fingers to check it feels smooth."
+      "answer": "Beads come from toasting or baking too long. Toast for less time and stop as soon as the peaks turn golden."
     },
     {
       "question": "Is Swiss or Italian meringue better for cupcakes?",

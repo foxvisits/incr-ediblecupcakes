@@ -7,8 +7,8 @@
   "sidebarTitle": "Christmas Cupcakes at a Glance",
   "sidebarBullets": [
     "Pick one cupcake from each mood for a balanced tray.",
-    "Freeze unfrosted cakes up to 2 months, then frost the day before.",
-    "Dairy frosting should sit out no more than 2 hours.",
+    "Freeze unfrosted cakes up to 3 months, then frost the day before.",
+    "Cream cheese frosting should sit out no more than 2 hours.",
     "Chill frosted cupcakes before boxing them as gifts.",
     "Label allergens on every box, tray and card."
   ],
@@ -42,7 +42,7 @@
     {
       "heading": "Make-Ahead and Freezing Plan for December",
       "paragraphs": [
-        "Bake the cakes early and freeze them, then frost within a day of serving. Plain cupcakes freeze well for about 2 months when wrapped airtight, and frosting is what suffers from a long wait.",
+        "Bake the cakes early and freeze them, then frost within a day of serving. Plain cupcakes freeze well for up to 3 months when wrapped airtight, and frosting is what suffers from a long wait.",
         "Cool every cupcake fully before wrapping, or steam will make the tops sticky. Thaw them on the counter, still wrapped, so moisture gathers on the wrapper and not on the cake."
       ],
       "list": [
@@ -82,12 +82,12 @@
     {
       "heading": "Dairy Frosting Food Safety",
       "paragraphs": [
-        "Cupcakes with cream cheese or dairy buttercream should not sit out for more than 2 hours. If the room is warm, around 90°F or above, cut that to 1 hour.",
+        "Cupcakes with cream cheese or whipped cream frosting should not sit out for more than 2 hours. If the room is warm, around 90°F or above, cut that to 1 hour.",
         "Cream cheese frosting is the most sensitive, so store those cupcakes in the fridge. Take them out about 20 minutes before serving so the frosting softens and the flavor opens up."
       ],
       "list": [
         "Serve in small batches and refill from the fridge.",
-        "Discard dairy-frosted cupcakes left out longer than 2 hours.",
+        "Discard cream cheese frosted cupcakes left out longer than 2 hours.",
         "Keep gift cupcakes cold until the last moment.",
         "Use a dairy-free frosting when guests cannot have dairy."
       ]
@@ -100,7 +100,7 @@
     "Make decorations ahead, such as crushed candy canes and sanding sugar.",
     "Thaw the cakes, then make the frosting and frost the day before.",
     "Chill the frosted cupcakes, then add garnishes just before serving or boxing.",
-    "Keep dairy frosting cold, limit room temperature time to 2 hours, and label allergens."
+    "Keep cream cheese frosting cold, limit it to 2 hours out, and label allergens."
   ],
   "faq": [
     {
@@ -109,7 +109,7 @@
     },
     {
       "question": "Can I freeze Christmas cupcakes?",
-      "answer": "Yes, freeze the unfrosted cakes in an airtight container for up to about 2 months. Thaw them still wrapped, then frost the day before serving."
+      "answer": "Yes, freeze the unfrosted cakes in an airtight container for up to 3 months. Thaw them still wrapped, then frost the day before serving."
     },
     {
       "question": "Are rosemary sprigs safe on cupcakes?",
@@ -199,7 +199,7 @@
     },
     {
       "slug": "red-velvet-reindeer-cupcakes",
-      "note": "Red velvet with pretzel antlers and candy eyes is the easiest cute design here. Great for kids' parties and class treats."
+      "note": "Red velvet with pretzel antlers and candy eyes is the easiest cute design here. It is great for kids' parties and class treats."
     },
     {
       "slug": "snowman-top-hat-cupcakes",
@@ -227,11 +227,11 @@
     },
     {
       "slug": "keto-peppermint-mocha-cupcakes",
-      "note": "Cocoa, coffee and sugar-free peppermint buttercream give a keto cupcake with real holiday flavor. Pair it with the spice option."
+      "note": "Cocoa, coffee and sugar-free peppermint cream cheese frosting give a keto cupcake with real holiday flavor. Pair it with the spice option."
     },
     {
       "slug": "gluten-free-almond-snowflake-cupcakes",
-      "note": "Almond flour makes a soft crumb, and powdered sugar dusts it like fresh snow. A pretty option for gluten-free guests."
+      "note": "Almond flour makes a soft crumb, and powdered sugar dusts it like fresh snow. It is a pretty option for gluten-free guests."
     },
     {
       "slug": "gluten-free-ginger-molasses-cupcakes",
