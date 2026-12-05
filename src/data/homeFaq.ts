@@ -9,7 +9,7 @@ export const homeFaq: HomeFaqItem[] = [
   {
     question: 'What makes Incr-EdibleCupCakes recipes different?',
     answerParts: [
-      'Incr-EdibleCupCakes recipes are home-kitchen tested by Sarah, a recipe developer who publishes step-by-step instructions, troubleshooting tips, and dietary variations for classic, keto, vegan, nut-free, and gluten-free cupcakes.',
+      'Incr-EdibleCupCakes recipes are written by Sarah, a home baker and recipe developer who publishes step-by-step instructions, troubleshooting tips, and dietary variations for classic, keto, vegan, nut-free, and gluten-free cupcakes.',
     ],
     links: [{ href: '/about', label: 'About Sarah', afterIndex: 0 }],
   },

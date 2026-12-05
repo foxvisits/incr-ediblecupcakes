@@ -10,7 +10,7 @@ const schemaData = {
   "@type": "Person",
   "name": "Sarah",
   "jobTitle": "Home Baker & Recipe Developer",
-  "description": "Recipe developer behind Incr-EdibleCupCakes, creating tested cupcake recipes for classic, keto, vegan, and allergen-friendly baking at home.",
+  "description": "Recipe developer behind Incr-EdibleCupCakes, creating cupcake recipes for classic, keto, vegan, and allergen-friendly baking at home.",
   "url": "https://incr-ediblecupcakes.com/about",
   "image": absoluteUrl(SITE_IMAGES.sarah),
   "knowsAbout": [
@@ -29,7 +29,7 @@ const schemaData = {
 
 <BaseLayout 
   title="About Sarah | Incr-EdibleCupCakes"
-  description="Meet Sarah, home baker and recipe developer behind Incr-EdibleCupCakes. Tested cupcake recipes for keto, vegan, nut-free, and classic baking."
+  description="Meet Sarah, home baker and recipe developer behind Incr-EdibleCupCakes. Cupcake recipes for keto, vegan, nut-free, and classic baking."
   image={SITE_IMAGES.sarah}
   canonical="https://incr-ediblecupcakes.com/about"
   ogType="profile"
@@ -134,7 +134,7 @@ const schemaData = {
             <div class="md:w-1/2">
               <img
                 src="/Professional Training.jpg"
-                alt="Sarah learning baking techniques through practice and recipe testing at home"
+                alt="Sarah learning baking techniques through practice at home"
                 class="w-full h-64 object-cover rounded-2xl shadow-lg"
                 loading="lazy"
                 width={400}
@@ -142,11 +142,11 @@ const schemaData = {
               />
             </div>
             <div class="md:w-1/2">
-              <h3 class="font-quicksand text-2xl font-bold text-gray-900 mb-4">Learning & Testing</h3>
+              <h3 class="font-quicksand text-2xl font-bold text-gray-900 mb-4">Learning & Practice</h3>
               <p class="font-nunito text-gray-600 leading-relaxed">
                 I studied baking through practice, cookbooks, and community feedback, not a culinary school diploma.
                 Over time I focused on dietary alternatives: keto sweeteners, egg replacers, and nut-free ingredients.
-                Each recipe here is retested until the texture and flavor are repeatable in a standard home oven.
+                Each recipe is written for a standard home oven, with clear amounts, times and storage notes.
               </p>
             </div>
           </div>
@@ -185,7 +185,7 @@ const schemaData = {
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {[
-            { title: 'Tested Recipes', description: 'Every cupcake recipe is baked and revised at home before publishing.', color: 'bg-sunshine-400' },
+            { title: 'Step-by-Step Recipes', description: 'Clear ingredients, steps, timing and storage notes for every cupcake.', color: 'bg-sunshine-400' },
             { title: 'Dietary Options', description: 'Classic, keto, vegan, nut-free, and gluten-free categories.', color: 'bg-sprinkle-blue' },
             { title: 'Troubleshooting Guides', description: 'Fix sinking centers, dryness, and frosting problems.', color: 'bg-sprinkle-green' },
             { title: 'Honest Notes', description: 'Clear ingredient lists, timing, and storage tips, no fake stats.', color: 'bg-cupcake-coral' },

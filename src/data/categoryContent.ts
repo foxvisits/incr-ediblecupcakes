@@ -27,7 +27,7 @@ export const categoryExtraContent: Record<string, CategoryExtra> = {
     ],
   },
   vegan: {
-    intro: `Vegan cupcakes replace eggs and dairy with plant milks, aquafaba, flax eggs, or commercial egg replacers. Fat from oil or vegan butter keeps the crumb tender. These recipes are tested in a home kitchen for reliable rise and flavor without animal products.`,
+    intro: `Vegan cupcakes replace eggs and dairy with plant milks, aquafaba, flax eggs, or commercial egg replacers. Fat from oil or vegan butter keeps the crumb tender. These recipes are written for a home kitchen, with swaps that keep the rise and flavor without animal products.`,
     faq: [
       { question: 'Do vegan cupcakes taste different?', answer: 'Well-balanced vegan recipes taste like traditional cupcakes. Quality vanilla, cocoa, and frostings matter more than the absence of eggs.' },
     ],

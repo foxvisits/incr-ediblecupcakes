@@ -68,7 +68,7 @@ const collectionSchema = {
 
 <BaseLayout 
   title="Cupcake Recipes for Every Diet | Incr-EdibleCupCakes"
-  description="Home-tested cupcake recipes: classic, keto, vegan, nut-free, and gluten-free. Step-by-step instructions and troubleshooting guides from Sarah."
+  description="Cupcake recipes for home bakers: classic, keto, vegan, nut-free, and gluten-free. Step-by-step instructions and troubleshooting guides from Sarah."
   image={SITE_IMAGES.hero}
   canonical="https://incr-ediblecupcakes.com/"
 >
@@ -260,12 +260,11 @@ const collectionSchema = {
     {/* Stats Section */}
     <section class="py-20 bg-gradient-to-r from-cupcake-coral to-cupcake-cherry">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-white">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 text-center text-white">
           {[
-            { number: String(validatedRecipes.length), label: 'Tested Recipes', emoji: '📝' },
+            { number: String(validatedRecipes.length), label: 'Cupcake Recipes', emoji: '📝' },
             { number: String(categories.length - 1), label: 'Dietary Categories', emoji: '🏷️' },
             { number: String(latestGuides.length), label: 'Baking Guides', emoji: '📖' },
-            { number: '100%', label: 'Home Kitchen Tested', emoji: '👩‍🍳' },
           ].map((stat, index) => (
             <div class="transform transition-all duration-300 hover:scale-110 bg-white/10 backdrop-blur-sm rounded-2xl p-6">
               <div class="text-4xl mb-2">{stat.emoji}</div>
@@ -377,7 +376,7 @@ const collectionSchema = {
           Ready to Start Baking? 🥧
         </h2>
         <p class="font-nunito text-xl text-white/90 mb-12 font-medium">
-          Start with a tested recipe below, or read a guide if your cupcakes need troubleshooting.
+          Start with a recipe below, or read a guide if your cupcakes need troubleshooting.
         </p>
         <div class="flex flex-col sm:flex-row gap-6 justify-center">
           <a

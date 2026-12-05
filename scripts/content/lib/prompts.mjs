@@ -53,6 +53,7 @@ WHAT MAKES THIS RECIPE WORTH A VISIT (required):
   flour in an unbaked topping must be heat-treated; never bake inedible items
   into a cupcake.
 - Never claim you tested the recipe ("I tested", "after testing", "test batch")
+  or call it "tested", "home-tested" or "kitchen-tested" (not even in metaDescription),
   and never invent personal stories. Drafts that do are rejected.
 - difficulty: Easy | Medium | Hard (also include in recipeKeys as "X difficulty")
 - tags: 3-6 lowercase kebab-case tags

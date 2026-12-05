@@ -246,8 +246,11 @@ export function collectTextFields(obj, acc = []) {
  * 2026, 170 such sentences had to be removed from published pages by hand, so
  * a draft that contains one is now rejected and written again.
  */
+// December 2026: "tested recipe", "home-tested" and "100% home kitchen
+// tested" were removed from meta descriptions and site copy for the same
+// reason, so those phrasings are rejected too.
 const TESTING_CLAIM =
-  /\bI(?:'ve| have)? (?:tested|re-?tested)\b|\bafter testing\b|\btesting (?:dozens|many|several)\b|\bdozens of (?:batches|trials|tests)\b|\bin my tests\b|\bmy (?:own )?(?:[a-z-]+ )?test batch(?:es)?\b/i;
+  /\bI(?:'ve| have)? (?:tested|re-?tested)\b|\bafter testing\b|\btesting (?:dozens|many|several)\b|\bdozens of (?:batches|trials|tests)\b|\bin my tests\b|\bmy (?:own )?(?:[a-z-]+ )?test batch(?:es)?\b|\b(?:home|kitchen)[- ]tested\b|\btested (?:recipes?|methods?|tips|ratios|swaps|guide|at home|in (?:a|my) (?:home )?kitchen)\b|\bSarah's tested\b/i;
 
 export function validateHumanVoice(obj) {
   const errors = [];

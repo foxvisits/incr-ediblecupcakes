@@ -19,7 +19,7 @@ export function generateLlmsTxt({ validatedRecipes, guides }) {
   const lines = [
     '# Incr-EdibleCupCakes',
     '',
-    '> Home-tested cupcake recipes and baking guides for classic, keto, vegan, nut-free, and gluten-free bakers.',
+    '> Cupcake recipes and baking guides for classic, keto, vegan, nut-free, and gluten-free bakers.',
     '',
     '## Primary pages',
     '',
