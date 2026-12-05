@@ -65,18 +65,24 @@ export const generateSlug = (title: string): string => {
 };
 
 // Utility function to convert time format to ISO 8601 duration
+// "1 hr 10 mins" used to become PT1H: only the first number was read, so any
+// recipe over an hour lost its minutes in the Recipe schema. Hours and minutes
+// are now added up. A note in brackets ("plus 4 hrs chilling") is left out, as
+// it is on the page, where it sits beside the main time.
 export const convertToISODuration = (timeString: string): string => {
-  const match = timeString.match(/(\d+)\s*(mins?|minutes?|hrs?|hours?)/i);
-  if (!match) return 'PT30M'; // Default to 30 minutes if parsing fails
-  
-  const value = parseInt(match[1]);
-  const unit = match[2].toLowerCase();
-  
-  if (unit.includes('hr') || unit.includes('hour')) {
-    return `PT${value}H`;
-  } else {
-    return `PT${value}M`;
+  const main = (timeString ?? '').replace(/\(.*?\)/g, ' ');
+  let hours = 0;
+  let minutes = 0;
+  for (const m of main.matchAll(/(\d+(?:\.\d+)?)\s*(hrs?|hours?|h\b|mins?|minutes?|m\b)/gi)) {
+    const value = parseFloat(m[1]);
+    if (/^h/i.test(m[2])) hours += value;
+    else minutes += value;
   }
+  const total = Math.round(hours * 60 + minutes);
+  if (!total) return 'PT30M'; // Default to 30 minutes if parsing fails
+  const h = Math.floor(total / 60);
+  const min = total % 60;
+  return `PT${h ? `${h}H` : ''}${min ? `${min}M` : ''}`;
 };
 
 // Validation function to ensure all recipes have proper slugs
