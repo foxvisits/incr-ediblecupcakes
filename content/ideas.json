@@ -2144,7 +2144,8 @@
       "category": "seasonal",
       "notes": "target keyword: semla cupcakes. Swedish semla for Fat Tuesday: cardamom cupcake with the top cut off, almond paste filling, whipped cream, the lid on top, powdered sugar. Contains almonds.",
       "priority": 43,
-      "status": "idea"
+      "status": "draft",
+      "slug": "semla-cupcakes"
     },
     {
       "id": "r206",
