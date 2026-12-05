@@ -1811,7 +1811,8 @@
       "category": "gourmet",
       "notes": "target keyword: tres leches cupcakes. Latin American milk cake: airy sponge soaked with evaporated milk, condensed milk and cream, whipped cream topping, cinnamon. Explain how much soak a cupcake takes and that they live in the fridge.",
       "priority": 6,
-      "status": "idea"
+      "status": "draft",
+      "slug": "tres-leches-cupcakes"
     },
     {
       "id": "r169",
