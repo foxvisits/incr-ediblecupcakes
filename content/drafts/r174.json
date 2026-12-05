@@ -1,13 +1,13 @@
 {
   "title": "Brigadeiro Cupcakes",
   "slug": "brigadeiro-cupcakes",
-  "shortDescription": "Brigadeiro cupcakes take about 25 minutes to prep and 18 minutes to bake, plus time for the fudge frosting to cool and pipe.",
-  "description": "Brigadeiro is a classic Brazilian party sweet. It is made by cooking sweetened condensed milk, cocoa, and butter into a thick fudge, then rolling it in chocolate sprinkles. Here, that same fudge becomes a pipeable frosting on a soft chocolate cupcake. The main technique is cooking the brigadeiro to the right thickness. Too loose and it slides off the cupcake. Too stiff and it will not pipe. I show you the simple spoon test below The cupcake itself is a plain, tender chocolate oil cake. It stays soft for days and is not too sweet, which balances the rich frosting. Hot water blooms the cocoa for deeper chocolate taste. Top each cupcake with a tall swirl and a thick coat of chocolate sprinkles. They look like a brigadeiro party tray, but you can eat them with a fork.",
+  "shortDescription": "Brigadeiro cupcakes take about 25 minutes to prep and 30 minutes to bake and cook, plus time for the fudge frosting to cool and pipe.",
+  "description": "Brigadeiro is a classic Brazilian party sweet. It is made by cooking sweetened condensed milk, cocoa, and butter into a thick fudge, then rolling it in chocolate sprinkles. Here, that same fudge becomes a pipeable frosting on a soft chocolate cupcake. The main technique is cooking the brigadeiro to the right thickness. Too loose and it slides off the cupcake. Too stiff and it will not pipe. I show you the simple spoon test below. The cupcake itself is a plain, tender chocolate oil cake. It stays soft for days and is not too sweet, which balances the rich frosting. Hot water blooms the cocoa for deeper chocolate taste. Top each cupcake with a tall swirl and a thick coat of chocolate sprinkles. They look like a brigadeiro party tray, but you can eat them with a fork.",
   "category": "gourmet",
   "difficulty": "Medium",
   "prepTime": "25 mins",
-  "cookTime": "18 mins",
-  "totalTime": "43 mins",
+  "cookTime": "30 mins",
+  "totalTime": "55 mins",
   "servings": 12,
   "ingredients": [
     "For the cupcakes:",
@@ -29,6 +29,7 @@
     "1/4 cup unsalted butter, softened, for beating",
     "1 tsp vanilla extract",
     "1/8 tsp fine salt",
+    "1 to 2 tsp whole milk, only if needed",
     "1/2 cup chocolate sprinkles (granulado or jimmies)"
   ],
   "instructions": [
