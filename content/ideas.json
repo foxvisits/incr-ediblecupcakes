@@ -2171,7 +2171,8 @@
       "category": "seasonal",
       "notes": "target keyword: guinness cupcakes. St. Patrick's Day (March 17): dark chocolate cupcake made with Guinness stout, Irish cream or vanilla cream cheese frosting that looks like the foam on a pint.",
       "priority": 46,
-      "status": "idea"
+      "status": "draft",
+      "slug": "guinness-chocolate-cupcakes"
     }
   ]
 }
