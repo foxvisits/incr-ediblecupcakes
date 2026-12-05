@@ -1087,7 +1087,8 @@
       "targetKeyword": "how to heat treat flour",
       "notes": "Why raw flour is a food safety risk (it can carry E. coli), oven and microwave methods with a thermometer (160°F), cooling and sifting, eggless cookie dough frosting ratios, storage. Keep advice in line with FDA guidance.",
       "priority": 7,
-      "status": "idea"
+      "status": "draft",
+      "slug": "how-to-heat-treat-flour-for-cookie-dough-frosting"
     },
     {
       "id": "g093",
