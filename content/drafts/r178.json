@@ -1,13 +1,13 @@
 {
   "title": "Key Lime Pie Cupcakes",
   "slug": "key-lime-pie-cupcakes",
-  "shortDescription": "These key lime pie cupcakes take about 40 minutes to prep and 23 minutes to bake, plus time to chill the curd.",
-  "description": "Key lime pie comes from the Florida Keys. The classic has a graham cracker crust, a tart lime filling, and a cloud of cream on top. These cupcakes turn each layer into a bite. A buttery graham crust is pressed into the liner and baked first, so it stays crisp. A pale lime cupcake bakes on top of it. A cooked key lime curd fills the center, and fluffy white whipped cream finishes the swirl. The curd is the technique that makes this recipe work. Egg yolks, sugar, and lime juice cook gently to 170°F, then thicken as they chill. Bottled key lime juice works well and tastes the same every time. The cake stays pale and the cream stays white, just like a slice of the pie. Fine lime zest on top is the only green you need.",
+  "shortDescription": "These key lime pie cupcakes take about 40 minutes to prep and 25 minutes to bake, plus 2 hours to chill the curd.",
+  "description": "Key lime pie is closely tied to the Florida Keys, though its exact origin is disputed. The classic has a graham cracker crust, a tart lime filling, and a cloud of cream on top. These cupcakes turn each layer into a bite. A buttery graham crust is pressed into the liner and baked first, so it stays crisp. A pale lime cupcake bakes on top of it. A cooked key lime curd fills the center, and fluffy white whipped cream finishes the swirl. The curd is the technique that makes this recipe work. Egg yolks, sugar, and lime juice cook gently to 170°F, then thicken as they chill. Bottled key lime juice works well and tastes the same every time. The cake stays pale and the cream stays white, just like a slice of the pie. Fine lime zest on top is the only green you need.",
   "category": "classic",
   "difficulty": "Medium",
   "prepTime": "40 mins",
-  "cookTime": "23 mins",
-  "totalTime": "1 hr 3 mins",
+  "cookTime": "25 mins",
+  "totalTime": "1 hr 5 mins",
   "servings": 12,
   "ingredients": [
     "1 1/4 cups graham cracker crumbs, about 9 full sheets (for the crust)",
@@ -48,7 +48,7 @@
     "Whisk the flour, baking powder, baking soda, and 1/4 teaspoon salt in a bowl.",
     "Beat the softened butter and 3/4 cup sugar for 2 to 3 minutes until pale and fluffy. Add the eggs one at a time, then the vanilla and lime zest.",
     "Stir the 3 tablespoons lime juice into the milk. Add the dry mix and the milk in three rounds, starting and ending with the dry mix. Mix only until no flour streaks remain.",
-    "Spoon about 3 tablespoons of batter over each crust. The liners should be about two-thirds full.",
+    "Divide the batter evenly over the crusts, a scant 1/4 cup each. The liners should be about two-thirds full.",
     "Bake 18 to 20 minutes, until a toothpick comes out clean. The tops should stay pale. Cool the cupcakes completely in the pan.",
     "Use a small knife or apple corer to remove a cone from the center of each cupcake, about 1 inch deep. Stop above the crust.",
     "Spoon 1 tablespoon of chilled curd into each hole. Keep the leftover curd for the tops.",
@@ -112,12 +112,12 @@
     "whipped cream cupcakes"
   ],
   "nutritionInfo": {
-    "calories": 365,
-    "carbs": 38,
+    "calories": 500,
+    "carbs": 50,
     "protein": 4,
-    "fat": 22,
+    "fat": 32,
     "fiber": 1,
-    "sugar": 24
+    "sugar": 31
   },
   "dietaryBadges": [],
   "conclusion": "These key lime pie cupcakes give you crust, cake, curd, and cream in one bite. Chill the curd, bake the crust first, and pipe the cream just before serving. Bake a batch for your next get-together and pass the plate.",

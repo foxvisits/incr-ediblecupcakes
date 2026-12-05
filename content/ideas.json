@@ -1847,8 +1847,9 @@
       "category": "classic",
       "notes": "target keyword: lemon meringue cupcakes. Lemon cupcake, lemon curd filling, toasted Swiss meringue topping heated to 160°F. Keep the curd thick so it does not soak in.",
       "priority": 9,
-      "status": "draft",
-      "slug": "lemon-meringue-cupcakes"
+      "status": "scheduled",
+      "slug": "lemon-meringue-cupcakes",
+      "publishAt": "2026-12-25T06:00:00+01:00"
     },
     {
       "id": "r172",
@@ -1916,8 +1917,9 @@
       "category": "classic",
       "notes": "target keyword: key lime pie cupcakes. Graham cracker crust baked in the liner, lime cupcake, key lime curd filling, whipped cream, lime zest. Bottled key lime juice works. Keep the cake pale (no green color) and the whipped cream white, in the text and in every image prompt.",
       "priority": 16,
-      "status": "draft",
-      "slug": "key-lime-pie-cupcakes"
+      "status": "scheduled",
+      "slug": "key-lime-pie-cupcakes",
+      "publishAt": "2027-01-01T06:00:00+01:00"
     },
     {
       "id": "r179",
