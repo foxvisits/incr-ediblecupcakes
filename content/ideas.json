@@ -1829,7 +1829,8 @@
       "category": "gourmet",
       "notes": "target keyword: dubai chocolate cupcakes. Inspired by the viral Dubai chocolate bar: chocolate cupcake filled with pistachio cream and toasted kataifi pastry, milk chocolate ganache, crunchy kataifi on top. Contains pistachios.",
       "priority": 8,
-      "status": "idea"
+      "status": "draft",
+      "slug": "dubai-chocolate-cupcakes"
     },
     {
       "id": "r171",
