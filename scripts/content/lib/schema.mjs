@@ -65,8 +65,11 @@ export function validateRecipeDraft(recipe, config) {
   const mentionsFrosting = /frost|buttercream|icing|glaze|pipe |piping|swirl/.test(
     `${instructionText} ${(recipe.title ?? '').toLowerCase()} ${imageText}`,
   );
+  // Toppings that are not buttercream count too: a Swiss meringue is egg
+  // whites and granulated sugar, brigadeiro is condensed milk. Lemon meringue
+  // cupcakes failed this check in December 2026 for that reason alone.
   const hasFrostingIngredients =
-    /powdered sugar|confectioner|icing sugar|cream cheese|heavy cream|whipping cream|frosting|buttercream|mascarpone|coconut cream|erythritol|allulose|monk fruit/.test(
+    /powdered sugar|confectioner|icing sugar|cream cheese|heavy cream|whipping cream|frosting|buttercream|mascarpone|coconut cream|erythritol|allulose|monk fruit|meringue|egg whites?|condensed milk|dulce de leche|evaporated milk|marshmallow|ganache/.test(
       ingredientText,
     );
   if (mentionsFrosting && !hasFrostingIngredients) {
