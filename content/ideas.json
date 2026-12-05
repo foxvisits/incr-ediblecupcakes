@@ -2012,7 +2012,8 @@
       "category": "tropical",
       "notes": "target keyword: guava cupcakes. Inspired by Cuban pastelitos de guayaba: guava paste melted into a filling, vanilla cupcake, cream cheese frosting with a guava swirl.",
       "priority": 26,
-      "status": "idea"
+      "status": "draft",
+      "slug": "guava-cream-cheese-cupcakes"
     },
     {
       "id": "r189",
@@ -2020,7 +2021,8 @@
       "category": "gourmet",
       "notes": "target keyword: dulce de leche cupcakes. Brown butter vanilla cupcake, dulce de leche filling and whipped dulce de leche frosting, flaky salt. Explain making dulce de leche on the stove (never heat an unopened can).",
       "priority": 27,
-      "status": "idea"
+      "status": "draft",
+      "slug": "dulce-de-leche-cupcakes"
     },
     {
       "id": "r190",
@@ -2028,7 +2030,8 @@
       "category": "seasonal",
       "notes": "target keyword: mandarin orange cupcakes. Lunar New Year (February 6, 2027) flavor: mandarins stand for good luck. Fresh or canned mandarin segments, mandarin zest buttercream, a segment on top.",
       "priority": 28,
-      "status": "idea"
+      "status": "draft",
+      "slug": "mandarin-orange-cupcakes"
     },
     {
       "id": "r191",
@@ -2036,7 +2039,8 @@
       "category": "classic",
       "notes": "target keyword: pineapple upside down cupcakes. Brown sugar butter and a pineapple ring piece with a cherry baked in a greased muffin tin with no liners, inverted, finished with a small swirl of whipped cream.",
       "priority": 29,
-      "status": "idea"
+      "status": "draft",
+      "slug": "pineapple-upside-down-cupcakes"
     },
     {
       "id": "r192",
@@ -2044,7 +2048,8 @@
       "category": "spiced",
       "notes": "target keyword: gulab jamun cupcakes. Indian sweet: cardamom milk cupcake brushed with rose cardamom syrup, cardamom whipped cream, a small store-bought gulab jamun and pistachio on top.",
       "priority": 30,
-      "status": "idea"
+      "status": "draft",
+      "slug": "gulab-jamun-cupcakes"
     },
     {
       "id": "r193",
@@ -2052,7 +2057,8 @@
       "category": "gourmet",
       "notes": "target keyword: baklava cupcakes. Honey cinnamon walnut filling, honey buttercream, crisp buttered phyllo shards on top, honey syrup drizzle. Contains walnuts.",
       "priority": 31,
-      "status": "idea"
+      "status": "draft",
+      "slug": "baklava-cupcakes"
     },
     {
       "id": "r194",
@@ -2060,7 +2066,8 @@
       "category": "gourmet",
       "notes": "target keyword: lamington cupcakes. Australian lamington: vanilla sponge cupcake dipped in thin chocolate icing and rolled in desiccated coconut, raspberry jam center, small swirl of vanilla cream.",
       "priority": 32,
-      "status": "idea"
+      "status": "draft",
+      "slug": "lamington-cupcakes"
     },
     {
       "id": "r195",
@@ -2068,7 +2075,8 @@
       "category": "gourmet",
       "notes": "target keyword: margarita cupcakes. Lime cupcake brushed with a tequila lime syrup, lime tequila buttercream, a pinch of flaky salt like a salted rim. Give an alcohol-free version.",
       "priority": 33,
-      "status": "idea"
+      "status": "draft",
+      "slug": "margarita-cupcakes"
     },
     {
       "id": "r196",
