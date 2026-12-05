@@ -1447,9 +1447,10 @@
       "category": "dairy-free",
       "notes": "Raspberry frosting swirl + vanilla sponge",
       "priority": 132,
-      "status": "scheduled",
+      "status": "published",
       "slug": "dairy-free-raspberry-cream-cupcakes",
-      "publishAt": "2026-12-05T13:17:00+02:00"
+      "publishAt": "2026-12-05T13:17:00+02:00",
+      "publishedAt": "2026-12-05T15:07:55.301Z"
     },
     {
       "id": "r133",
