@@ -1865,7 +1865,8 @@
       "category": "gourmet",
       "notes": "target keyword: brigadeiro cupcakes. Brazilian brigadeiro (sweetened condensed milk, cocoa, butter) cooked to a pipeable fudge frosting, chocolate sprinkles. Explain how to tell when brigadeiro is cooked enough.",
       "priority": 12,
-      "status": "idea"
+      "status": "draft",
+      "slug": "brigadeiro-cupcakes"
     },
     {
       "id": "r175",
