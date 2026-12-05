@@ -47,14 +47,56 @@ function sleep(ms) {
 // the attempts meant for output that fails validation.
 const SERVICE_WAITS_S = [30, 90, 180, 300];
 
-async function writeGuideText(idea, config, existingTitles, linkablePages) {
+// Recipes a collection guide may feature: generated, scheduled and draft
+// recipes by slug, plus live legacy recipes from the sitemap list.
+function loadRecipeIndex(linkablePages) {
+  const index = new Map();
+  for (const d of ['src/data/recipes/generated', 'content/published', 'content/scheduled', 'content/drafts']) {
+    const dir = path.join(ROOT, d);
+    if (!fs.existsSync(dir)) continue;
+    for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
+      try {
+        const r = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+        if (r.slug && r.title && !index.has(r.slug)) {
+          index.set(r.slug, { slug: r.slug, title: r.title, desc: (r.shortDescription || r.metaDescription || '').slice(0, 160) });
+        }
+      } catch {
+        /* skip unreadable file */
+      }
+    }
+  }
+  for (const pg of linkablePages) {
+    const m = /^\/recipe\/([a-z0-9-]+)$/.exec(pg.path);
+    if (m && !index.has(m[1])) index.set(m[1], { slug: m[1], title: pg.title, desc: pg.title });
+  }
+  return index;
+}
+
+// Keeps only entries for recipes the idea asked for, once each. A collection
+// that lost more than a fifth of its recipes fails validation and is retried.
+function checkCollection(parsed, idea) {
+  const wanted = idea.featuredRecipes ?? [];
+  if (!wanted.length) return '';
+  const seen = new Set();
+  const kept = [];
+  for (const e of Array.isArray(parsed.collection) ? parsed.collection : []) {
+    if (!e || !wanted.includes(e.slug) || seen.has(e.slug) || !e.note) continue;
+    seen.add(e.slug);
+    kept.push({ slug: e.slug, note: String(e.note).trim() });
+  }
+  parsed.collection = kept;
+  return kept.length >= Math.ceil(wanted.length * 0.8) ? '' : `collection covers ${kept.length} of ${wanted.length} recipes`;
+}
+
+async function writeGuideText(idea, config, existingTitles, linkablePages, recipeIndex) {
+  const collectionRecipes = (idea.featuredRecipes ?? []).map((slug) => recipeIndex.get(slug)).filter(Boolean);
   const maxAttempts = (config.workflow?.maxRetries ?? 2) + 1;
   let attempt = 0;
   let serviceErrors = 0;
   let lastProblem = '';
 
   while (attempt < maxAttempts) {
-    const prompt = buildGuidePrompt(idea, config, existingTitles, linkablePages);
+    const prompt = buildGuidePrompt(idea, config, existingTitles, linkablePages, collectionRecipes);
     let raw;
     try {
       raw = await generateText({ prompt, config });
@@ -87,6 +129,8 @@ async function writeGuideText(idea, config, existingTitles, linkablePages) {
     parsed.relatedLinks = links.kept;
 
     const voiceErrors = validateHumanVoice(parsed);
+    const collectionError = checkCollection(parsed, idea);
+    if (collectionError) voiceErrors.push(collectionError);
     const { valid, errors, warnings } = validateGuideDraft(parsed, config);
     if (warnings.length) warnings.forEach((w) => console.warn(`  ⚠️  ${w}`));
     if (valid && !voiceErrors.length) return parsed;
@@ -117,6 +161,7 @@ export async function cmdGenerateGuides(countArg) {
   console.log(`\n📚 Generating ${pending.length} guide draft(s)...\n`);
 
   const linkablePages = loadLinkablePages();
+  const recipeIndex = loadRecipeIndex(linkablePages);
 
   for (const idea of pending) {
     console.log(`→ ${idea.id}: ${idea.title}`);
@@ -124,7 +169,7 @@ export async function cmdGenerateGuides(countArg) {
     saveGuideIdeas(ideasData);
 
     try {
-      const parsed = await writeGuideText(idea, config, existingTitles, linkablePages);
+      const parsed = await writeGuideText(idea, config, existingTitles, linkablePages, recipeIndex);
       // Images have their own retries; a failure there no longer costs the text.
       await generateGuideImages(parsed, config, { reuseExisting: true });
 

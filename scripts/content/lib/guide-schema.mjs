@@ -94,6 +94,7 @@ export function toLiveGuide(draft) {
     faq: draft.faq,
     table: draft.table,
     relatedLinks: draft.relatedLinks,
+    collection: draft.collection,
     category: draft.category,
     targetKeyword: draft.targetKeyword,
     datePublished: draft.datePublished || now,

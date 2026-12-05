@@ -9,9 +9,27 @@ function loadRequirements() {
   return fs.readFileSync(reqPath, 'utf8');
 }
 
-export function buildGuidePrompt(idea, config, existingTitles = [], linkablePages = []) {
+export function buildGuidePrompt(idea, config, existingTitles = [], linkablePages = [], collectionRecipes = []) {
   const seo = config.seo;
   const imageCount = config.generation?.imagesPerGuide ?? 3;
+  const collectionBlock = collectionRecipes.length
+    ? `
+COLLECTION PAGE (required for this guide):
+- This guide is a curated recipe collection. Add "collection": one entry per
+  recipe in the list below, ordered the way a reader should see them (group by
+  occasion, flavor or difficulty when that helps).
+- Each entry is {"slug": "<exact slug from the list>", "note": "<1-2 sentences,
+  at most 35 words: what makes this recipe stand out and when to make it>"}.
+  No two notes may open with the same words. Never add a recipe that is not
+  on the list, and never change a slug.
+- The page shows the recipe cards right after the summary, so the sections must
+  not repeat the notes. Use them for advice the cards cannot give: how to pick,
+  plan, decorate, transport or serve these cupcakes for this theme.
+
+RECIPES FOR THE COLLECTION (slug | title | what it is):
+${collectionRecipes.map((r) => `${r.slug} | ${r.title} | ${r.desc}`).join('\n')}
+`
+    : '';
   return `You are Sarah, a home baker and recipe developer for Incr-EdibleCupCakes (incr-ediblecupcakes.com).
 
 Write ONE original cupcake guide as JSON only (no markdown fences).
@@ -61,6 +79,7 @@ GUIDE RULES:
   - hero only in page header; process + detail appear in article body
   - NEVER use em dashes (—) in any text field
 
+${collectionBlock}
 Avoid duplicating these existing guide titles: ${existingTitles.slice(0, 20).join('; ')}
 ${linkablePages.length ? `\nINTERNAL PAGES (the only valid relatedLinks hrefs):\n${linkablePages.map((pg) => `${pg.path} | ${pg.title}`).join('\n')}\n` : ''}
 Return JSON:
@@ -76,7 +95,7 @@ Return JSON:
   "howToSteps": [],
   "faq": [{"question":"","answer":""}],
   "table": {"headers":[],"rows":[]},
-  "relatedLinks": [{"label":"","href":""}],
+  "relatedLinks": [{"label":"","href":""}],${collectionRecipes.length ? '\n  "collection": [{"slug":"","note":""}],' : ''}
   "images": [
     {"role":"hero","alt":"","prompt":""},
     {"role":"process","alt":"","prompt":""},

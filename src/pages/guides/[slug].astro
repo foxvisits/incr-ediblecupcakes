@@ -6,6 +6,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { buildGuideArticleSchema } from '../../utils/guideArticleSchema';
 import { loadAllGeneratedGuides, type GeneratedGuide } from '../../data/guides';
 import { isKnownInternalPath } from '../../data/internalLinks';
+import { validatedRecipes } from '../../data/recipes';
 
 export async function getStaticPaths() {
   return loadAllGeneratedGuides().map((guide) => ({
@@ -31,6 +32,25 @@ const bodyImages = galleryImages.slice(1);
 const processImage = bodyImages.find((img) => img.role === 'process') ?? bodyImages[0];
 const detailImage = bodyImages.find((img) => img.role === 'detail') ?? bodyImages[1];
 const relatedLinks = (guide.relatedLinks ?? []).filter((link) => isKnownInternalPath(link.href));
+// Collection guides show recipe cards. Only live recipes appear, so a recipe
+// that is still scheduled joins the page on the build after it is published.
+const recipeBySlug = new Map(validatedRecipes.map((r) => [r.slug, r]));
+const collectionCards = (guide.collection ?? [])
+  .map((entry) => ({ entry, recipe: recipeBySlug.get(entry.slug) }))
+  .filter((c): c is { entry: { slug: string; note: string }; recipe: (typeof validatedRecipes)[number] } => Boolean(c.recipe));
+const itemListSchema = collectionCards.length
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: title,
+      itemListElement: collectionCards.map((c, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        url: `https://incr-ediblecupcakes.com/recipe/${c.recipe.slug}`,
+        name: c.recipe.title,
+      })),
+    }
+  : null;
 const sectionCount = guide.sections?.length ?? 0;
 const processAfterSection = sectionCount > 0 ? Math.floor(sectionCount / 3) : 0;
 const detailAfterSection = sectionCount > 0 ? Math.floor((2 * sectionCount) / 3) : 0;
@@ -88,6 +108,7 @@ if (schemaImages.length > 1) {
     {howToSchema && <script type="application/ld+json" set:html={JSON.stringify(howToSchema)} />}
     <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
     {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
+    {itemListSchema && <script type="application/ld+json" set:html={JSON.stringify(itemListSchema)} />}
   </Fragment>
   <Header />
   <main id="main-content" class="pt-24 lg:pt-28 pb-24">
@@ -132,6 +153,37 @@ if (schemaImages.length > 1) {
             <p class="guide-summary text-base text-rose-800 bg-rose-50 border border-rose-100 rounded-xl px-4 py-3">
               {guide.summaryShort}
             </p>
+          )}
+
+          {collectionCards.length > 0 && (
+            <section class="space-y-4" aria-labelledby="collection-heading">
+              <h2 id="collection-heading" class="text-2xl font-bold text-gray-900">
+                The recipes ({collectionCards.length})
+              </h2>
+              <ol class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                {collectionCards.map(({ entry, recipe }) => (
+                  <li class="bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                    <a href={`/recipe/${recipe.slug}`} class="block h-full">
+                      <img
+                        src={recipe.image}
+                        alt={recipe.title}
+                        width={600}
+                        height={400}
+                        loading="lazy"
+                        class="w-full h-44 object-cover"
+                      />
+                      <div class="p-4 space-y-2">
+                        <h3 class="font-bold text-gray-900 leading-snug">{recipe.title}</h3>
+                        <p class="text-sm text-gray-700">{entry.note}</p>
+                        <p class="text-xs text-gray-500">
+                          {recipe.totalTime} · {recipe.difficulty}
+                        </p>
+                      </div>
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </section>
           )}
 
           {guide.table && guide.table.rows?.length > 0 && (

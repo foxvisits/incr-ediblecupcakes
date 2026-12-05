@@ -25,6 +25,8 @@ export interface GeneratedGuide extends GuideMeta {
   faq?: { question: string; answer: string }[];
   table?: { headers: string[]; rows: string[][] };
   relatedLinks?: { label: string; href: string }[];
+  /** Collection guides: recipes shown as cards, each with a short note. */
+  collection?: { slug: string; note: string }[];
   images?: { role?: string; src: string; alt: string }[];
   datePublished?: string;
   dateModified?: string;
