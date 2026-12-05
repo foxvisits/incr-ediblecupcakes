@@ -1,13 +1,13 @@
 {
   "title": "Dulce de Leche Cupcakes",
   "slug": "dulce-de-leche-cupcakes",
-  "shortDescription": "These dulce de leche cupcakes take 25 minutes to prep and 18 minutes to bake, with a brown butter vanilla crumb, caramel filling, and whipped frosting.",
-  "description": "Dulce de leche is a thick milk caramel loved across Argentina, Uruguay, and much of Latin America. It is made by slowly cooking sweetened milk until it turns deep amber and spreads like fudge. These cupcakes use it three ways: in the filling, in the frosting, and as a drizzle. The cake is a brown butter vanilla cupcake. Browning the butter adds a toasty, nutty taste that matches the caramel. The crumb stays soft and tender, so it holds a generous center of filling. The frosting is whipped, not heavy. Beating dulce de leche into soft butter and a little cream gives a light, spreadable swirl. A pinch of flaky salt on top keeps the sweetness in check. You can buy dulce de leche in a jar, or make it on the stove in about 30 minutes with the recipe below. Never heat an unopened can, because it can burst and cause burns.",
+  "shortDescription": "These dulce de leche cupcakes take 25 minutes to prep and 65 minutes to cook, plus cooling. They have a brown butter vanilla crumb, caramel filling, and whipped frosting.",
+  "description": "Dulce de leche is a thick milk caramel loved across Argentina, Uruguay, and much of Latin America. It is made by slowly cooking sweetened milk until it turns deep amber and spreads like fudge. These cupcakes use it three ways: in the filling, in the frosting, and as a drizzle. The cake is a brown butter vanilla cupcake. Browning the butter adds a toasty, nutty taste that matches the caramel. The crumb stays soft and tender, so it holds a generous center of filling. The frosting is whipped, not heavy. Beating dulce de leche into soft butter and a little cream gives a light, spreadable swirl. A pinch of flaky salt on top keeps the sweetness in check. You can buy dulce de leche in a jar, or make it on the stove in about 40 minutes with the recipe below. Never heat an unopened can, because it can burst and cause burns.",
   "category": "gourmet",
   "difficulty": "Medium",
   "prepTime": "25 mins",
-  "cookTime": "18 mins",
-  "totalTime": "43 mins",
+  "cookTime": "65 mins",
+  "totalTime": "1 hr 30 mins",
   "servings": 12,
   "ingredients": [
     "Brown butter vanilla cupcakes:",
@@ -21,11 +21,11 @@
     "1 tbsp pure vanilla extract",
     "1/2 cup (120 ml) whole milk, room temperature",
     "1/4 cup (60 g) sour cream, room temperature",
-    "Stovetop dulce de leche (or use 1 1/2 cups store-bought):",
-    "1 can (14 oz) sweetened condensed milk",
-    "1/4 cup (60 ml) whole milk",
-    "1/2 tsp vanilla extract",
-    "1/8 tsp fine salt",
+    "Stovetop dulce de leche (or use 2 cups store-bought):",
+    "2 cans (14 oz each) sweetened condensed milk",
+    "1/2 cup (120 ml) whole milk",
+    "1 tsp vanilla extract",
+    "1/4 tsp fine salt",
     "Whipped dulce de leche frosting:",
     "3/4 cup (170 g) unsalted butter, softened",
     "1 cup (about 240 g) dulce de leche, cooled",
@@ -35,7 +35,7 @@
     "Flaky sea salt, for topping"
   ],
   "instructions": [
-    "Make the dulce de leche first. Pour the condensed milk and whole milk into a heavy saucepan. Never heat the can itself. Cook over medium-low heat, stirring often, for 25 to 30 minutes.",
+    "Make the dulce de leche first. Pour the condensed milk and whole milk into a heavy saucepan. Never heat the can itself. Use a wide, heavy saucepan. Cook over medium-low heat, stirring often, for 30 to 40 minutes.",
     "Keep the heat gentle so the milk does not scorch. Stir along the bottom and corners. The mixture is ready when it turns deep golden brown and thick enough to coat a spoon. Stir in vanilla and salt, then pour into a bowl and cool completely.",
     "Brown the butter. Melt 1/2 cup butter in a light-colored pan over medium heat. Swirl until it smells nutty and the brown bits turn amber, about 5 minutes. Pour it into a bowl, scraping in the bits, and cool 10 minutes.",
     "Heat the oven to 350°F. Line a 12-cup muffin pan with paper liners. Whisk the flour, baking powder, baking soda, and 1/2 tsp salt in a bowl.",
@@ -52,12 +52,12 @@
     "Brown the butter in a light pan so you can see the color change. Pull it off the heat as soon as it smells nutty, because it burns fast.",
     "Cool the dulce de leche completely before beating it into the butter. Warm caramel melts the frosting and it will not hold a swirl.",
     "Shortcut: Use a jar of store-bought dulce de leche (labeled dulce de leche, not caramel sauce). Caramel sauce is too thin for the filling.",
-    "Swap: For a dairy-free version, use dairy-free butter sticks, oat milk, and a dairy-free dulce de leche made with coconut condensed milk."
+    "Swap: For a dairy-free version, use dairy-free butter sticks, oat milk, dairy-free sour cream, and coconut cream. Make the dulce de leche with coconut condensed milk."
   ],
   "faq": [
     {
       "question": "Can I make dulce de leche in the can?",
-      "answer": "I do not recommend it. Heating an unopened can can make it burst and cause serious burns. Cook the condensed milk in a saucepan on the stove instead, as in this recipe."
+      "answer": "No. Never heat an unopened can. Heating an unopened can can make it burst and cause serious burns. Cook the condensed milk in a saucepan on the stove instead, as in this recipe."
     },
     {
       "question": "Why did my homemade dulce de leche turn grainy?",
