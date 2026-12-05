@@ -9,7 +9,7 @@
     "Standard paper: cheapest, shows grease spots.",
     "Greaseproof: best for oily or buttery batters.",
     "Foil-lined: stands alone, colors stay bright.",
-    "Silicone: reusable, needs a muffin pan for shape.",
+    "Silicone: reusable, needs a sheet pan or muffin pan for support.",
     "Tulip and parchment: best for gifting and display.",
     "Standard cup: fill about 2/3 full, roughly 1/4 cup"
   ],
@@ -49,17 +49,17 @@
       "list": [
         "Greaseproof: best for oil based, chocolate and carrot batters.",
         "Foil-lined: holds shape alone, great for bake sales.",
-        "Foil can leave a faint metallic edge on very tender cakes."
+        "Foil heats fast, so cake edges can brown a little more."
       ]
     },
     {
       "heading": "Silicone, tulip and parchment wraps",
       "paragraphs": [
-        "Silicone cups are reusable and never leave paper behind. They are floppy, so set them inside a muffin pan to keep a round shape.",
-        "Tulip and parchment wraps are the dressy options. They are baked in a pan, then added or used as a sleeve around the cupcake."
+        "Silicone cups are reusable and never leave paper behind. They are floppy, so set them on a sheet pan or in a muffin pan before filling. Grease them lightly if cakes stick.",
+        "Tulip and parchment wraps are the dressy options. Tulip liners are baked in a pan like regular liners. Parchment wraps are usually slipped around the cupcake after baking."
       ],
       "list": [
-        "Silicone: reusable, but slightly browner sides on some cakes.",
+        "Silicone: reusable, but sides bake paler and need 2 to 4 extra minutes.",
         "Tulip: tall, fluted paper that shows off a big swirl.",
         "Parchment wraps: crisp and bakery style, good for gifts.",
         "Both tulip and parchment can be pricey for large batches."
@@ -68,25 +68,25 @@
     {
       "heading": "Liner sizes and how much batter each takes",
       "paragraphs": [
-        "A standard liner takes about 1/4 cup of batter, filled about two thirds full. A mini needs 1 to 1 1/2 tablespoons, and a jumbo takes about 1/2 to 2/3 cup.",
+        "A standard liner takes about 1/4 cup of batter, filled about two thirds full. A mini needs 1 to 1 1/2 tablespoons, and a jumbo takes about 1/2 cup.",
         "Overfilling any size makes the batter spill over the edge, so measure with a scoop. A level scoop gives even domes and even bake times."
       ],
       "list": [
         "Mini (about 1 inch base): 1 to 1 1/2 tablespoons, 10 to 12 minutes",
         "Standard (about 2 inch base): 1/4 cup, 18 to 22 minutes",
-        "Jumbo (about 3 inch base): 1/2 to 2/3 cup, 25 to 30 minutes"
+        "Jumbo (about 3 inch base): about 1/2 cup, 25 to 30 minutes"
       ]
     },
     {
       "heading": "Can liners stand without a pan?",
       "paragraphs": [
-        "Only foil-lined and some thick tulip or parchment liners can stand on a baking sheet without a pan. Thin paper and silicone will slump, spread and bake into wide, flat cakes.",
+        "Only foil-lined and some thick tulip or parchment liners can stand on a baking sheet without a pan. Thin paper will slump and bake into wide, flat cakes. Silicone cups hold their shape on a sheet pan once filled.",
         "If you need to bake without a muffin pan, use sturdy liners and set them close together on a sheet. For more ideas, see the guide on baking cupcakes without a muffin pan."
       ],
       "list": [
         "Foil-lined: stands alone.",
         "Heavy tulip or parchment cups: usually stand alone.",
-        "Standard paper and silicone: need a pan."
+        "Standard paper needs a pan, and silicone needs a sheet pan underneath."
       ]
     },
     {
@@ -118,11 +118,11 @@
     },
     {
       "question": "Do silicone cupcake liners need a muffin pan?",
-      "answer": "Yes, most silicone cups are too floppy to keep their shape alone. Set them inside a muffin pan so the sides stay straight and the cakes bake evenly."
+      "answer": "Not always. Set floppy silicone cups on a sheet pan or in a muffin pan before filling. Add 2 to 4 minutes to the bake time."
     },
     {
       "question": "How much batter goes in a jumbo cupcake liner?",
-      "answer": "A jumbo liner takes about 1/2 to 2/3 cup of batter, filled about two thirds full. Bake it longer, usually 25 to 30 minutes, and check the center."
+      "answer": "A jumbo liner takes about 1/2 cup of batter, filled about two thirds full. Bake it longer, usually 25 to 30 minutes, and check the center."
     },
     {
       "question": "Why do the colors on my cupcake liners fade?",
@@ -167,7 +167,7 @@
         "Silicone",
         "None",
         "None",
-        "No",
+        "On a sheet pan",
         "Reusable baking"
       ],
       [

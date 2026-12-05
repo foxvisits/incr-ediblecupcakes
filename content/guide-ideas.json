@@ -1027,8 +1027,9 @@
         "gluten-free-ginger-molasses-cupcakes"
       ],
       "priority": 1,
-      "status": "draft",
-      "slug": "christmas-cupcake-ideas"
+      "status": "scheduled",
+      "slug": "christmas-cupcake-ideas",
+      "publishAt": "2026-12-09T07:00:00+01:00"
     },
     {
       "id": "g087",
@@ -1037,8 +1038,9 @@
       "targetKeyword": "how to soak cupcakes",
       "notes": "When to soak (warm cake, cool syrup or the reverse), how to poke, how much liquid a standard cupcake absorbs (about 1 to 2 tablespoons), simple syrup ratios, milk soaks for tres leches and their fridge storage, coffee soaks for tiramisu, alcohol soaks and alcohol-free swaps, avoiding a soggy bottom, which liners hold up.",
       "priority": 2,
-      "status": "draft",
-      "slug": "how-to-soak-cupcakes-tres-leches-syrups-liqueurs"
+      "status": "scheduled",
+      "slug": "how-to-soak-cupcakes-tres-leches-syrups-liqueurs",
+      "publishAt": "2027-01-09T07:00:00+01:00"
     },
     {
       "id": "g088",
@@ -1047,8 +1049,9 @@
       "targetKeyword": "meringue frosting for cupcakes",
       "notes": "Swiss, Italian and French meringue compared for cupcakes, food safety (Swiss and Italian reach 160°F), stiff peaks, piping and torching without a torch (broiler), why meringue weeps or beads and how to stop it, storage limits. Different from Swiss meringue BUTTERcream: this is the marshmallowy toasted topping.",
       "priority": 3,
-      "status": "draft",
-      "slug": "how-to-make-meringue-topping-for-cupcakes"
+      "status": "scheduled",
+      "slug": "how-to-make-meringue-topping-for-cupcakes",
+      "publishAt": "2027-01-11T07:00:00+01:00"
     },
     {
       "id": "g089",
@@ -1057,8 +1060,9 @@
       "targetKeyword": "baking with matcha",
       "notes": "Culinary vs ceremonial grade, how much matcha per cup of flour, sifting, why matcha turns brown in the oven and how to keep color (lower temp, less baking soda, cover), pairing with white chocolate, citrus and berries, storage of matcha powder.",
       "priority": 4,
-      "status": "draft",
-      "slug": "how-to-bake-with-matcha-grades-color-ratios-for-cupcakes"
+      "status": "scheduled",
+      "slug": "how-to-bake-with-matcha-grades-color-ratios-for-cupcakes",
+      "publishAt": "2027-01-13T07:00:00+01:00"
     },
     {
       "id": "g090",
@@ -1076,8 +1080,9 @@
       "targetKeyword": "caramel filling for cupcakes",
       "notes": "Wet vs dry caramel, thick caramel that stays put in a cored cupcake, salted caramel sauce ratio, making dulce de leche on the stove (never boil an unopened can), store-bought shortcuts, fixing grainy or seized caramel, storage.",
       "priority": 6,
-      "status": "draft",
-      "slug": "caramel-and-dulce-de-leche-fillings-for-cupcakes"
+      "status": "scheduled",
+      "slug": "caramel-and-dulce-de-leche-fillings-for-cupcakes",
+      "publishAt": "2027-01-17T07:00:00+01:00"
     },
     {
       "id": "g092",
@@ -1086,8 +1091,9 @@
       "targetKeyword": "how to heat treat flour",
       "notes": "Why raw flour is a food safety risk (it can carry E. coli), oven and microwave methods with a thermometer (160°F), cooling and sifting, eggless cookie dough frosting ratios, storage. Keep advice in line with FDA guidance.",
       "priority": 7,
-      "status": "draft",
-      "slug": "how-to-heat-treat-flour-for-cookie-dough-frosting"
+      "status": "scheduled",
+      "slug": "how-to-heat-treat-flour-for-cookie-dough-frosting",
+      "publishAt": "2027-01-19T07:00:00+01:00"
     },
     {
       "id": "g093",
@@ -1096,8 +1102,9 @@
       "targetKeyword": "types of cupcake liners",
       "notes": "Standard paper, greaseproof, foil-lined, silicone, tulip and parchment wraps compared: color fade, grease spots, sticking, standing without a pan, sizes (mini, standard, jumbo) and how much batter each takes. Link the liners pulling away and sticking guides.",
       "priority": 8,
-      "status": "draft",
-      "slug": "types-of-cupcake-liners"
+      "status": "scheduled",
+      "slug": "types-of-cupcake-liners",
+      "publishAt": "2027-01-21T07:00:00+01:00"
     },
     {
       "id": "g094",
@@ -1106,8 +1113,9 @@
       "targetKeyword": "how far in advance can you make cupcakes",
       "notes": "Day-by-day plan: bake and freeze unfrosted up to 2 months, make buttercream up to a week ahead, thaw and frost the day before, which frostings need the fridge, decorating on the day, how to keep cupcakes moist overnight. Link the storage and transport guides.",
       "priority": 9,
-      "status": "draft",
-      "slug": "how-far-ahead-can-you-make-cupcakes-party-timeline"
+      "status": "scheduled",
+      "slug": "how-far-ahead-can-you-make-cupcakes-party-timeline",
+      "publishAt": "2027-01-23T07:00:00+01:00"
     },
     {
       "id": "g095",
@@ -1130,8 +1138,9 @@
         "mint-chocolate-swirl-cupcakes"
       ],
       "priority": 10,
-      "status": "draft",
-      "slug": "easy-cupcake-recipes-for-beginners"
+      "status": "scheduled",
+      "slug": "easy-cupcake-recipes-for-beginners",
+      "publishAt": "2027-01-25T07:00:00+01:00"
     },
     {
       "id": "g096",
@@ -1154,8 +1163,9 @@
         "hot-cocoa-cupcakes-with-marshmallow-swirl"
       ],
       "priority": 11,
-      "status": "draft",
-      "slug": "birthday-cupcake-ideas-for-kids-parties"
+      "status": "scheduled",
+      "slug": "birthday-cupcake-ideas-for-kids-parties",
+      "publishAt": "2027-01-27T07:00:00+01:00"
     },
     {
       "id": "g097",

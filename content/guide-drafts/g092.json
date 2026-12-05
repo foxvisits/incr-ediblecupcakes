@@ -7,7 +7,7 @@
   "sidebarTitle": "Heat-Treated Flour at a Glance",
   "sidebarBullets": [
     "Target temperature: 160°F in every spot.",
-    "Oven: 350°F, thin layer, stir, about 5 to 10 minutes.",
+    "Oven: 350°F, thin layer, stir, about 5 to 7 minutes.",
     "Microwave: 30 second bursts, stir each time.",
     "Cool fully, then sift before mixing.",
     "Frosting ratio: 1 cup butter to 1 cup heat-treated flour.",
@@ -30,7 +30,7 @@
       "heading": "How to Heat Treat Flour in the Oven",
       "paragraphs": [
         "To heat treat flour in the oven, spread it in a thin layer on a sheet pan and bake at 350°F, stirring until a thermometer reads 160°F. A thin layer heats evenly, and stirring stops the edges from toasting before the center is hot.",
-        "This usually takes 5 to 10 minutes, but ovens vary, so trust the thermometer and not the timer. Pull the pan out once every spot hits 160°F, so the flour stays pale and does not smell toasted."
+        "This usually takes 5 to 7 minutes, but ovens vary, so trust the thermometer and not the timer. Pull the pan out once every spot hits 160°F, so the flour stays pale and does not smell toasted."
       ],
       "list": [
         "Heat the oven to 350°F.",
@@ -128,7 +128,7 @@
     "rows": [
       [
         "Oven",
-        "5 to 10 minutes",
+        "5 to 7 minutes",
         "Large batches of 2 to 3 cups",
         "Edges toast before the center heats"
       ],
@@ -156,8 +156,8 @@
       "href": "/guides/types-of-frosting-for-cupcakes-compared"
     },
     {
-      "label": "How to Fix Runny or Too Stiff Frosting",
-      "href": "/guides/how-to-fix-runny-or-too-stiff-frosting"
+      "label": "Cookie Dough Cupcakes",
+      "href": "/recipe/cookie-dough-cupcakes"
     },
     {
       "label": "Cupcake Storage: Room Temp, Fridge, or Freezer?",

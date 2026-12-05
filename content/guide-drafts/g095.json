@@ -63,7 +63,7 @@
         "1 cup (2 sticks) unsalted butter, softened.",
         "3 cups powdered sugar.",
         "2 teaspoons vanilla extract.",
-        "1 to 3 tablespoons milk.",
+        "2 to 3 tablespoons milk.",
         "Pinch of salt."
       ]
     },
@@ -75,7 +75,7 @@
       ],
       "list": [
         "Round one, plain batters: buttermilk, maple vanilla or honey vanilla bean.",
-        "Round two, easy add-ins: chocolate chip milk, birthday confetti or chocolate fudge.",
+        "Round two, easy add-ins and a thin batter: chocolate chip milk, birthday confetti or chocolate fudge.",
         "Round three, flavor twists: blueberry, honey apple, creamsicle, peaches and cream, horchata or mint chocolate."
       ]
     },
@@ -108,7 +108,7 @@
     },
     {
       "question": "How full should I fill cupcake liners?",
-      "answer": "Fill them about two thirds full. Less gives flat, small cupcakes, and more makes batter spill over the pan."
+      "answer": "Fill them about two thirds full, unless a recipe says otherwise. Much less gives flat cupcakes, and much more can spill over."
     },
     {
       "question": "Why are my first cupcakes dense?",
@@ -210,7 +210,7 @@
     },
     {
       "slug": "peaches-and-cream-cupcakes",
-      "note": "Peach puree changes the batter's moisture, so measure carefully. Save it for peak peach season or a softer crumb."
+      "note": "Peach puree changes the batter's moisture, so measure carefully. Fresh or canned peaches both work. Keep the whipped cream frosting chilled until serving."
     },
     {
       "slug": "horchata-cupcakes",
