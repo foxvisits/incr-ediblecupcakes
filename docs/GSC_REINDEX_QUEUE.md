@@ -58,8 +58,16 @@ Najwięcej daje dalsze dodawanie unikalnych treści i linkowanie ich z mocnych s
 30. /recipe/cherry-blossom-cupcakes
 
 ### Dalej
-- Nowe zbiory przepisów (np. „Christmas Cupcake Ideas”) w dniu publikacji.
-- Nowe unikalne przepisy z grudnia i stycznia w dniu publikacji.
+- Zbiory przepisów (strony, które linkują wiele przepisów naraz) zgłaszaj w dniu publikacji:
+  - 9 grudnia: /guides/christmas-cupcake-ideas
+  - 22 stycznia: /guides/valentines-day-cupcake-ideas
+  - 25 stycznia: /guides/easy-cupcake-recipes-for-beginners
+  - 27 stycznia: /guides/birthday-cupcake-ideas-for-kids-parties
+  - 2 lutego: /guides/cupcakes-from-around-the-world
+  - 4 lutego: /guides/unique-cupcake-flavors-to-try
+  - 6 lutego: /guides/boozy-cupcakes-cocktail-liqueur-flavors
+- Nowe unikalne przepisy wychodzą codziennie od 17 grudnia do 1 lutego (lista w arkuszu,
+  zakładka Recipes, wiersze 185-230). Zgłaszaj je w dniu publikacji, w limicie 10 dziennie.
 - Powtarzaj zgłoszenie tego samego adresu najwyżej raz na 2 tygodnie.
 
 ## Bing Webmaster Tools
