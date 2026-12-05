@@ -1856,7 +1856,8 @@
       "category": "gourmet",
       "notes": "target keyword: cannoli cupcakes. Sicilian cannoli filling as frosting: drained ricotta and mascarpone with orange zest and mini chocolate chips, crushed cannoli shell or waffle cone on top.",
       "priority": 11,
-      "status": "idea"
+      "status": "draft",
+      "slug": "cannoli-cupcakes"
     },
     {
       "id": "r174",
