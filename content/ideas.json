@@ -1820,7 +1820,8 @@
       "category": "gourmet",
       "notes": "target keyword: creme brulee cupcakes. Vanilla bean cupcake filled with vanilla custard, topped with a thin layer of torched caramelized sugar on a smooth custard frosting. Explain how to brûlée without a torch (broiler or caramel shards).",
       "priority": 7,
-      "status": "idea"
+      "status": "draft",
+      "slug": "creme-brulee-cupcakes"
     },
     {
       "id": "r170",
