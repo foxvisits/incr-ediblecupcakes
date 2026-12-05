@@ -1919,7 +1919,8 @@
       "category": "gourmet",
       "notes": "target keyword: banoffee cupcakes. British banoffee pie: banana cupcake, toffee or dulce de leche center, whipped cream, banana slice, chocolate shavings.",
       "priority": 18,
-      "status": "idea"
+      "status": "draft",
+      "slug": "banoffee-cupcakes"
     },
     {
       "id": "r181",
