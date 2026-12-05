@@ -2108,7 +2108,8 @@
       "category": "classic",
       "notes": "target keyword: root beer float cupcakes. Root beer in the batter, root beer reduction, vanilla ice cream style frosting, a striped straw piece.",
       "priority": 39,
-      "status": "idea"
+      "status": "draft",
+      "slug": "root-beer-float-cupcakes"
     },
     {
       "id": "r202",
