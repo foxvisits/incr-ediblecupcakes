@@ -1067,8 +1067,7 @@
       "targetKeyword": "how to make lemon cupcakes more lemony",
       "notes": "Why juice alone tastes weak after baking, rubbing zest into sugar, lemon extract vs oil, lemon syrup soak, curd filling, lemon in the frosting without curdling, acid and baking soda balance, which lemons (Meyer vs Eureka) and how many per batch. Works for lime, orange and blood orange too.",
       "priority": 5,
-      "status": "failed",
-      "error": "kie.ai text error (HTTP 500, code -): Internal error, please try again later"
+      "status": "idea"
     },
     {
       "id": "g091",
@@ -1183,7 +1182,7 @@
         "butter-mochi-cupcakes"
       ],
       "priority": 4,
-      "status": "on-hold"
+      "status": "idea"
     },
     {
       "id": "g098",
@@ -1206,7 +1205,7 @@
         "black-forest-cupcakes"
       ],
       "priority": 4,
-      "status": "on-hold"
+      "status": "idea"
     },
     {
       "id": "g099",
@@ -1235,7 +1234,7 @@
         "butter-mochi-cupcakes"
       ],
       "priority": 4,
-      "status": "on-hold"
+      "status": "idea"
     },
     {
       "id": "g100",
@@ -1260,7 +1259,7 @@
         "nut-free-raspberry-cream-cupcakes"
       ],
       "priority": 4,
-      "status": "on-hold"
+      "status": "idea"
     }
   ]
 }
