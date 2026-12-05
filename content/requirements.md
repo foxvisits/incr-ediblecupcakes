@@ -33,11 +33,16 @@ Każdy przepis i guide musi spełniać trzy filary:
 
 ### Głos
 - Sarah — domowa piekarka, praktyczna, rozmowna, jak do znajomej.
-- Perspektywa: „przetestowałam w domowej kuchni”.
+- Perspektywa: domowa kuchnia i praktyczne rady („in my kitchen”, „I like to”).
+- Nigdy nie pisz, że coś testowałaś: żadnego „I tested”, „after testing”, „test batch”
+  w pierwszej osobie. Generator odrzuca taki tekst.
 - Bez wymyślonych konkretów o testach: nie podawaj liczby prób, partii, przepisów ani dat
   („tested on a dozen recipes”, „after 14 batches”). Pisz z doświadczenia ogólnie
   („in my kitchen, aquafaba gives the lightest crumb”), a liczby dawaj tylko o samym
   przepisie: proporcje, temperatury, czasy.
+- Nigdy nie wymyślaj historii z życia („I baked these for my sister's wedding”,
+  „my neighbor's peach tree”). Zamiast tego: skąd pochodzi deser, co go wyróżnia,
+  jak działa technika.
 - Spójny ton z istniejącymi treściami na incr-ediblecupcakes.com.
 
 ---

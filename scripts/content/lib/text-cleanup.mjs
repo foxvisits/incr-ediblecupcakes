@@ -240,6 +240,15 @@ export function collectTextFields(obj, acc = []) {
   return acc;
 }
 
+/**
+ * First-person testing claims the site cannot back up ("I tested this batch
+ * three times", "after testing dozens of batches", "in my tests"). In November
+ * 2026, 170 such sentences had to be removed from published pages by hand, so
+ * a draft that contains one is now rejected and written again.
+ */
+const TESTING_CLAIM =
+  /\bI(?:'ve| have)? (?:tested|re-?tested)\b|\bafter testing\b|\btesting (?:dozens|many|several)\b|\bdozens of (?:batches|trials|tests)\b|\bin my tests\b|\bmy (?:own )?(?:[a-z-]+ )?test batch(?:es)?\b/i;
+
 export function validateHumanVoice(obj) {
   const errors = [];
   for (const t of collectTextFields(obj)) {
@@ -247,8 +256,11 @@ export function validateHumanVoice(obj) {
     if (/\b(delve|leverage|utilize|mid-palate|flavor story)\b/i.test(t)) {
       errors.push('Contains banned AI vocabulary');
     }
+    if (TESTING_CLAIM.test(t)) {
+      errors.push(`Contains an invented testing claim: "${t.match(TESTING_CLAIM)[0]}"`);
+    }
   }
-  return errors;
+  return [...new Set(errors)];
 }
 
 const STRUCTURAL_KEYS = new Set([

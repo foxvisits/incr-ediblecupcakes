@@ -1759,6 +1759,374 @@
       "slug": "christmas-tree-swirl-cupcakes",
       "publishAt": "2026-11-12T12:57:00+02:00",
       "publishedAt": "2026-11-12T14:32:41.666Z"
+    },
+    {
+      "id": "r163",
+      "title": "Peppermint Bark Cupcakes",
+      "category": "seasonal",
+      "notes": "target keyword: peppermint bark cupcakes. Dark chocolate cupcake, white chocolate peppermint buttercream, a shard of homemade peppermint bark on top. Christmas.",
+      "priority": 1,
+      "status": "idea"
+    },
+    {
+      "id": "r164",
+      "title": "Pink Champagne Cupcakes",
+      "category": "seasonal",
+      "notes": "target keyword: pink champagne cupcakes. Champagne or sparkling rosé reduced into the batter and buttercream for real flavor, pale pink naturally or with one drop of color, sugar pearls. New Year's Eve. Give an alcohol-free sparkling swap.",
+      "priority": 2,
+      "status": "idea"
+    },
+    {
+      "id": "r165",
+      "title": "Sticky Toffee Pudding Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: sticky toffee pudding cupcakes. British Christmas dessert: soaked date cake, warm toffee sauce poked into the tops, brown sugar toffee buttercream.",
+      "priority": 3,
+      "status": "idea"
+    },
+    {
+      "id": "r166",
+      "title": "Black Forest Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: black forest cupcakes. German Schwarzwälder Kirschtorte in cupcake form: chocolate cake, cherry filling (kirsch optional), stabilized whipped cream, chocolate shavings, a cherry on top.",
+      "priority": 4,
+      "status": "idea"
+    },
+    {
+      "id": "r167",
+      "title": "Tiramisu Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: tiramisu cupcakes. Vanilla sponge brushed with espresso (coffee liqueur optional), mascarpone whipped frosting with no raw eggs, cocoa dusting.",
+      "priority": 5,
+      "status": "idea"
+    },
+    {
+      "id": "r168",
+      "title": "Tres Leches Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: tres leches cupcakes. Latin American milk cake: airy sponge soaked with evaporated milk, condensed milk and cream, whipped cream topping, cinnamon. Explain how much soak a cupcake takes and that they live in the fridge.",
+      "priority": 6,
+      "status": "idea"
+    },
+    {
+      "id": "r169",
+      "title": "Creme Brulee Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: creme brulee cupcakes. Vanilla bean cupcake filled with vanilla custard, topped with a thin layer of torched caramelized sugar on a smooth custard frosting. Explain how to brûlée without a torch (broiler or caramel shards).",
+      "priority": 7,
+      "status": "idea"
+    },
+    {
+      "id": "r170",
+      "title": "Dubai Chocolate Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: dubai chocolate cupcakes. Inspired by the viral Dubai chocolate bar: chocolate cupcake filled with pistachio cream and toasted kataifi pastry, milk chocolate ganache, crunchy kataifi on top. Contains pistachios.",
+      "priority": 8,
+      "status": "idea"
+    },
+    {
+      "id": "r171",
+      "title": "Lemon Meringue Cupcakes",
+      "category": "classic",
+      "notes": "target keyword: lemon meringue cupcakes. Lemon cupcake, lemon curd filling, toasted Swiss meringue topping heated to 160°F. Keep the curd thick so it does not soak in.",
+      "priority": 9,
+      "status": "idea"
+    },
+    {
+      "id": "r172",
+      "title": "Churro Cupcakes",
+      "category": "spiced",
+      "notes": "target keyword: churro cupcakes. Cinnamon cupcake brushed with butter and rolled in cinnamon sugar while warm, dulce de leche filling, cinnamon buttercream.",
+      "priority": 10,
+      "status": "idea"
+    },
+    {
+      "id": "r173",
+      "title": "Cannoli Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: cannoli cupcakes. Sicilian cannoli filling as frosting: drained ricotta and mascarpone with orange zest and mini chocolate chips, crushed cannoli shell or waffle cone on top.",
+      "priority": 11,
+      "status": "idea"
+    },
+    {
+      "id": "r174",
+      "title": "Brigadeiro Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: brigadeiro cupcakes. Brazilian brigadeiro (sweetened condensed milk, cocoa, butter) cooked to a pipeable fudge frosting, chocolate sprinkles. Explain how to tell when brigadeiro is cooked enough.",
+      "priority": 12,
+      "status": "idea"
+    },
+    {
+      "id": "r175",
+      "title": "Matcha White Chocolate Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: matcha cupcakes. Matcha sponge that stays green, white chocolate matcha buttercream. Explain culinary vs ceremonial matcha and sifting.",
+      "priority": 13,
+      "status": "idea"
+    },
+    {
+      "id": "r176",
+      "title": "London Fog Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: london fog cupcakes. Inspired by the London Fog latte: Earl Grey steeped in milk, vanilla bean, silky vanilla Earl Grey buttercream, optional pinch of culinary lavender.",
+      "priority": 14,
+      "status": "idea"
+    },
+    {
+      "id": "r177",
+      "title": "Blood Orange Cupcakes",
+      "category": "seasonal",
+      "notes": "target keyword: blood orange cupcakes. Winter citrus (December to April): blood orange zest and juice in the batter, naturally pink blood orange buttercream or glaze, candied slice.",
+      "priority": 15,
+      "status": "idea"
+    },
+    {
+      "id": "r178",
+      "title": "Key Lime Pie Cupcakes",
+      "category": "classic",
+      "notes": "target keyword: key lime pie cupcakes. Graham cracker crust baked in the liner, lime cupcake, key lime curd filling, whipped cream, lime zest. Bottled key lime juice works.",
+      "priority": 16,
+      "status": "idea"
+    },
+    {
+      "id": "r179",
+      "title": "Coconut Cream Pie Cupcakes",
+      "category": "classic",
+      "notes": "target keyword: coconut cream pie cupcakes. Coconut cupcake filled with coconut pastry cream, whipped cream topping, toasted coconut. Fridge storage.",
+      "priority": 17,
+      "status": "idea"
+    },
+    {
+      "id": "r180",
+      "title": "Banoffee Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: banoffee cupcakes. British banoffee pie: banana cupcake, toffee or dulce de leche center, whipped cream, banana slice, chocolate shavings.",
+      "priority": 18,
+      "status": "idea"
+    },
+    {
+      "id": "r181",
+      "title": "Snickerdoodle Cupcakes",
+      "category": "spiced",
+      "notes": "target keyword: snickerdoodle cupcakes. Cream of tartar gives the classic snickerdoodle tang, cinnamon sugar crackle top, brown butter cinnamon buttercream.",
+      "priority": 19,
+      "status": "idea"
+    },
+    {
+      "id": "r182",
+      "title": "Cookie Dough Cupcakes",
+      "category": "classic",
+      "notes": "target keyword: cookie dough cupcakes. Brown sugar cupcake with a scoop of egg-free edible cookie dough inside and cookie dough frosting made with heat-treated flour (explain how to heat-treat flour), mini chocolate chips.",
+      "priority": 20,
+      "status": "idea"
+    },
+    {
+      "id": "r183",
+      "title": "Leche Flan Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: flan cupcakes. Filipino-style custard cake: caramel and leche flan layer baked under a soft chiffon cupcake in a water bath, inverted to serve. Use a muffin tin or ramekins without paper liners.",
+      "priority": 21,
+      "status": "idea"
+    },
+    {
+      "id": "r184",
+      "title": "Butter Mochi Cupcakes",
+      "category": "tropical",
+      "notes": "target keyword: butter mochi cupcakes. Hawaiian butter mochi made with sweet rice flour (mochiko) and coconut milk, chewy center and crisp edges, naturally gluten-free, topped with a light coconut whipped cream.",
+      "priority": 22,
+      "status": "idea"
+    },
+    {
+      "id": "r185",
+      "title": "Mango Lassi Cupcakes",
+      "category": "tropical",
+      "notes": "target keyword: mango lassi cupcakes. Indian mango lassi flavors: mango pulp and yogurt in the batter, a pinch of cardamom, mango cream cheese frosting.",
+      "priority": 23,
+      "status": "idea"
+    },
+    {
+      "id": "r186",
+      "title": "Vietnamese Coffee Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: vietnamese coffee cupcakes. Strong dark-roast coffee in the cake, sweetened condensed milk coffee buttercream, a coffee drizzle.",
+      "priority": 24,
+      "status": "idea"
+    },
+    {
+      "id": "r187",
+      "title": "Brown Sugar Boba Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: boba cupcakes. Black milk tea cupcake, milk tea buttercream, brown sugar syrup tapioca pearls on top. Explain that boba hardens in the fridge so add pearls just before serving.",
+      "priority": 25,
+      "status": "idea"
+    },
+    {
+      "id": "r188",
+      "title": "Guava Cream Cheese Cupcakes",
+      "category": "tropical",
+      "notes": "target keyword: guava cupcakes. Inspired by Cuban pastelitos de guayaba: guava paste melted into a filling, vanilla cupcake, cream cheese frosting with a guava swirl.",
+      "priority": 26,
+      "status": "idea"
+    },
+    {
+      "id": "r189",
+      "title": "Dulce de Leche Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: dulce de leche cupcakes. Brown butter vanilla cupcake, dulce de leche filling and whipped dulce de leche frosting, flaky salt. Explain making dulce de leche on the stove (never heat an unopened can).",
+      "priority": 27,
+      "status": "idea"
+    },
+    {
+      "id": "r190",
+      "title": "Mandarin Orange Cupcakes",
+      "category": "seasonal",
+      "notes": "target keyword: mandarin orange cupcakes. Lunar New Year (February 6, 2027) flavor: mandarins stand for good luck. Fresh or canned mandarin segments, mandarin zest buttercream, a segment on top.",
+      "priority": 28,
+      "status": "idea"
+    },
+    {
+      "id": "r191",
+      "title": "Pineapple Upside-Down Cupcakes",
+      "category": "classic",
+      "notes": "target keyword: pineapple upside down cupcakes. Brown sugar butter and a pineapple ring piece with a cherry baked in a greased muffin tin with no liners, inverted, finished with a small swirl of whipped cream.",
+      "priority": 29,
+      "status": "idea"
+    },
+    {
+      "id": "r192",
+      "title": "Gulab Jamun Cupcakes",
+      "category": "spiced",
+      "notes": "target keyword: gulab jamun cupcakes. Indian sweet: cardamom milk cupcake brushed with rose cardamom syrup, cardamom whipped cream, a small store-bought gulab jamun and pistachio on top.",
+      "priority": 30,
+      "status": "idea"
+    },
+    {
+      "id": "r193",
+      "title": "Baklava Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: baklava cupcakes. Honey cinnamon walnut filling, honey buttercream, crisp buttered phyllo shards on top, honey syrup drizzle. Contains walnuts.",
+      "priority": 31,
+      "status": "idea"
+    },
+    {
+      "id": "r194",
+      "title": "Lamington Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: lamington cupcakes. Australian lamington: vanilla sponge cupcake dipped in thin chocolate icing and rolled in desiccated coconut, raspberry jam center, small swirl of vanilla cream.",
+      "priority": 32,
+      "status": "idea"
+    },
+    {
+      "id": "r195",
+      "title": "Margarita Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: margarita cupcakes. Lime cupcake brushed with a tequila lime syrup, lime tequila buttercream, a pinch of flaky salt like a salted rim. Give an alcohol-free version.",
+      "priority": 33,
+      "status": "idea"
+    },
+    {
+      "id": "r196",
+      "title": "Pina Colada Cupcakes",
+      "category": "tropical",
+      "notes": "target keyword: pina colada cupcakes. Pineapple coconut cupcake, optional rum soak, coconut cream cheese frosting, toasted coconut, pineapple wedge.",
+      "priority": 34,
+      "status": "idea"
+    },
+    {
+      "id": "r197",
+      "title": "Limoncello Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: limoncello cupcakes. Lemon cupcake soaked with limoncello syrup, lemon mascarpone frosting, candied lemon peel. Give an alcohol-free version.",
+      "priority": 35,
+      "status": "idea"
+    },
+    {
+      "id": "r198",
+      "title": "Hummingbird Cupcakes",
+      "category": "classic",
+      "notes": "target keyword: hummingbird cupcakes. Southern hummingbird cake: banana, crushed pineapple, cinnamon and toasted pecans, cream cheese frosting. Contains pecans.",
+      "priority": 36,
+      "status": "idea"
+    },
+    {
+      "id": "r199",
+      "title": "German Chocolate Cupcakes",
+      "category": "classic",
+      "notes": "target keyword: german chocolate cupcakes. Mild chocolate cupcake, cooked coconut pecan custard topping, a ring of chocolate buttercream. Note that the name comes from Sam German, not Germany.",
+      "priority": 37,
+      "status": "idea"
+    },
+    {
+      "id": "r200",
+      "title": "Neapolitan Cupcakes",
+      "category": "classic",
+      "notes": "target keyword: neapolitan cupcakes. One batter split three ways (vanilla, chocolate, strawberry) layered in each liner, tri-color swirl frosting with a three-section piping bag.",
+      "priority": 38,
+      "status": "idea"
+    },
+    {
+      "id": "r201",
+      "title": "Root Beer Float Cupcakes",
+      "category": "classic",
+      "notes": "target keyword: root beer float cupcakes. Root beer in the batter, root beer reduction, vanilla ice cream style frosting, a striped straw piece.",
+      "priority": 39,
+      "status": "idea"
+    },
+    {
+      "id": "r202",
+      "title": "Olive Oil Lemon Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: olive oil cupcakes. Mediterranean olive oil cake as cupcakes: fruity extra virgin olive oil, lemon zest, light lemon mascarpone frosting. Explain which olive oil to choose.",
+      "priority": 40,
+      "status": "idea"
+    },
+    {
+      "id": "r203",
+      "title": "Cherry Bakewell Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: cherry bakewell cupcakes. British Bakewell tart: almond sponge cupcake, cherry jam center, almond icing glaze, glacé cherry on top. Contains almonds.",
+      "priority": 41,
+      "status": "idea"
+    },
+    {
+      "id": "r204",
+      "title": "King Cake Cupcakes",
+      "category": "seasonal",
+      "notes": "target keyword: king cake cupcakes. Mardi Gras (February 9, 2027): cinnamon brioche-style cupcake, cream cheese filling, glaze, purple, green and gold sanding sugar. Never bake a plastic baby inside; place it on top or skip it.",
+      "priority": 42,
+      "status": "idea"
+    },
+    {
+      "id": "r205",
+      "title": "Semla Cupcakes",
+      "category": "seasonal",
+      "notes": "target keyword: semla cupcakes. Swedish semla for Fat Tuesday: cardamom cupcake with the top cut off, almond paste filling, whipped cream, the lid on top, powdered sugar. Contains almonds.",
+      "priority": 43,
+      "status": "idea"
+    },
+    {
+      "id": "r206",
+      "title": "Raspberry White Chocolate Cupcakes",
+      "category": "seasonal",
+      "notes": "target keyword: raspberry white chocolate cupcakes. Valentine's Day: white chocolate cupcake, raspberry filling, freeze-dried raspberry white chocolate buttercream with natural pink color.",
+      "priority": 44,
+      "status": "idea"
+    },
+    {
+      "id": "r207",
+      "title": "Molten Chocolate Lava Cupcakes",
+      "category": "gourmet",
+      "notes": "target keyword: lava cupcakes. Valentine's Day dessert for two or twelve: chocolate cupcakes with a frozen ganache center that melts, served warm with a dollop of whipped cream. Explain timing so the center stays molten.",
+      "priority": 45,
+      "status": "idea"
+    },
+    {
+      "id": "r208",
+      "title": "Guinness Chocolate Cupcakes",
+      "category": "seasonal",
+      "notes": "target keyword: guinness cupcakes. St. Patrick's Day (March 17): dark chocolate cupcake made with Guinness stout, Irish cream or vanilla cream cheese frosting that looks like the foam on a pint.",
+      "priority": 46,
+      "status": "idea"
     }
   ]
 }

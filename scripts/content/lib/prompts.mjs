@@ -37,6 +37,23 @@ STYLE RULES:
 - faq: ${seo.minFaqCount}+ unique Q&A for this recipe (not generic)
 - tips: 2-4 pro tips
 - Do NOT include rating or featured fields
+
+WHAT MAKES THIS RECIPE WORTH A VISIT (required):
+- The description must say, in plain words, where this dessert or flavor comes
+  from (country, classic dessert, drink) or which technique makes it work
+  (soak, curd filling, toasted meringue, heat-treated flour). One or two facts,
+  no history lecture.
+- Name the one or two steps that decide success for THIS recipe and explain why
+  in the instructions or tips. Generic tips that fit any cupcake are not enough.
+- tips: include one make-ahead or storage tip specific to this recipe and, where
+  it makes sense, one swap (alcohol-free version, dairy-free frosting, a
+  substitute for a hard-to-find ingredient).
+- Food safety: custard, curd, whipped cream, cream cheese and milk soaks go in
+  the fridge after about 2 hours at room temperature (1 hour above 90°F); raw
+  flour in an unbaked topping must be heat-treated; never bake inedible items
+  into a cupcake.
+- Never claim you tested the recipe ("I tested", "after testing", "test batch")
+  and never invent personal stories. Drafts that do are rejected.
 - difficulty: Easy | Medium | Hard (also include in recipeKeys as "X difficulty")
 - tags: 3-6 lowercase kebab-case tags
 - recipeKeys: 5-8 SEO keywords comma-separated in array

@@ -12,23 +12,26 @@ import {
   writeJson,
   ROOT,
 } from './lib/paths.mjs';
-import { pathToFileURL } from 'url';
 
+// Titles of every recipe that exists or is on its way, so a new draft does not
+// repeat one. This used to import src/data/recipes.ts, which plain Node cannot
+// load, so the catch returned an empty list and the prompt never saw a title.
 async function getExistingTitles() {
-  try {
-    const mod = await import(pathToFileURL(path.join(ROOT, 'src/data/recipes.ts')).href);
-    const generatedDir = path.join(ROOT, 'src/data/recipes/generated');
-    let extra = [];
-    if (fs.existsSync(generatedDir)) {
-      extra = fs
-        .readdirSync(generatedDir)
-        .filter((f) => f.endsWith('.json'))
-        .map((f) => readJsonSafe(path.join(generatedDir, f)).title);
+  const dirs = ['src/data/recipes/generated', 'content/published', 'content/scheduled', 'content/drafts'];
+  const titles = new Set();
+  for (const d of dirs) {
+    const dir = path.join(ROOT, d);
+    if (!fs.existsSync(dir)) continue;
+    for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
+      try {
+        const t = readJsonSafe(path.join(dir, f)).title;
+        if (t) titles.add(t);
+      } catch {
+        /* skip unreadable file */
+      }
     }
-    return [...mod.recipes.map((r) => r.title), ...extra];
-  } catch {
-    return [];
   }
+  return [...titles];
 }
 
 function readJsonSafe(p) {
@@ -37,6 +40,24 @@ function readJsonSafe(p) {
 
 function sleep(ms) {
   return new Promise((r) => setTimeout(r, ms));
+}
+
+// kie.ai goes through stretches of HTTP 500 and 503 that last minutes. The
+// guide generator learned to wait in November 2026; recipes retried at once,
+// so a busy spell used up every attempt in seconds. Service errors now wait
+// [30, 90, 180, 300] seconds and do not count as attempts.
+const SERVICE_WAITS_S = [30, 90, 180, 300];
+
+async function generateTextWithWaits(prompt, config, id) {
+  for (let i = 0; ; i++) {
+    try {
+      return await generateText({ prompt, config });
+    } catch (err) {
+      if (i >= SERVICE_WAITS_S.length) throw err;
+      console.warn(`  ⚠️  ${id}: ${err.message}. Waiting ${SERVICE_WAITS_S[i]}s.`);
+      await sleep(SERVICE_WAITS_S[i] * 1000);
+    }
+  }
 }
 
 export async function cmdGenerate(countArg) {
@@ -76,7 +97,7 @@ export async function cmdGenerate(countArg) {
         const prompt = buildRecipePrompt(idea, config, existingTitles);
         if (attempt === 1) console.log(`→ ${idea.id}: ${idea.title}`);
 
-        const raw = await generateText({ prompt, config });
+        const raw = await generateTextWithWaits(prompt, config, idea.id);
         let parsed = sanitizeDeep(extractJson(raw));
 
         if (!parsed.slug) parsed.slug = generateSlug(parsed.title || idea.title);
