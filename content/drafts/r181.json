@@ -1,7 +1,7 @@
 {
   "title": "Snickerdoodle Cupcakes",
   "slug": "snickerdoodle-cupcakes",
-  "shortDescription": "These snickerdoodle cupcakes take 25 minutes to prep and 18 minutes to bake, with a cinnamon sugar crackle top and brown butter cinnamon frosting.",
+  "shortDescription": "These snickerdoodle cupcakes take 25 minutes to prep and 18 minutes to bake, plus 40 minutes to chill the brown butter. They have a cinnamon sugar crackle top and brown butter cinnamon frosting.",
   "description": "Snickerdoodle cupcakes turn the classic American cookie into a soft, tender cake. The tang comes from cream of tartar, the same ingredient that gives snickerdoodle cookies their signature flavor and chewy texture. Cream of tartar also reacts with baking soda to lift the crumb. That pairing is why this cupcake tastes tangy and bakes up with a fine, even texture. The top gets a cinnamon sugar coating that bakes into a light crackle. The frosting is a brown butter cinnamon buttercream, which adds a nutty, toasted note that plain buttercream does not have. Browning the butter and chilling it until soft but firm are the two steps that decide success here. Skip either one and the frosting turns greasy or flat.",
   "category": "spiced",
   "difficulty": "Medium",
@@ -36,7 +36,7 @@
     "Beat the softened butter, 3/4 cup granulated sugar, and brown sugar for 3 minutes, until pale and fluffy.",
     "Add the eggs one at a time, beating well after each. Mix in the vanilla.",
     "Add the flour mixture in three parts, alternating with the milk in two parts. Start and end with the flour, and mix only until no dry streaks remain.",
-    "Divide the batter evenly among the liners, filling each about two thirds full. Stir the remaining 1 tsp cinnamon with 2 tbsp granulated sugar and sprinkle it over the tops.",
+    "Divide the batter evenly among the liners, filling each about two thirds full. Stir the remaining 1 tsp cinnamon with 2 tbsp granulated sugar. Sprinkle most of it over the tops, saving a pinch for dusting.",
     "Bake for 16 to 18 minutes, until a toothpick comes out clean. Cool in the pan for 5 minutes, then move to a rack and cool completely.",
     "For the frosting, melt 1 cup butter in a light-colored pan over medium heat. Stir often until it foams, smells nutty, and brown flecks appear, about 5 to 7 minutes. Pour it into a bowl, scraping in the brown bits.",
     "Chill the brown butter for 30 to 40 minutes, stirring every 10 minutes, until it is soft and spreadable like room temperature butter. It should not be liquid or rock hard.",
@@ -47,9 +47,9 @@
   "tips": [
     "Brown the butter in a light-colored pan so you can see the color change. Take it off the heat as soon as it smells nutty, because it goes from brown to burnt fast.",
     "Chill the brown butter until it is soft but not rock hard. If it sets too firm, let it sit at room temperature for 10 minutes before beating.",
-    "Do not swap cream of tartar for baking powder. The tang and the lift depend on cream of tartar reacting with the baking soda. If you are out, use 1 1/2 tsp lemon juice mixed into the milk, but expect a slightly softer tang.",
+    "Do not swap cream of tartar for baking powder. The tang and the lift depend on cream of tartar reacting with the baking soda. If you are out, use 1 tbsp lemon juice mixed into the milk, but expect a slightly softer tang.",
     "Make ahead: bake the cupcakes up to 2 days ahead and store them unfrosted in an airtight container. The brown butter frosting keeps 3 days in the fridge, so bring it to room temperature and re-whip before piping.",
-    "Because the frosting contains only butter and sugar, frosted cupcakes are fine at room temperature for up to 2 days. Store them in the fridge if your kitchen is warm, then let them sit out for 20 minutes before serving.",
+    "The frosting is mostly butter and sugar, with just a little cream. Frosted cupcakes keep at room temperature for up to 2 days. Store them in the fridge if your kitchen is warm, then let them sit out for 20 minutes before serving.",
     "Dairy-free swap: use a plant-based butter stick and oat or almond milk. Brown butter will not work, so add 1/2 tsp extra cinnamon and a spoonful of maple syrup to the frosting for depth."
   ],
   "faq": [
@@ -59,7 +59,7 @@
     },
     {
       "question": "Can I make snickerdoodle cupcakes without cream of tartar?",
-      "answer": "You can mix 1 1/2 tsp lemon juice into the milk instead. The cupcakes will still rise and taste good, but the tang will be milder than the classic version."
+      "answer": "You can mix 1 tbsp lemon juice into the milk instead. The cupcakes will still rise and taste good, but the tang will be milder than the classic version."
     },
     {
       "question": "Why is my brown butter frosting greasy?",

@@ -1932,8 +1932,9 @@
       "category": "gourmet",
       "notes": "target keyword: banoffee cupcakes. British banoffee pie: banana cupcake, toffee or dulce de leche center, whipped cream, banana slice, chocolate shavings.",
       "priority": 18,
-      "status": "draft",
-      "slug": "banoffee-cupcakes"
+      "status": "scheduled",
+      "slug": "banoffee-cupcakes",
+      "publishAt": "2027-01-03T06:00:00+01:00"
     },
     {
       "id": "r181",
@@ -1941,8 +1942,9 @@
       "category": "spiced",
       "notes": "target keyword: snickerdoodle cupcakes. Cream of tartar gives the classic snickerdoodle tang, cinnamon sugar crackle top, brown butter cinnamon buttercream.",
       "priority": 19,
-      "status": "draft",
-      "slug": "snickerdoodle-cupcakes"
+      "status": "scheduled",
+      "slug": "snickerdoodle-cupcakes",
+      "publishAt": "2027-01-04T06:00:00+01:00"
     },
     {
       "id": "r182",
@@ -1950,8 +1952,9 @@
       "category": "classic",
       "notes": "target keyword: cookie dough cupcakes. Brown sugar cupcake with a scoop of egg-free edible cookie dough inside and cookie dough frosting made with heat-treated flour (explain how to heat-treat flour), mini chocolate chips.",
       "priority": 20,
-      "status": "draft",
-      "slug": "cookie-dough-cupcakes"
+      "status": "scheduled",
+      "slug": "cookie-dough-cupcakes",
+      "publishAt": "2027-01-05T06:00:00+01:00"
     },
     {
       "id": "r183",
@@ -1959,8 +1962,9 @@
       "category": "gourmet",
       "notes": "target keyword: flan cupcakes. Filipino-style custard cake: caramel and leche flan layer baked under a soft chiffon cupcake in a water bath, inverted to serve. Use a muffin tin or ramekins without paper liners.",
       "priority": 21,
-      "status": "draft",
-      "slug": "leche-flan-cupcakes"
+      "status": "scheduled",
+      "slug": "leche-flan-cupcakes",
+      "publishAt": "2027-01-06T06:00:00+01:00"
     },
     {
       "id": "r184",
@@ -1968,8 +1972,9 @@
       "category": "tropical",
       "notes": "target keyword: butter mochi cupcakes. Hawaiian butter mochi made with sweet rice flour (mochiko) and coconut milk, chewy center and crisp edges, naturally gluten-free, topped with a light coconut whipped cream.",
       "priority": 22,
-      "status": "draft",
-      "slug": "butter-mochi-cupcakes"
+      "status": "scheduled",
+      "slug": "butter-mochi-cupcakes",
+      "publishAt": "2027-01-08T06:00:00+01:00"
     },
     {
       "id": "r185",
@@ -1977,8 +1982,9 @@
       "category": "tropical",
       "notes": "target keyword: mango lassi cupcakes. Indian mango lassi flavors: mango pulp and yogurt in the batter, a pinch of cardamom, mango cream cheese frosting.",
       "priority": 23,
-      "status": "draft",
-      "slug": "mango-lassi-cupcakes"
+      "status": "scheduled",
+      "slug": "mango-lassi-cupcakes",
+      "publishAt": "2027-01-09T06:00:00+01:00"
     },
     {
       "id": "r186",
@@ -1986,8 +1992,9 @@
       "category": "gourmet",
       "notes": "target keyword: vietnamese coffee cupcakes. Strong dark-roast coffee in the cake, sweetened condensed milk coffee buttercream, a coffee drizzle.",
       "priority": 24,
-      "status": "draft",
-      "slug": "vietnamese-coffee-cupcakes"
+      "status": "scheduled",
+      "slug": "vietnamese-coffee-cupcakes",
+      "publishAt": "2027-01-10T06:00:00+01:00"
     },
     {
       "id": "r187",
@@ -1995,8 +2002,9 @@
       "category": "gourmet",
       "notes": "target keyword: boba cupcakes. Black milk tea cupcake, milk tea buttercream, brown sugar syrup tapioca pearls on top. Explain that boba hardens in the fridge so add pearls just before serving.",
       "priority": 25,
-      "status": "draft",
-      "slug": "brown-sugar-boba-cupcakes"
+      "status": "scheduled",
+      "slug": "brown-sugar-boba-cupcakes",
+      "publishAt": "2027-01-11T06:00:00+01:00"
     },
     {
       "id": "r188",
