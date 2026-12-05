@@ -1766,8 +1766,9 @@
       "category": "seasonal",
       "notes": "target keyword: peppermint bark cupcakes. Dark chocolate cupcake, white chocolate peppermint buttercream, a shard of homemade peppermint bark on top. Christmas.",
       "priority": 1,
-      "status": "draft",
-      "slug": "peppermint-bark-cupcakes"
+      "status": "scheduled",
+      "slug": "peppermint-bark-cupcakes",
+      "publishAt": "2026-12-17T06:00:00+01:00"
     },
     {
       "id": "r164",
@@ -1775,8 +1776,9 @@
       "category": "seasonal",
       "notes": "target keyword: pink champagne cupcakes. Champagne or sparkling rosé reduced into the batter and buttercream for real flavor, pale pink naturally or with one drop of color, sugar pearls. New Year's Eve. Give an alcohol-free sparkling swap.",
       "priority": 2,
-      "status": "draft",
-      "slug": "pink-champagne-cupcakes"
+      "status": "scheduled",
+      "slug": "pink-champagne-cupcakes",
+      "publishAt": "2026-12-18T06:00:00+01:00"
     },
     {
       "id": "r165",
@@ -1784,8 +1786,9 @@
       "category": "gourmet",
       "notes": "target keyword: sticky toffee pudding cupcakes. British Christmas dessert: soaked date cake, warm toffee sauce poked into the tops, brown sugar toffee buttercream.",
       "priority": 3,
-      "status": "draft",
-      "slug": "sticky-toffee-pudding-cupcakes"
+      "status": "scheduled",
+      "slug": "sticky-toffee-pudding-cupcakes",
+      "publishAt": "2026-12-19T06:00:00+01:00"
     },
     {
       "id": "r166",
@@ -1793,8 +1796,9 @@
       "category": "gourmet",
       "notes": "target keyword: black forest cupcakes. German Schwarzwälder Kirschtorte in cupcake form: chocolate cake, cherry filling (kirsch optional), stabilized whipped cream, chocolate shavings, a cherry on top.",
       "priority": 4,
-      "status": "draft",
-      "slug": "black-forest-cupcakes"
+      "status": "scheduled",
+      "slug": "black-forest-cupcakes",
+      "publishAt": "2026-12-20T06:00:00+01:00"
     },
     {
       "id": "r167",
@@ -1802,8 +1806,9 @@
       "category": "gourmet",
       "notes": "target keyword: tiramisu cupcakes. Vanilla sponge brushed with espresso (coffee liqueur optional), mascarpone whipped frosting with no raw eggs, cocoa dusting.",
       "priority": 5,
-      "status": "draft",
-      "slug": "tiramisu-cupcakes"
+      "status": "scheduled",
+      "slug": "tiramisu-cupcakes",
+      "publishAt": "2026-12-21T06:00:00+01:00"
     },
     {
       "id": "r168",
@@ -1811,8 +1816,9 @@
       "category": "gourmet",
       "notes": "target keyword: tres leches cupcakes. Latin American milk cake: airy sponge soaked with evaporated milk, condensed milk and cream, whipped cream topping, cinnamon. Explain how much soak a cupcake takes and that they live in the fridge.",
       "priority": 6,
-      "status": "draft",
-      "slug": "tres-leches-cupcakes"
+      "status": "scheduled",
+      "slug": "tres-leches-cupcakes",
+      "publishAt": "2026-12-22T06:00:00+01:00"
     },
     {
       "id": "r169",
@@ -1820,8 +1826,9 @@
       "category": "gourmet",
       "notes": "target keyword: creme brulee cupcakes. Vanilla bean cupcake filled with vanilla custard, topped with a thin layer of torched caramelized sugar on a smooth custard frosting. Explain how to brûlée without a torch (broiler or caramel shards).",
       "priority": 7,
-      "status": "draft",
-      "slug": "creme-brulee-cupcakes"
+      "status": "scheduled",
+      "slug": "creme-brulee-cupcakes",
+      "publishAt": "2026-12-23T06:00:00+01:00"
     },
     {
       "id": "r170",
@@ -1829,8 +1836,9 @@
       "category": "gourmet",
       "notes": "target keyword: dubai chocolate cupcakes. Inspired by the viral Dubai chocolate bar: chocolate cupcake filled with pistachio cream and toasted kataifi pastry, milk chocolate ganache, crunchy kataifi on top. Contains pistachios.",
       "priority": 8,
-      "status": "draft",
-      "slug": "dubai-chocolate-cupcakes"
+      "status": "scheduled",
+      "slug": "dubai-chocolate-cupcakes",
+      "publishAt": "2026-12-24T06:00:00+01:00"
     },
     {
       "id": "r171",

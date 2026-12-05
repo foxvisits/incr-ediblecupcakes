@@ -2,7 +2,7 @@
   "title": "Black Forest Cupcakes",
   "slug": "black-forest-cupcakes",
   "shortDescription": "Black forest cupcakes with chocolate cake, cherry filling, and stabilized whipped cream take 25 minutes to prep and 18 minutes to bake.",
-  "description": "Black forest cupcakes are a mini version of Schwarzwälder Kirschtorte, the classic cake from Germany's Black Forest region. The original layers chocolate sponge, whipped cream, and sour cherries, and it gets its name from kirsch, a clear cherry brandy. This cupcake version keeps the same three parts. You get a soft cocoa cake, a cooked cherry filling hidden in the center, and a tall swirl of whipped cream on top Two things make it work. A small amount of gelatin keeps the whipped cream stiff for a full day, and a cooled, thick cherry filling stays inside the cupcake instead of soaking through the crumb The kirsch is optional. Skip it and use cherry juice for a kid-friendly, alcohol-free version.",
+  "description": "Black forest cupcakes are a mini version of Schwarzwälder Kirschtorte, a classic German cake linked to the Black Forest region. The original layers chocolate sponge, whipped cream, and sour cherries, and it gets its name from kirsch, a clear cherry brandy. This cupcake version keeps the same three parts. You get a soft cocoa cake, a cooked cherry filling hidden in the center, and a tall swirl of whipped cream on top. Two things make it work. A small amount of gelatin keeps the whipped cream stiff for a full day, and a cooled, thick cherry filling stays inside the cupcake instead of soaking through the crumb. The kirsch is optional. Skip it and use cherry juice for a kid-friendly, alcohol-free version.",
   "category": "gourmet",
   "difficulty": "Medium",
   "prepTime": "25 mins",
@@ -24,7 +24,7 @@
     "Cherry filling: 2 cups frozen pitted cherries, sweet or tart",
     "Cherry filling: 1/3 cup granulated sugar",
     "Cherry filling: 1 tbsp cornstarch",
-    "Cherry filling: 2 tbsp water",
+    "Cherry filling: 2 tbsp cold water, divided",
     "Cherry filling: 1 tbsp lemon juice",
     "Cherry filling: 1 tbsp kirsch (optional, or use cherry juice)",
     "Frosting: 1 1/2 cups cold heavy whipping cream",
@@ -37,7 +37,7 @@
   ],
   "instructions": [
     "Heat the oven to 350°F. Line a 12-cup muffin pan with paper liners.",
-    "Make the filling first so it can cool. Add the cherries, sugar, water, and lemon juice to a small saucepan. Cook over medium heat for 4 minutes, until the cherries release their juice.",
+    "Make the filling first so it can cool. Add the cherries, sugar, 1 tbsp water, and lemon juice to a small saucepan. Cook over medium heat for 4 minutes, until the cherries release their juice.",
     "Stir the cornstarch with 1 tbsp cold water. Add it to the pan and boil for 1 minute, stirring, until thick and glossy. Stir in the kirsch if using. Chill the filling until cold.",
     "Whisk the flour, cocoa, sugar, baking soda, baking powder, and salt in a large bowl. In a second bowl, whisk the egg, buttermilk, oil, and vanilla.",
     "Pour the wet mix into the dry mix and stir until just combined. Add the hot coffee and stir until smooth. The batter will be thin, and that is correct.",
@@ -57,7 +57,7 @@
   "faq": [
     {
       "question": "Why does black forest cake use kirsch?",
-      "answer": "Kirsch is a clear brandy made from sour cherries grown in the Black Forest region. It gives the filling a sharp, fruity edge. You can leave it out and use cherry juice instead."
+      "answer": "Kirsch is a clear cherry brandy, and the Black Forest region is famous for it. It gives the filling a sharp, fruity edge. You can leave it out and use cherry juice instead."
     },
     {
       "question": "Can I use canned pie filling instead of making the cherry filling?",
