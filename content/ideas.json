@@ -1802,7 +1802,8 @@
       "category": "gourmet",
       "notes": "target keyword: tiramisu cupcakes. Vanilla sponge brushed with espresso (coffee liqueur optional), mascarpone whipped frosting with no raw eggs, cocoa dusting.",
       "priority": 5,
-      "status": "idea"
+      "status": "draft",
+      "slug": "tiramisu-cupcakes"
     },
     {
       "id": "r168",
