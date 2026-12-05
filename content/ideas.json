@@ -1793,7 +1793,8 @@
       "category": "gourmet",
       "notes": "target keyword: black forest cupcakes. German Schwarzwälder Kirschtorte in cupcake form: chocolate cake, cherry filling (kirsch optional), stabilized whipped cream, chocolate shavings, a cherry on top.",
       "priority": 4,
-      "status": "idea"
+      "status": "draft",
+      "slug": "black-forest-cupcakes"
     },
     {
       "id": "r167",
