@@ -2090,7 +2090,8 @@
       "category": "classic",
       "notes": "target keyword: german chocolate cupcakes. Mild chocolate cupcake, cooked coconut pecan custard topping, a ring of chocolate buttercream. Note that the name comes from Sam German, not Germany.",
       "priority": 37,
-      "status": "idea"
+      "status": "draft",
+      "slug": "german-chocolate-cupcakes"
     },
     {
       "id": "r200",
