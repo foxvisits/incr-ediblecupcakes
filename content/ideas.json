@@ -1855,7 +1855,8 @@
       "category": "spiced",
       "notes": "target keyword: churro cupcakes. Cinnamon cupcake brushed with butter and rolled in cinnamon sugar while warm, dulce de leche filling, cinnamon buttercream.",
       "priority": 10,
-      "status": "idea"
+      "status": "draft",
+      "slug": "churro-cupcakes"
     },
     {
       "id": "r173",
@@ -1863,7 +1864,8 @@
       "category": "gourmet",
       "notes": "target keyword: cannoli cupcakes. Sicilian cannoli filling as frosting: drained ricotta and mascarpone with orange zest and mini chocolate chips, crushed cannoli shell or waffle cone on top.",
       "priority": 11,
-      "status": "idea"
+      "status": "draft",
+      "slug": "cannoli-cupcakes"
     },
     {
       "id": "r174",
@@ -1871,7 +1873,8 @@
       "category": "gourmet",
       "notes": "target keyword: brigadeiro cupcakes. Brazilian brigadeiro (sweetened condensed milk, cocoa, butter) cooked to a pipeable fudge frosting, chocolate sprinkles. Explain how to tell when brigadeiro is cooked enough.",
       "priority": 12,
-      "status": "idea"
+      "status": "draft",
+      "slug": "brigadeiro-cupcakes"
     },
     {
       "id": "r175",
@@ -1879,7 +1882,8 @@
       "category": "gourmet",
       "notes": "target keyword: matcha cupcakes. Matcha sponge that stays green, white chocolate matcha buttercream. Explain culinary vs ceremonial matcha and sifting.",
       "priority": 13,
-      "status": "idea"
+      "status": "draft",
+      "slug": "matcha-white-chocolate-cupcakes"
     },
     {
       "id": "r176",
@@ -1887,7 +1891,8 @@
       "category": "gourmet",
       "notes": "target keyword: london fog cupcakes. Inspired by the London Fog latte: Earl Grey steeped in milk, vanilla bean, silky vanilla Earl Grey buttercream, optional pinch of culinary lavender.",
       "priority": 14,
-      "status": "idea"
+      "status": "draft",
+      "slug": "london-fog-cupcakes"
     },
     {
       "id": "r177",
@@ -1895,7 +1900,8 @@
       "category": "seasonal",
       "notes": "target keyword: blood orange cupcakes. Winter citrus (December to April): blood orange zest and juice in the batter, naturally pink blood orange buttercream or glaze, candied slice.",
       "priority": 15,
-      "status": "idea"
+      "status": "draft",
+      "slug": "blood-orange-cupcakes"
     },
     {
       "id": "r178",
@@ -1903,7 +1909,8 @@
       "category": "classic",
       "notes": "target keyword: key lime pie cupcakes. Graham cracker crust baked in the liner, lime cupcake, key lime curd filling, whipped cream, lime zest. Bottled key lime juice works.",
       "priority": 16,
-      "status": "idea"
+      "status": "draft",
+      "slug": "key-lime-pie-cupcakes"
     },
     {
       "id": "r179",
@@ -1911,7 +1918,8 @@
       "category": "classic",
       "notes": "target keyword: coconut cream pie cupcakes. Coconut cupcake filled with coconut pastry cream, whipped cream topping, toasted coconut. Fridge storage.",
       "priority": 17,
-      "status": "idea"
+      "status": "draft",
+      "slug": "coconut-cream-pie-cupcakes"
     },
     {
       "id": "r180",
