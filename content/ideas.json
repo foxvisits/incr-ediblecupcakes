@@ -2036,7 +2036,8 @@
       "category": "gourmet",
       "notes": "target keyword: baklava cupcakes. Honey cinnamon walnut filling, honey buttercream, crisp buttered phyllo shards on top, honey syrup drizzle. Contains walnuts.",
       "priority": 31,
-      "status": "idea"
+      "status": "draft",
+      "slug": "baklava-cupcakes"
     },
     {
       "id": "r194",
