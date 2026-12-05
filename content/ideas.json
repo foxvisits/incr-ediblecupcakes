@@ -1847,7 +1847,8 @@
       "category": "spiced",
       "notes": "target keyword: churro cupcakes. Cinnamon cupcake brushed with butter and rolled in cinnamon sugar while warm, dulce de leche filling, cinnamon buttercream.",
       "priority": 10,
-      "status": "idea"
+      "status": "draft",
+      "slug": "churro-cupcakes"
     },
     {
       "id": "r173",
