@@ -1766,7 +1766,8 @@
       "category": "seasonal",
       "notes": "target keyword: peppermint bark cupcakes. Dark chocolate cupcake, white chocolate peppermint buttercream, a shard of homemade peppermint bark on top. Christmas.",
       "priority": 1,
-      "status": "idea"
+      "status": "draft",
+      "slug": "peppermint-bark-cupcakes"
     },
     {
       "id": "r164",
@@ -1774,7 +1775,8 @@
       "category": "seasonal",
       "notes": "target keyword: pink champagne cupcakes. Champagne or sparkling rosé reduced into the batter and buttercream for real flavor, pale pink naturally or with one drop of color, sugar pearls. New Year's Eve. Give an alcohol-free sparkling swap.",
       "priority": 2,
-      "status": "idea"
+      "status": "draft",
+      "slug": "pink-champagne-cupcakes"
     },
     {
       "id": "r165",
@@ -1782,7 +1784,8 @@
       "category": "gourmet",
       "notes": "target keyword: sticky toffee pudding cupcakes. British Christmas dessert: soaked date cake, warm toffee sauce poked into the tops, brown sugar toffee buttercream.",
       "priority": 3,
-      "status": "idea"
+      "status": "draft",
+      "slug": "sticky-toffee-pudding-cupcakes"
     },
     {
       "id": "r166",
@@ -1790,7 +1793,8 @@
       "category": "gourmet",
       "notes": "target keyword: black forest cupcakes. German Schwarzwälder Kirschtorte in cupcake form: chocolate cake, cherry filling (kirsch optional), stabilized whipped cream, chocolate shavings, a cherry on top.",
       "priority": 4,
-      "status": "idea"
+      "status": "draft",
+      "slug": "black-forest-cupcakes"
     },
     {
       "id": "r167",
@@ -1798,7 +1802,8 @@
       "category": "gourmet",
       "notes": "target keyword: tiramisu cupcakes. Vanilla sponge brushed with espresso (coffee liqueur optional), mascarpone whipped frosting with no raw eggs, cocoa dusting.",
       "priority": 5,
-      "status": "idea"
+      "status": "draft",
+      "slug": "tiramisu-cupcakes"
     },
     {
       "id": "r168",
@@ -1806,7 +1811,8 @@
       "category": "gourmet",
       "notes": "target keyword: tres leches cupcakes. Latin American milk cake: airy sponge soaked with evaporated milk, condensed milk and cream, whipped cream topping, cinnamon. Explain how much soak a cupcake takes and that they live in the fridge.",
       "priority": 6,
-      "status": "idea"
+      "status": "draft",
+      "slug": "tres-leches-cupcakes"
     },
     {
       "id": "r169",
@@ -1814,7 +1820,8 @@
       "category": "gourmet",
       "notes": "target keyword: creme brulee cupcakes. Vanilla bean cupcake filled with vanilla custard, topped with a thin layer of torched caramelized sugar on a smooth custard frosting. Explain how to brûlée without a torch (broiler or caramel shards).",
       "priority": 7,
-      "status": "idea"
+      "status": "draft",
+      "slug": "creme-brulee-cupcakes"
     },
     {
       "id": "r170",
@@ -1822,7 +1829,8 @@
       "category": "gourmet",
       "notes": "target keyword: dubai chocolate cupcakes. Inspired by the viral Dubai chocolate bar: chocolate cupcake filled with pistachio cream and toasted kataifi pastry, milk chocolate ganache, crunchy kataifi on top. Contains pistachios.",
       "priority": 8,
-      "status": "idea"
+      "status": "draft",
+      "slug": "dubai-chocolate-cupcakes"
     },
     {
       "id": "r171",
@@ -1830,7 +1838,8 @@
       "category": "classic",
       "notes": "target keyword: lemon meringue cupcakes. Lemon cupcake, lemon curd filling, toasted Swiss meringue topping heated to 160°F. Keep the curd thick so it does not soak in.",
       "priority": 9,
-      "status": "idea"
+      "status": "failed",
+      "error": "Instructions reference frosting but no frosting ingredients are listed"
     },
     {
       "id": "r172",
