@@ -1458,9 +1458,10 @@
       "category": "dairy-free",
       "notes": "Brew chai tea to infuse flavor, warm spice frosting",
       "priority": 133,
-      "status": "scheduled",
+      "status": "published",
       "slug": "dairy-free-chai-spice-vanilla-cupcakes",
-      "publishAt": "2026-12-06T15:52:00+02:00"
+      "publishAt": "2026-12-06T15:52:00+02:00",
+      "publishedAt": "2026-12-06T15:08:45.113Z"
     },
     {
       "id": "r134",
