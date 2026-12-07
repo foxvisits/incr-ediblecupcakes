@@ -1469,9 +1469,10 @@
       "category": "dairy-free",
       "notes": "Tangy lemon frosting, blueberries folded throughout",
       "priority": 134,
-      "status": "scheduled",
+      "status": "published",
       "slug": "dairy-free-blueberry-lemon-cupcakes",
-      "publishAt": "2026-12-07T10:52:00+02:00"
+      "publishAt": "2026-12-07T10:52:00+02:00",
+      "publishedAt": "2026-12-07T18:19:25.380Z"
     },
     {
       "id": "r135",
