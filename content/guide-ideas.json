@@ -875,9 +875,10 @@
       "targetKeyword": "how to make box cake mix taste homemade",
       "notes": "Specific swaps and what each changes: milk for water, melted butter for oil, an extra egg or yolk, sour cream, real vanilla, a pinch of salt, homemade frosting. Be honest about the limits and point to the site's from-scratch recipes.",
       "priority": 74,
-      "status": "scheduled",
+      "status": "published",
       "slug": "how-to-make-box-mix-cupcakes-taste-homemade",
-      "publishAt": "2026-12-08T12:30:00+02:00"
+      "publishAt": "2026-12-08T12:30:00+02:00",
+      "publishedAt": "2026-12-08T17:35:32.205Z"
     },
     {
       "id": "g075",

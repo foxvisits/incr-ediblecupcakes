@@ -1480,9 +1480,10 @@
       "category": "dairy-free",
       "notes": "Orange zest + vanilla frosting swirl, bright and creamy",
       "priority": 135,
-      "status": "scheduled",
+      "status": "published",
       "slug": "dairy-free-orange-creamsicle-cupcakes",
-      "publishAt": "2026-12-08T14:08:00+02:00"
+      "publishAt": "2026-12-08T14:08:00+02:00",
+      "publishedAt": "2026-12-08T17:35:32.205Z"
     },
     {
       "id": "r136",
