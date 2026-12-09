@@ -1491,9 +1491,10 @@
       "category": "dairy-free",
       "notes": "Coffee-infused cocoa cake, mocha cream frosting",
       "priority": 136,
-      "status": "scheduled",
+      "status": "published",
       "slug": "dairy-free-mocha-latte-cupcakes",
-      "publishAt": "2026-12-09T17:42:00+02:00"
+      "publishAt": "2026-12-09T17:42:00+02:00",
+      "publishedAt": "2026-12-09T19:53:57.277Z"
     },
     {
       "id": "r137",

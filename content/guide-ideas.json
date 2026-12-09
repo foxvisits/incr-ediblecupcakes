@@ -1029,9 +1029,10 @@
         "gluten-free-ginger-molasses-cupcakes"
       ],
       "priority": 1,
-      "status": "scheduled",
+      "status": "published",
       "slug": "christmas-cupcake-ideas",
-      "publishAt": "2026-12-09T07:00:00+01:00"
+      "publishAt": "2026-12-09T07:00:00+01:00",
+      "publishedAt": "2026-12-09T19:53:57.277Z"
     },
     {
       "id": "g087",
