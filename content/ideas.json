@@ -1502,9 +1502,10 @@
       "category": "dairy-free",
       "notes": "Cinnamon cake + vanilla swirl + cinnamon sugar dust",
       "priority": 137,
-      "status": "scheduled",
+      "status": "published",
       "slug": "dairy-free-cinnamon-toast-cupcakes",
-      "publishAt": "2026-12-10T12:58:00+02:00"
+      "publishAt": "2026-12-10T12:58:00+02:00",
+      "publishedAt": "2026-12-10T21:54:33.712Z"
     },
     {
       "id": "r138",
