@@ -1513,9 +1513,10 @@
       "category": "dairy-free",
       "notes": "Finely grated carrots, dairy-free cream cheese swirl",
       "priority": 138,
-      "status": "scheduled",
+      "status": "published",
       "slug": "dairy-free-carrot-cake-cupcakes",
-      "publishAt": "2026-12-11T14:29:00+02:00"
+      "publishAt": "2026-12-11T14:29:00+02:00",
+      "publishedAt": "2026-12-11T22:48:16.768Z"
     },
     {
       "id": "r139",
