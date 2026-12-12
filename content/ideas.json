@@ -1524,9 +1524,10 @@
       "category": "dairy-free",
       "notes": "Mashed banana + warm spices, soft tender crumb",
       "priority": 139,
-      "status": "scheduled",
+      "status": "published",
       "slug": "dairy-free-banana-spice-cupcakes",
-      "publishAt": "2026-12-12T10:19:00+02:00"
+      "publishAt": "2026-12-12T10:19:00+02:00",
+      "publishedAt": "2026-12-12T21:29:18.807Z"
     },
     {
       "id": "r140",
