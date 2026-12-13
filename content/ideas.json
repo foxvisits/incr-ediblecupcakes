@@ -1535,9 +1535,10 @@
       "category": "dairy-free",
       "notes": "Pureed peach frosting + vanilla cake base",
       "priority": 140,
-      "status": "scheduled",
+      "status": "published",
       "slug": "dairy-free-peach-vanilla-cupcakes",
-      "publishAt": "2026-12-13T11:15:00+02:00"
+      "publishAt": "2026-12-13T11:15:00+02:00",
+      "publishedAt": "2026-12-13T20:50:19.006Z"
     },
     {
       "id": "r141",
