@@ -136,6 +136,17 @@
   </url>
 
   <url>
+    <loc>https://incr-ediblecupcakes.com/recipe/dairy-free-apple-pie-cupcakes</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://incr-ediblecupcakes.com/dairy-free-apple-pie-cupcakes.jpg</image:loc>
+      <image:title>Dairy-Free Apple Pie Cupcakes</image:title>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://incr-ediblecupcakes.com/recipe/dairy-free-lavender-vanilla-cupcakes</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -1984,6 +1995,27 @@
   </url>
 
   <url>
+    <loc>https://incr-ediblecupcakes.com/tags/fall-cupcakes</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://incr-ediblecupcakes.com/tags/vanilla-frosting</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://incr-ediblecupcakes.com/tags/cinnamon</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
     <loc>https://incr-ediblecupcakes.com/tags/vanilla</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
@@ -2007,20 +2039,6 @@
   <url>
     <loc>https://incr-ediblecupcakes.com/tags/cream-cheese-frosting</loc>
     <lastmod>2026-12-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://incr-ediblecupcakes.com/tags/cinnamon</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://incr-ediblecupcakes.com/tags/vanilla-frosting</loc>
-    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2062,13 +2080,6 @@
 
   <url>
     <loc>https://incr-ediblecupcakes.com/tags/maple</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://incr-ediblecupcakes.com/tags/fall-cupcakes</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>

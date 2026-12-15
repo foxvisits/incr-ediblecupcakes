@@ -1557,9 +1557,10 @@
       "category": "dairy-free",
       "notes": "Apple compote center, vanilla swirl frosting + cinnamon dust",
       "priority": 142,
-      "status": "scheduled",
+      "status": "published",
       "slug": "dairy-free-apple-pie-cupcakes",
-      "publishAt": "2026-12-15T12:17:00+02:00"
+      "publishAt": "2026-12-15T12:17:00+02:00",
+      "publishedAt": "2026-12-15T12:02:58.792Z"
     },
     {
       "id": "r143",
