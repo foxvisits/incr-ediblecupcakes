@@ -1546,9 +1546,10 @@
       "category": "dairy-free",
       "notes": "Delicate lavender essence, not perfume-like, white swirl frosting",
       "priority": 141,
-      "status": "scheduled",
+      "status": "published",
       "slug": "dairy-free-lavender-vanilla-cupcakes",
-      "publishAt": "2026-12-14T14:00:00+02:00"
+      "publishAt": "2026-12-14T14:00:00+02:00",
+      "publishedAt": "2026-12-15T00:20:57.999Z"
     },
     {
       "id": "r142",

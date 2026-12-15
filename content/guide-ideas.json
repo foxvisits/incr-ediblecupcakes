@@ -818,9 +818,10 @@
       "targetKeyword": "cupcake tower",
       "notes": "Stand types, how many cupcakes each tier holds, loading order, keeping it stable, assembling on site after transport, filling gaps with decorations.",
       "priority": 69,
-      "status": "scheduled",
+      "status": "published",
       "slug": "how-to-set-up-a-cupcake-tower-display",
-      "publishAt": "2026-12-14T15:06:00+02:00"
+      "publishAt": "2026-12-14T15:06:00+02:00",
+      "publishedAt": "2026-12-15T00:20:57.999Z"
     },
     {
       "id": "g070",
