@@ -796,9 +796,10 @@
       "targetKeyword": "cupcake bouquet",
       "notes": "Container and foam base, attaching cupcakes with toothpicks, piping flower swirls with 1M and 2D tips, tissue paper fillers, how many cupcakes per size of bouquet, moving it safely.",
       "priority": 67,
-      "status": "scheduled",
+      "status": "published",
       "slug": "how-to-make-a-cupcake-bouquet",
-      "publishAt": "2026-12-16T10:33:00+02:00"
+      "publishAt": "2026-12-16T10:33:00+02:00",
+      "publishedAt": "2026-12-16T16:39:04.941Z"
     },
     {
       "id": "g068",
