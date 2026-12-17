@@ -1778,9 +1778,10 @@
       "category": "seasonal",
       "notes": "target keyword: peppermint bark cupcakes. Dark chocolate cupcake, white chocolate peppermint buttercream, a shard of homemade peppermint bark on top. Christmas.",
       "priority": 1,
-      "status": "scheduled",
+      "status": "published",
       "slug": "peppermint-bark-cupcakes",
-      "publishAt": "2026-12-17T06:00:00+01:00"
+      "publishAt": "2026-12-17T06:00:00+01:00",
+      "publishedAt": "2026-12-17T12:17:06.820Z"
     },
     {
       "id": "r164",
