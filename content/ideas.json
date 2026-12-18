@@ -1789,9 +1789,10 @@
       "category": "seasonal",
       "notes": "target keyword: pink champagne cupcakes. Champagne or sparkling rosé reduced into the batter and buttercream for real flavor, pale pink naturally or with one drop of color, sugar pearls. New Year's Eve. Give an alcohol-free sparkling swap.",
       "priority": 2,
-      "status": "scheduled",
+      "status": "published",
       "slug": "pink-champagne-cupcakes",
-      "publishAt": "2026-12-18T06:00:00+01:00"
+      "publishAt": "2026-12-18T06:00:00+01:00",
+      "publishedAt": "2026-12-18T11:55:50.952Z"
     },
     {
       "id": "r165",
