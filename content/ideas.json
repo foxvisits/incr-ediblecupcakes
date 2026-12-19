@@ -1800,9 +1800,10 @@
       "category": "gourmet",
       "notes": "target keyword: sticky toffee pudding cupcakes. British Christmas dessert: soaked date cake, warm toffee sauce poked into the tops, brown sugar toffee buttercream.",
       "priority": 3,
-      "status": "scheduled",
+      "status": "published",
       "slug": "sticky-toffee-pudding-cupcakes",
-      "publishAt": "2026-12-19T06:00:00+01:00"
+      "publishAt": "2026-12-19T06:00:00+01:00",
+      "publishedAt": "2026-12-19T11:26:04.601Z"
     },
     {
       "id": "r166",
