@@ -774,9 +774,10 @@
       "targetKeyword": "types of sprinkles",
       "notes": "Jimmies, nonpareils, sanding sugar, sugar pearls and quins and how each behaves. Why colors bleed into frosting (moisture and timing) and how to prevent it, when to add sprinkles, naturally colored options, storage.",
       "priority": 65,
-      "status": "scheduled",
+      "status": "published",
       "slug": "sprinkles-101-types-color-bleeding-natural-options",
-      "publishAt": "2026-12-20T14:13:00+02:00"
+      "publishAt": "2026-12-20T14:13:00+02:00",
+      "publishedAt": "2026-12-20T19:22:23.780Z"
     },
     {
       "id": "g066",

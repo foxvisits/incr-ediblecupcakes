@@ -60,7 +60,7 @@
 
   <url>
     <loc>https://incr-ediblecupcakes.com/guides</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2931,6 +2931,17 @@
     <image:image>
       <image:loc>https://incr-ediblecupcakes.com/guide-science-of-moist-cupcake-crumb.jpg</image:loc>
       <image:title>The Science of a Moist Cupcake Crumb</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://incr-ediblecupcakes.com/guides/sprinkles-101-types-color-bleeding-natural-options</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://incr-ediblecupcakes.com/guide-sprinkles-101-types-color-bleeding-natural-options.jpg</image:loc>
+      <image:title>Sprinkles 101: Types, Color Bleeding and Natural Options</image:title>
     </image:image>
   </url>
 
