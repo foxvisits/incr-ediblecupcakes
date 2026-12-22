@@ -786,9 +786,10 @@
       "targetKeyword": "chocolate decorations for cupcakes",
       "notes": "Chocolate curls with a vegetable peeler, shards and bark, piped chocolate shapes on parchment, a quick tempering shortcut, and how to keep decorations from melting or blooming.",
       "priority": 66,
-      "status": "scheduled",
+      "status": "published",
       "slug": "easy-chocolate-decorations-for-cupcakes",
-      "publishAt": "2026-12-22T14:36:00+02:00"
+      "publishAt": "2026-12-22T14:36:00+02:00",
+      "publishedAt": "2026-12-22T13:24:57.706Z"
     },
     {
       "id": "g067",
