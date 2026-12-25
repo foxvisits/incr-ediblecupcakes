@@ -1866,9 +1866,10 @@
       "category": "classic",
       "notes": "target keyword: lemon meringue cupcakes. Lemon cupcake, lemon curd filling, toasted Swiss meringue topping heated to 160°F. Keep the curd thick so it does not soak in.",
       "priority": 9,
-      "status": "scheduled",
+      "status": "published",
       "slug": "lemon-meringue-cupcakes",
-      "publishAt": "2026-12-25T06:00:00+01:00"
+      "publishAt": "2026-12-25T06:00:00+01:00",
+      "publishedAt": "2026-12-25T12:59:13.889Z"
     },
     {
       "id": "r172",
