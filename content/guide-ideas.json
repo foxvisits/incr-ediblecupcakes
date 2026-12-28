@@ -907,9 +907,10 @@
       "targetKeyword": "how to bake cupcakes without a cupcake pan",
       "notes": "Doubled paper liners, foil liners, silicone cups, ramekins and oven-safe mugs on a sheet tray, spacing, and how baking time changes for each.",
       "priority": 76,
-      "status": "scheduled",
+      "status": "published",
       "slug": "how-to-bake-cupcakes-without-a-muffin-pan",
-      "publishAt": "2026-12-28T17:07:00+02:00"
+      "publishAt": "2026-12-28T17:07:00+02:00",
+      "publishedAt": "2026-12-28T15:29:00.985Z"
     },
     {
       "id": "g077",
