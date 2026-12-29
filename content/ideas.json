@@ -1910,9 +1910,10 @@
       "category": "gourmet",
       "notes": "target keyword: matcha cupcakes. Matcha sponge that stays green, white chocolate matcha buttercream. Explain culinary vs ceremonial matcha and sifting.",
       "priority": 13,
-      "status": "scheduled",
+      "status": "published",
       "slug": "matcha-white-chocolate-cupcakes",
-      "publishAt": "2026-12-29T06:00:00+01:00"
+      "publishAt": "2026-12-29T06:00:00+01:00",
+      "publishedAt": "2026-12-29T14:28:27.577Z"
     },
     {
       "id": "r176",
