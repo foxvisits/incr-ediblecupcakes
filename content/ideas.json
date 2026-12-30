@@ -1921,9 +1921,10 @@
       "category": "gourmet",
       "notes": "target keyword: london fog cupcakes. Inspired by the London Fog latte: Earl Grey steeped in milk, vanilla bean, silky vanilla Earl Grey buttercream, optional pinch of culinary lavender.",
       "priority": 14,
-      "status": "scheduled",
+      "status": "published",
       "slug": "london-fog-cupcakes",
-      "publishAt": "2026-12-30T06:00:00+01:00"
+      "publishAt": "2026-12-30T06:00:00+01:00",
+      "publishedAt": "2026-12-30T13:36:05.527Z"
     },
     {
       "id": "r177",
