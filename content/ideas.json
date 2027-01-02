@@ -1954,9 +1954,10 @@
       "category": "classic",
       "notes": "target keyword: coconut cream pie cupcakes. Coconut cupcake filled with coconut pastry cream, whipped cream topping, toasted coconut. Fridge storage.",
       "priority": 17,
-      "status": "scheduled",
+      "status": "published",
       "slug": "coconut-cream-pie-cupcakes",
-      "publishAt": "2027-01-02T06:00:00+01:00"
+      "publishAt": "2027-01-02T06:00:00+01:00",
+      "publishedAt": "2027-01-02T12:57:10.910Z"
     },
     {
       "id": "r180",
